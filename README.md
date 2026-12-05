@@ -1,5 +1,7 @@
 # SmartAtlas — Code and Evaluation Repository
 
+Public repository: https://github.com/hzhangcp/SmartAtlas
+
 SmartAtlas is a geometry-grounded pipeline for patient-specific chest CT teaching-slice generation and adjacency auditing. TotalSegmentator provides localization masks, deterministic rules derive geometric facts, and an LLM optionally narrates those facts. Adjacency claims are checked post hoc; violations are flagged rather than removed.
 
 This repository accompanies **“SmartAtlas: Geometry-Grounded Generation and Adjacency Auditing of Patient-Specific Chest CT Teaching Slices.”** The supported claims concern model-reference consistency, backend coverage, and computational feasibility, not human-verified anatomy or teaching effectiveness.
