@@ -86,6 +86,8 @@ python tools/a_holdout_geometry_ablation.py --phase evaluate
 python tools/a_holdout_filtered_output.py
 ```
 
+All five commands were executed successfully from the packaged release directory using only the included JSON caches. See `REPRODUCTION_CHECK.json` for the acceptance record.
+
 The merged-anchor reconciliation (`tools/a_holdout_anchor_reconcile.py`) additionally reads public RadGenome masks. Displayed-slice and free-text audits read TS-generated masks, which can be regenerated from the public CT data. No hosted-model regeneration is needed to inspect the included outputs.
 
 See `REPRODUCE.md` for the figure/table map, historical analyses, and the independent-holdout pipeline.

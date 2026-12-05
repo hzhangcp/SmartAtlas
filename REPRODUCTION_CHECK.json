@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-05",
+  "release_directory_tested": true,
+  "offline_commands": [
+    "python tools/a_holdout_reference_slice_arm.py --phase evaluate",
+    "python tools/a_holdout_reference_slice_template.py",
+    "python tools/a_holdout_unique_name_sensitivity.py",
+    "python tools/a_holdout_geometry_ablation.py --phase evaluate",
+    "python tools/a_holdout_filtered_output.py"
+  ],
+  "all_offline_commands_succeeded": true,
+  "core_tests_passed": 19,
+  "additional_grammar_ablation_tests_passed": 5,
+  "manifest_sha256_check_passed": true,
+  "sensitive_information_findings": 0,
+  "notes": "The five commands were executed from the packaged release directory using its included JSON caches. No hosted-model API calls or GPU were used. Raw public imaging is needed only for regeneration or mask-based audits, as documented in REPRODUCE.md."
+}
