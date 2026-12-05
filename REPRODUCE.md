@@ -133,4 +133,15 @@ modifier exclusion.
 The row manifest contains 250 patient × proxy positions: 249 shared and one
 TS-only. Per-level target pairs and exact/mismatched-z strata each sum to 2,402.
 Raw-claim totals in the manifest equal the pooled all-claim totals for every
-arm. The release includes 17 core tests and 5 additional grammar/ablation tests.
+arm. The release includes 19 core tests and 5 additional grammar/ablation tests.
+The Gemini corrected result is exactly 1,182 hits among 1,740 matched points
+(67.93%), or 42.14% of all 2,805 emitted points; the patient-bootstrap file uses
+the same per-case counts.
+
+
+### Presentation-only source note
+
+The manifest records the pre-holdout core hashes. `slice_render.py` later gained
+an optional `margin_px` argument for presentation layout; its default behavior is
+unchanged and the argument was not used by the quantitative holdout analyses.
+Other frozen core files remain byte-identical to their manifest hashes.

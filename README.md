@@ -52,6 +52,8 @@ All relation metrics below are displayed-slice 2D consistency with SAT-generated
 
 After merged-proxy reconciliation, 249 reference and 250 TS patient × proxy positions are present, with 249 shared and one TS-only position. Per-level and exact/mismatched-z target counts both sum to 2,402. All-claim precision is 50.85%, 20.88%, and 54.70% for volume, E5, and template, respectively.
 
+The exact Gemini convention-corrected count is 1,182/1,740 = 67.93% in-mask among matched points and 42.14% among all 2,805 emitted points. The patient-cluster 95% CI is 65.01%–70.59%. Counts are computed directly from per-point rows, not inferred from rounded rates.
+
 ### Post-freeze shared-reference controls
 
 | Arm | Precision | Recall | F1 |
@@ -92,7 +94,7 @@ See `REPRODUCE.md` for the figure/table map, historical analyses, and the indepe
 PYTHONPATH=. .venv/bin/python -m pytest tests/ -q
 ```
 
-The free-text grammar tests use the optional parsing environment described in `REPRODUCE.md`. The release was checked with 17 core tests plus 5 additional grammar/ablation tests.
+The free-text grammar tests use the optional parsing environment described in `REPRODUCE.md`. The release was checked with 19 core tests plus 5 additional grammar/ablation tests.
 
 ## API keys
 

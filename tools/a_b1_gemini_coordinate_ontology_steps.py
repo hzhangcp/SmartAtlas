@@ -3,15 +3,17 @@
 All four evaluations use the same 2,805 emitted points and the same rotated
 reference masks. Original name matching comes from each point's cached b1_eval;
 revised matching uses the frozen canonical-key/alias resolver. Only coordinates
-and candidate names vary. No raw cache is modified and no API is called.
+and candidate names vary. Exact hit counts are counted from rows, never inferred
+from rounded percentages. No raw cache is modified and no API is called.
 """
 import json
+from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
 
-from smartatlas.atlas_pipeline import load_case, radgenome_paths
 from smartatlas.evaluate import point_in_any_mask, resolve_name, summarize_b1
+from tools.a_b1_ontology import masks_for
 from tools.reeval_b1_rescale import rescale_structures
 
 OUT = Path("results/a_b1_gemini_coordinate_ontology_steps.json")
@@ -38,21 +40,18 @@ def evaluate(structures, masks, candidate_lists):
 
 
 def main():
-    stages = {name: [] for name in (
-        "raw_coordinates_original_aliases",
-        "rescaled_coordinates_original_aliases",
-        "raw_coordinates_revised_ontology",
-        "rescaled_coordinates_revised_ontology",
-    )}
+    names = ("raw_coordinates_original_aliases", "rescaled_coordinates_original_aliases",
+             "raw_coordinates_revised_ontology", "rescaled_coordinates_revised_ontology")
+    stages = {name: [] for name in names}
+    per_case = {name: defaultdict(list) for name in names}
     files = sorted(Path("data/mvp_batch/gemini-pro").glob("valid_*_B1R.json"))
     assert len(files) == 50
     emitted = 0
     for index, path in enumerate(files, 1):
         case = path.name.removesuffix("_B1R.json")
         data = json.loads(path.read_text())
-        volume, mask_dir = radgenome_paths("data/RadGenome/dataset", case)
-        _, masks, _ = load_case(volume, mask_dir, "rg", load_volume=False)
-        masks = {name: np.fliplr(np.rot90(mask, 1)) for name, mask in masks.items()}
+        # Use the B1 loader, including geometrically derived main-bronchus masks.
+        masks = masks_for(case, data, True)
         for item in data["slices"]:
             z = int(item["slice"])
             mask_slices = {name: mask[:, :, z] for name, mask in masks.items()}
@@ -62,35 +61,49 @@ def main():
             width = next(iter(mask_slices.values())).shape[1]
             rescaled = rescale_structures(structures, width, height)
             cached = item.get("b1_eval", [])
-            original = [
-                list(cached[i].get("candidates", []))
-                if i < len(cached) and cached[i].get("matched") else []
-                for i in range(len(structures))
-            ]
+            original = [list(cached[i].get("candidates", []))
+                        if i < len(cached) and cached[i].get("matched") else []
+                        for i in range(len(structures))]
             revised = [resolve_name(structure["name"]) for structure in structures]
-            stages["raw_coordinates_original_aliases"].append(
-                evaluate(structures, mask_slices, original))
-            stages["rescaled_coordinates_original_aliases"].append(
-                evaluate(rescaled, mask_slices, original))
-            stages["raw_coordinates_revised_ontology"].append(
-                evaluate(structures, mask_slices, revised))
-            stages["rescaled_coordinates_revised_ontology"].append(
-                evaluate(rescaled, mask_slices, revised))
+            evaluated = {
+                "raw_coordinates_original_aliases": evaluate(structures, mask_slices, original),
+                "rescaled_coordinates_original_aliases": evaluate(rescaled, mask_slices, original),
+                "raw_coordinates_revised_ontology": evaluate(structures, mask_slices, revised),
+                "rescaled_coordinates_revised_ontology": evaluate(rescaled, mask_slices, revised),
+            }
+            for name, rows in evaluated.items():
+                stages[name].append(rows)
+                per_case[name][case].append(rows)
         if index % 10 == 0:
             print(f"{index}/{len(files)} cases", flush=True)
     assert emitted == 2805
     result = {"experiment": "Gemini coordinate and ontology corrections on identical emitted points",
               "no_api_calls": True, "raw_caches_modified": False,
-              "n_cases": len(files), "n_emitted_points": emitted, "arms": {}}
+              "n_cases": len(files), "n_emitted_points": emitted, "arms": {},
+              "per_case": {}}
     for name, rows in stages.items():
         summary = summarize_b1(rows)
-        matched = summary["n_annotations"]
-        hits = round(summary["origin_top_left"]["point_in_mask_rate"] * matched)
+        matched = sum(row.get("matched", False) for group in rows for row in group)
+        hits = sum(bool(row.get("matched") and row.get("point_in_mask"))
+                   for group in rows for row in group)
+        assert matched == summary["n_annotations"]
+        summary["n_hits"] = hits
         summary["name_match_coverage_all_emitted"] = matched / emitted
         summary["point_in_mask_rate_all_emitted"] = hits / emitted
         result["arms"][name] = summary
+        result["per_case"][name] = {}
+        for case, groups in per_case[name].items():
+            result["per_case"][name][case] = {
+                "n_matched": sum(row.get("matched", False) for group in groups for row in group),
+                "n_hits": sum(bool(row.get("matched") and row.get("point_in_mask"))
+                              for group in groups for row in group),
+            }
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
-    print(json.dumps(result, ensure_ascii=False, indent=2))
+    print(json.dumps({name: {k: v for k, v in result["arms"][name].items()
+                             if k in ("n_annotations", "n_hits", "origin_top_left",
+                                      "name_match_coverage_all_emitted",
+                                      "point_in_mask_rate_all_emitted")}
+                      for name in names}, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
