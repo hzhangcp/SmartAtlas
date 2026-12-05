@@ -1,0 +1,1787 @@
+{
+ "slices": [
+  {
+   "slice": 77,
+   "anchor": "thoracic_inlet",
+   "llm": {
+    "meta": {
+     "model": "deepseek-flash",
+     "usage": {
+      "completion_tokens": 7116,
+      "prompt_tokens": 1210,
+      "total_tokens": 8326,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": null,
+       "audio_tokens": null,
+       "reasoning_tokens": 5782,
+       "rejected_prediction_tokens": null,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": null,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1210
+     },
+     "timestamp": "2026-10-02T00:27:49+0800"
+    },
+    "result": {
+     "slice_summary": "该层面为颈胸交界/上纵隔CT，包含甲状腺、气管、食管、双侧颈总动脉、双侧锁骨下动脉、双侧肺上叶、脊髓、椎体及心脏；几何引擎判定实际接触的结构为脊髓-椎体和右颈总动脉-甲状腺。",
+     "structures": [
+      {
+       "name": "lung_upper_lobe_left",
+       "adjacent_to": [],
+       "spatial_note": "中心像素(183.1,146.5)，与左锁骨下动脉最近，表面距离约4.5体素；左锁骨下动脉中心(202.8,151.0)在其x坐标更大、y略大的方向，两者未判定为实际接触。",
+       "teaching_note": "左肺上叶与左锁骨下动脉、主动脉弓等纵隔结构邻近，识别时注意肺尖部与血管的毗邻关系。"
+      },
+      {
+       "name": "lung_upper_lobe_right",
+       "adjacent_to": [],
+       "spatial_note": "中心像素(169.3,237.7)，与右锁骨下动脉最近，表面距离约3.2体素；右锁骨下动脉中心(194.9,234.4)位于x更大、y略小的方向，两者未判定为实际接触。",
+       "teaching_note": "右肺上叶毗邻右锁骨下动脉和气管，肺尖病变需注意与锁骨下血管区分。"
+      },
+      {
+       "name": "trachea",
+       "adjacent_to": [],
+       "spatial_note": "中心像素(212.5,198.6)，与食管最近，表面距离约1.4体素；食管中心(201.8,190.0)的x和y均较小，两者紧邻但未判定为实际接触。",
+       "teaching_note": "气管居中线，与食管紧邻，轴位CT上可根据含气腔和软骨环辨认。"
+      },
+      {
+       "name": "heart",
+       "adjacent_to": [],
+       "spatial_note": "中心像素(169.6,333.9)，与右肺上叶最近，表面距离约63.1体素；右肺上叶中心(169.3,237.7)的x几乎相同、y明显更小，两者相距较远，未判定为实际接触。",
+       "teaching_note": "心脏在该层面若出现，通常位于中纵隔偏左，需结合层面高度判断是否为心室或心房水平。"
+      },
+      {
+       "name": "esophagus",
+       "adjacent_to": [],
+       "spatial_note": "中心像素(201.8,190.0)，与气管最近，表面距离约1.4体素；气管中心(212.5,198.6)的x和y均较大，两者紧邻但未判定为实际接触。",
+       "teaching_note": "食管紧贴气管后方，轴位图像上常呈扁平软组织影，识别时勿误认为淋巴结。"
+      },
+      {
+       "name": "spinal_cord",
+       "adjacent_to": [
+        "vertebrae"
+       ],
+       "spatial_note": "中心像素(164.7,192.4)，与椎体表面距离0.0体素，几何引擎判定为实际接触；位于椎管内，椎体中心(169.5,192.9)与其几乎重叠。",
+       "teaching_note": "脊髓位于椎管内，被椎体及附件包绕，识别时注意硬膜外脂肪和脑脊液界面。"
+      },
+      {
+       "name": "vertebrae",
+       "adjacent_to": [
+        "spinal_cord"
+       ],
+       "spatial_note": "中心像素(169.5,192.9)，与脊髓表面距离0.0体素，几何引擎判定为实际接触；构成椎管骨性环，脊髓中心(164.7,192.4)位于其内。",
+       "teaching_note": "椎体是骨性标志，轴位上可据椎管位置定位脊髓，并评估骨质及椎管狭窄。"
+      },
+      {
+       "name": "common_carotid_left",
+       "adjacent_to": [],
+       "spatial_note": "中心像素(214.5,173.1)，与甲状腺最近，表面距离约2.2体素；甲状腺中心(228.0,194.6)在其x更大、y更大的方向，两者未判定为实际接触。",
+       "teaching_note": "左颈总动脉与甲状腺左叶及气管邻近，颈部轴位CT上可沿血管走行追踪至分叉。"
+      },
+      {
+       "name": "common_carotid_right",
+       "adjacent_to": [
+        "thyroid"
+       ],
+       "spatial_note": "中心像素(221.2,219.5)，与甲状腺表面距离0.0体素，几何引擎判定为实际接触；甲状腺中心(228.0,194.6)在其x略大、y较小的方向。",
+       "teaching_note": "右颈总动脉与甲状腺关系密切，甲状腺手术或穿刺时应识别并保护该血管。"
+      },
+      {
+       "name": "subclavian_artery_left",
+       "adjacent_to": [],
+       "spatial_note": "中心像素(202.8,151.0)，与左肺上叶最近，表面距离约4.5体素；左肺上叶中心(183.1,146.5)在其x更小、y略小的方向，两者未判定为实际接触。",
+       "teaching_note": "左锁骨下动脉起自主动脉弓，位置较深，识别时注意与左肺尖及纵隔胸膜的关系。"
+      },
+      {
+       "name": "subclavian_artery_right",
+       "adjacent_to": [],
+       "spatial_note": "中心像素(194.9,234.4)，与右肺上叶最近，表面距离约3.2体素；右肺上叶中心(169.3,237.7)在其x更小、y略大的方向，两者未判定为实际接触。",
+       "teaching_note": "右锁骨下动脉经右肺尖附近上行，肺尖病变或锁骨下动脉盗血综合征时需重点观察。"
+      },
+      {
+       "name": "thyroid",
+       "adjacent_to": [
+        "common_carotid_right"
+       ],
+       "spatial_note": "中心像素(228.0,194.6)，与右颈总动脉表面距离0.0体素，几何引擎判定为实际接触；左颈总动脉中心(214.5,173.1)距其约2.2体素，未判定为实际接触。",
+       "teaching_note": "甲状腺位于气管前外侧，血供丰富，辨认时注意其与颈总动脉、气管和食管的毗邻关系。"
+      }
+     ]
+    }
+   },
+   "geometry_touching_pairs": [
+    [
+     "spinal_cord",
+     "vertebrae"
+    ],
+    [
+     "common_carotid_right",
+     "thyroid"
+    ]
+   ],
+   "geometry_nearest": {
+    "lung_upper_lobe_left": {
+     "nearest": "subclavian_artery_left",
+     "distance_voxels": 4.5
+    },
+    "lung_upper_lobe_right": {
+     "nearest": "subclavian_artery_right",
+     "distance_voxels": 3.2
+    },
+    "trachea": {
+     "nearest": "esophagus",
+     "distance_voxels": 1.4
+    },
+    "heart": {
+     "nearest": "lung_upper_lobe_right",
+     "distance_voxels": 63.1
+    },
+    "esophagus": {
+     "nearest": "trachea",
+     "distance_voxels": 1.4
+    },
+    "spinal_cord": {
+     "nearest": "vertebrae",
+     "distance_voxels": 0.0
+    },
+    "vertebrae": {
+     "nearest": "spinal_cord",
+     "distance_voxels": 0.0
+    },
+    "common_carotid_left": {
+     "nearest": "thyroid",
+     "distance_voxels": 2.2
+    },
+    "common_carotid_right": {
+     "nearest": "thyroid",
+     "distance_voxels": 0.0
+    },
+    "subclavian_artery_left": {
+     "nearest": "lung_upper_lobe_left",
+     "distance_voxels": 4.5
+    },
+    "subclavian_artery_right": {
+     "nearest": "lung_upper_lobe_right",
+     "distance_voxels": 3.2
+    },
+    "thyroid": {
+     "nearest": "common_carotid_right",
+     "distance_voxels": 0.0
+    }
+   },
+   "adjacency_eval": [
+    {
+     "pair": [
+      "spinal_cord",
+      "vertebrae"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "vertebrae",
+      "spinal_cord"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "common_carotid_right",
+      "thyroid"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "thyroid",
+      "common_carotid_right"
+     ],
+     "touching_3d": true
+    }
+   ]
+  },
+  {
+   "slice": 66,
+   "anchor": "aortic_arch",
+   "llm": {
+    "meta": {
+     "model": "deepseek-flash",
+     "usage": {
+      "completion_tokens": 7480,
+      "prompt_tokens": 1401,
+      "total_tokens": 8881,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": null,
+       "audio_tokens": null,
+       "reasoning_tokens": 5662,
+       "rejected_prediction_tokens": null,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": null,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1401
+     },
+     "timestamp": "2026-10-02T00:28:26+0800"
+    },
+    "result": {
+     "slice_summary": "上胸部/纵隔层面（图像为旋转显示：图像右侧为前、左侧为后，上方为患者左侧、下方为患者右侧）。可见左肺上叶与左肺下叶（以斜裂相贴）、右肺上叶，中央纵隔内自前向后依次为胸骨、左/右头臂静脉、升主动脉、主动脉、上腔静脉、气管与食管，后方为胸椎及其椎管内的脊髓。整体呈“血管-气道-脊柱”由前向后的经典排列。",
+     "structures": [
+      {
+       "name": "lung_upper_lobe_left",
+       "adjacent_to": [
+        "lung_lower_lobe_left"
+       ],
+       "spatial_note": "中心位于图像上部（患者左前胸，约195,130），与左肺下叶中心（143,139）表面距离0体素，两叶直接相贴，下叶位于其后方（图像左下）。",
+       "teaching_note": "左肺上叶与下叶以斜裂为界，本层面两叶相邻，先找到斜裂线才能正确划分肺叶、避免把下叶病变误判为上叶。"
+      },
+      {
+       "name": "lung_lower_lobe_left",
+       "adjacent_to": [
+        "lung_upper_lobe_left"
+       ],
+       "spatial_note": "中心约（143,139），位于左肺上叶的后方（图像左侧、更靠后），两者间距0体素，直接延续相贴。",
+       "teaching_note": "左肺下叶位置更靠后、靠下，且与主动脉、食管等纵隔结构邻近，识别斜裂是区分上下叶的关键。"
+      },
+      {
+       "name": "lung_upper_lobe_right",
+       "adjacent_to": [
+        "brachiocephalic_vein_right"
+       ],
+       "spatial_note": "中心约（174,245），位于图像下部（患者右侧），其内侧缘与右头臂静脉（215,221）最近，表面距离约1体素，几乎相贴。",
+       "teaching_note": "右肺上叶前内侧紧邻右头臂静脉与上腔静脉，纵隔内占位常首先推压此处的肺组织，是判断纵隔病变的敏感征象。"
+      },
+      {
+       "name": "trachea",
+       "adjacent_to": [],
+       "spatial_note": "中心约（190,204），居纵隔中央的含气管道；无确认接触的结构，最近者为食管（181,187），表面距离约2.2体素，尚未直接相贴。",
+       "teaching_note": "气管居中、呈含气腔并可见软骨环，是纵隔分区与判断占位推压方向的中心标志，气管偏移提示一侧占位性病变。"
+      },
+      {
+       "name": "aorta",
+       "adjacent_to": [
+        "esophagus",
+        "brachiocephalic_vein_left",
+        "ascending_aorta"
+       ],
+       "spatial_note": "中心约（194,173），位于食管（181,187）的前方偏左、脊柱前方；与左头臂静脉、升主动脉表面距离均为0体素，与食管约1体素相贴。",
+       "teaching_note": "主动脉（弓部）是纵隔内最大的血管影，其与食管、左头臂静脉及升主动脉的紧邻关系是纵隔肿块定位与手术入路的重要参照。"
+      },
+      {
+       "name": "superior_vena_cava",
+       "adjacent_to": [
+        "brachiocephalic_vein_right"
+       ],
+       "spatial_note": "中心约（206,220），位于右头臂静脉（215,221）的内后侧，两者表面距离0体素，直接连续。",
+       "teaching_note": "上腔静脉由左右头臂静脉汇合而成，位于升主动脉右前方，是纵隔右缘的定位标志；其受压提示纵隔占位或上腔静脉综合征。"
+      },
+      {
+       "name": "esophagus",
+       "adjacent_to": [
+        "aorta"
+       ],
+       "spatial_note": "中心约（181,187），位于气管（190,204）后方、主动脉（194,173）的后方偏右；与主动脉最近，表面距离约1体素，紧贴走行。",
+       "teaching_note": "食管紧邻主动脉与气管，是纵隔后部的关键通道；食管壁增厚或管腔移位常提示食管本身病变或纵隔淋巴结/主动脉病变的推压。"
+      },
+      {
+       "name": "spinal_cord",
+       "adjacent_to": [
+        "vertebrae"
+       ],
+       "spatial_note": "中心约（143,190），位于椎体（146,190）所构成的椎管内，与椎管骨壁表面距离约1体素，被椎体与椎弓包绕。",
+       "teaching_note": "脊髓呈软组织密度、位于椎体后方椎管内，是评估椎管狭窄、脊柱外伤与硬膜外病变的核心结构，注意其与椎体后缘的关系。"
+      },
+      {
+       "name": "sternum",
+       "adjacent_to": [],
+       "spatial_note": "中心约（250,199），为图像中最靠前（最右）的骨性结构；无确认接触结构，最近者为左头臂静脉（231,195），表面距离约4.5体素。",
+       "teaching_note": "胸骨位于前正中线，其两侧胸骨旁为内乳血管走行区，是前纵隔病变、胸骨骨折及胸骨正中切口的定位标志。"
+      },
+      {
+       "name": "vertebrae",
+       "adjacent_to": [
+        "spinal_cord"
+       ],
+       "spatial_note": "中心约（146,190），为图像中最靠后（最左）的骨性结构，与脊髓（143,190）表面距离约1体素，形成椎管并包绕脊髓。",
+       "teaching_note": "胸椎体是胸部断层最可靠的骨性定位标志，其前缘与食管、胸主动脉相邻，借此可快速判定层面与纵隔分区。"
+      },
+      {
+       "name": "brachiocephalic_vein_left",
+       "adjacent_to": [
+        "aorta",
+        "brachiocephalic_vein_right",
+        "ascending_aorta"
+       ],
+       "spatial_note": "中心约（231,195），横跨中线走行，位于胸骨（250,199）后方约4.5体素；与右头臂静脉、主动脉及升主动脉表面距离均为0体素，直接相贴。",
+       "teaching_note": "左头臂静脉横向跨过中线、经升主动脉与主动脉弓前方汇入右头臂静脉形成上腔静脉，是纵隔内最重要的血管“路标”，也常用于评估纵隔淋巴结增大（>1 cm）。"
+      },
+      {
+       "name": "brachiocephalic_vein_right",
+       "adjacent_to": [
+        "lung_upper_lobe_right",
+        "superior_vena_cava",
+        "brachiocephalic_vein_left"
+       ],
+       "spatial_note": "中心约（215,221），位于图像下部（患者右侧），其外侧与右肺上叶表面距离约1体素，内侧与左头臂静脉相贴（0体素），下方与上腔静脉连续（0体素）。",
+       "teaching_note": "右头臂静脉构成纵隔右缘，与上腔静脉直接延续，是判断纵隔右缘是否外凸、有无淋巴结或肿块的重要参考线。"
+      },
+      {
+       "name": "ascending_aorta",
+       "adjacent_to": [
+        "aorta",
+        "brachiocephalic_vein_left"
+       ],
+       "spatial_note": "中心约（208,185），位于上腔静脉（206,220）的左前上方、主动脉（194,173）的前内方；与主动脉及左头臂静脉表面距离均为0体素，紧密相贴。",
+       "teaching_note": "升主动脉居纵隔中央、上腔静脉左后方并与之同行，测量其管径（正常约3–4 cm）是识别主动脉瘤、主动脉夹层及判断纵隔肿块来源的基本步骤。"
+      }
+     ]
+    }
+   },
+   "geometry_touching_pairs": [
+    [
+     "lung_upper_lobe_left",
+     "lung_lower_lobe_left"
+    ],
+    [
+     "lung_upper_lobe_right",
+     "brachiocephalic_vein_right"
+    ],
+    [
+     "aorta",
+     "esophagus"
+    ],
+    [
+     "aorta",
+     "brachiocephalic_vein_left"
+    ],
+    [
+     "aorta",
+     "ascending_aorta"
+    ],
+    [
+     "superior_vena_cava",
+     "brachiocephalic_vein_right"
+    ],
+    [
+     "spinal_cord",
+     "vertebrae"
+    ],
+    [
+     "brachiocephalic_vein_left",
+     "brachiocephalic_vein_right"
+    ],
+    [
+     "brachiocephalic_vein_left",
+     "ascending_aorta"
+    ]
+   ],
+   "geometry_nearest": {
+    "lung_upper_lobe_left": {
+     "nearest": "lung_lower_lobe_left",
+     "distance_voxels": 0.0
+    },
+    "lung_lower_lobe_left": {
+     "nearest": "lung_upper_lobe_left",
+     "distance_voxels": 0.0
+    },
+    "lung_upper_lobe_right": {
+     "nearest": "brachiocephalic_vein_right",
+     "distance_voxels": 1.0
+    },
+    "trachea": {
+     "nearest": "esophagus",
+     "distance_voxels": 2.2
+    },
+    "aorta": {
+     "nearest": "brachiocephalic_vein_left",
+     "distance_voxels": 0.0
+    },
+    "superior_vena_cava": {
+     "nearest": "brachiocephalic_vein_right",
+     "distance_voxels": 0.0
+    },
+    "esophagus": {
+     "nearest": "aorta",
+     "distance_voxels": 1.0
+    },
+    "spinal_cord": {
+     "nearest": "vertebrae",
+     "distance_voxels": 1.0
+    },
+    "sternum": {
+     "nearest": "brachiocephalic_vein_left",
+     "distance_voxels": 4.5
+    },
+    "vertebrae": {
+     "nearest": "spinal_cord",
+     "distance_voxels": 1.0
+    },
+    "brachiocephalic_vein_left": {
+     "nearest": "aorta",
+     "distance_voxels": 0.0
+    },
+    "brachiocephalic_vein_right": {
+     "nearest": "brachiocephalic_vein_left",
+     "distance_voxels": 0.0
+    },
+    "ascending_aorta": {
+     "nearest": "aorta",
+     "distance_voxels": 0.0
+    }
+   },
+   "adjacency_eval": [
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_right",
+      "brachiocephalic_vein_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "esophagus"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "brachiocephalic_vein_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "ascending_aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "superior_vena_cava",
+      "brachiocephalic_vein_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "esophagus",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "spinal_cord",
+      "vertebrae"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "vertebrae",
+      "spinal_cord"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "brachiocephalic_vein_left",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "brachiocephalic_vein_left",
+      "brachiocephalic_vein_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "brachiocephalic_vein_left",
+      "ascending_aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "brachiocephalic_vein_right",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "brachiocephalic_vein_right",
+      "superior_vena_cava"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "brachiocephalic_vein_right",
+      "brachiocephalic_vein_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ascending_aorta",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ascending_aorta",
+      "brachiocephalic_vein_left"
+     ],
+     "touching_3d": true
+    }
+   ]
+  },
+  {
+   "slice": 62,
+   "anchor": "ap_window",
+   "llm": {
+    "meta": {
+     "model": "deepseek-flash",
+     "usage": {
+      "completion_tokens": 4888,
+      "prompt_tokens": 1417,
+      "total_tokens": 6305,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": null,
+       "audio_tokens": null,
+       "reasoning_tokens": 3082,
+       "rejected_prediction_tokens": null,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": null,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1417
+     },
+     "timestamp": "2026-10-02T00:28:57+0800"
+    },
+    "result": {
+     "slice_summary": "上胸部横断面（主动脉弓／大血管层面，图像为旋转位：胸骨位于图右、脊柱位于图左，x 值越大越靠前，y 值越大越靠患者右侧）。可见双肺上、下叶，气管、食管，主动脉弓、升主动脉、左头臂静脉、上腔静脉、肺动脉，以及胸骨、胸椎与脊髓。",
+     "structures": [
+      {
+       "name": "lung_upper_lobe_left",
+       "adjacent_to": [
+        "lung_lower_lobe_left"
+       ],
+       "spatial_note": "中心位于(204.6, 129.0)，居图像左上方（患者左前偏外侧）；较左肺下叶(140.2, 132.8)位置更靠前，二者表面紧贴，距离0体素。",
+       "teaching_note": "左肺上叶与下叶在此层面直接相贴，其分界与斜裂走行一致，识别时勿把两叶误判为同一叶或把叶间裂当作病变线。"
+      },
+      {
+       "name": "lung_lower_lobe_left",
+       "adjacent_to": [
+        "lung_upper_lobe_left",
+        "aorta"
+       ],
+       "spatial_note": "中心位于(140.2, 132.8)，在左肺上叶之后方（图左侧、层面后部），与上叶相贴（0体素）；其内前缘与主动脉（弓部，193.1, 174.9）相邻。",
+       "teaching_note": "左下叶紧邻主动脉弓与降主动脉起始部，是纵隔病变向肺内侵犯及肺内病变贴邻大血管时的重要定位参照。"
+      },
+      {
+       "name": "lung_upper_lobe_right",
+       "adjacent_to": [
+        "lung_lower_lobe_right",
+        "superior_vena_cava"
+       ],
+       "spatial_note": "中心位于(179.1, 246.8)，居图像右下方（患者右前偏外侧）；与右肺下叶(135.3, 217.7)直接相贴（0体素），后内缘邻近上腔静脉(211.3, 215.3)，表面距约1体素。",
+       "teaching_note": "右肺上叶前内侧紧贴上腔静脉，该区域是判断上腔静脉是否受肺内占位侵犯的关键切面。"
+      },
+      {
+       "name": "lung_lower_lobe_right",
+       "adjacent_to": [
+        "lung_upper_lobe_right"
+       ],
+       "spatial_note": "中心位于(135.3, 217.7)，在右肺上叶之后方，二者表面紧贴、无间隙（0体素）。",
+       "teaching_note": "右肺上、下叶以斜裂分界，本层面两叶相贴处即叶间裂位置，读片时应连续追踪裂的走行以避免叶间积液漏诊。"
+      },
+      {
+       "name": "trachea",
+       "adjacent_to": [],
+       "spatial_note": "中心位于(183.3, 198.5)，居中线附近偏前；与食管(172.0, 183.1)最近，间距约2体素未接触，食管位于其左后方；后方为胸椎与脊髓。",
+       "teaching_note": "气管为含气黑色管腔、壁可见软骨环，是纵隔分区的中央标志；其与食管紧贴，纵隔肿瘤或食管病变常在此界面相互侵犯。"
+      },
+      {
+       "name": "aorta",
+       "adjacent_to": [
+        "brachiocephalic_vein_left",
+        "ascending_aorta"
+       ],
+       "spatial_note": "中心位于(193.1, 174.9)，居纵隔内、气管左前方，本层面代表主动脉弓部；与左头臂静脉(228.7, 207.6)直接相贴（0体素），并与升主动脉(213.7, 187.0)连续相贴（0体素）。",
+       "teaching_note": "主动脉弓位于气管左前方、左头臂静脉跨其前方，是识别弓上三大分支开口与纵隔大血管关系的核心标志。"
+      },
+      {
+       "name": "pulmonary_artery",
+       "adjacent_to": [],
+       "spatial_note": "中心位于(198.1, 158.3)，居左肺门区、主动脉弓前外侧；不与任何结构接触，最靠近左肺上叶，表面距约4.1体素。",
+       "teaching_note": "肺动脉位于左肺门、主动脉弓前方，辨认时注意与左肺门静脉区分：肺动脉与升主动脉关系密切，是判断肺动脉增宽或栓塞的部位。"
+      },
+      {
+       "name": "superior_vena_cava",
+       "adjacent_to": [
+        "lung_upper_lobe_right"
+       ],
+       "spatial_note": "中心位于(211.3, 215.3)，居纵隔右前部（图像右下偏前）；与右肺上叶最近，表面距约1体素，几乎相贴。",
+       "teaching_note": "上腔静脉位于右前纵隔、紧贴右肺上叶，其管径与形态是评估右心回流及上腔静脉综合征的直接依据。"
+      },
+      {
+       "name": "esophagus",
+       "adjacent_to": [],
+       "spatial_note": "中心位于(172.0, 183.1)，位于气管(183.3, 198.5)左后方，两者最近但间距约2体素未接触；后方为胸椎(140.5, 189.6)与脊髓。",
+       "teaching_note": "食管居气管左后方、紧贴脊柱前方，是后纵隔的标志结构；其壁薄、常含气，易被误认为纵隔气肿或淋巴结。"
+      },
+      {
+       "name": "spinal_cord",
+       "adjacent_to": [
+        "vertebrae"
+       ],
+       "spatial_note": "中心位于(135.9, 188.6)，位于椎管内，与椎骨(140.5, 189.6)直接相贴（0体素），居于骨性椎管的后部。",
+       "teaching_note": "脊髓位于椎管中央、四周有脑脊液与硬膜囊包绕，读片时应常规观察椎管是否对称、有无占位或硬膜外受压。"
+      },
+      {
+       "name": "sternum",
+       "adjacent_to": [],
+       "spatial_note": "中心位于(260.0, 198.2)，为层面内最靠前（x 最大）的结构，正处前胸壁中线；其后方与左肺上叶最近，表面距约5.0体素，未接触。",
+       "teaching_note": "胸骨是前胸壁的定位标志，其后方为前纵隔（胸腺区），纵隔前间隙增宽或胸骨破坏常提示前纵隔病变。"
+      },
+      {
+       "name": "vertebrae",
+       "adjacent_to": [
+        "spinal_cord"
+       ],
+       "spatial_note": "中心位于(140.5, 189.6)，为层面内最靠后（x 最小）的结构；与脊髓直接相贴（0体素），包绕于脊髓周围。",
+       "teaching_note": "胸椎位于后纵隔中线、构成胸廓后缘，是判断纵隔病变（尤其后纵隔神经源性肿瘤）与椎管是否相通的关键结构。"
+      },
+      {
+       "name": "brachiocephalic_vein_left",
+       "adjacent_to": [
+        "aorta"
+       ],
+       "spatial_note": "中心位于(228.7, 207.6)，居前纵隔、胸骨后方并偏患者右侧，自左向右横跨；与主动脉（弓部，193.1, 174.9）直接相贴（0体素）。",
+       "teaching_note": "左头臂静脉横跨主动脉弓前方是其特征性走行，是弓上血管与纵隔肿物鉴别时的重要解剖标志。"
+      },
+      {
+       "name": "ascending_aorta",
+       "adjacent_to": [
+        "aorta"
+       ],
+       "spatial_note": "中心位于(213.7, 187.0)，在主动脉（弓部，193.1, 174.9）的前内侧，二者直接延续、表面相贴（0体素）。",
+       "teaching_note": "升主动脉位于纵隔中央偏前，其管径测量是诊断主动脉扩张、动脉瘤及评估主动脉夹层的常规步骤。"
+      }
+     ]
+    }
+   },
+   "geometry_touching_pairs": [
+    [
+     "lung_upper_lobe_left",
+     "lung_lower_lobe_left"
+    ],
+    [
+     "lung_lower_lobe_left",
+     "aorta"
+    ],
+    [
+     "lung_upper_lobe_right",
+     "lung_lower_lobe_right"
+    ],
+    [
+     "lung_upper_lobe_right",
+     "superior_vena_cava"
+    ],
+    [
+     "aorta",
+     "brachiocephalic_vein_left"
+    ],
+    [
+     "aorta",
+     "ascending_aorta"
+    ],
+    [
+     "spinal_cord",
+     "vertebrae"
+    ]
+   ],
+   "geometry_nearest": {
+    "lung_upper_lobe_left": {
+     "nearest": "lung_lower_lobe_left",
+     "distance_voxels": 0.0
+    },
+    "lung_lower_lobe_left": {
+     "nearest": "lung_upper_lobe_left",
+     "distance_voxels": 0.0
+    },
+    "lung_upper_lobe_right": {
+     "nearest": "lung_lower_lobe_right",
+     "distance_voxels": 0.0
+    },
+    "lung_lower_lobe_right": {
+     "nearest": "lung_upper_lobe_right",
+     "distance_voxels": 0.0
+    },
+    "trachea": {
+     "nearest": "esophagus",
+     "distance_voxels": 2.0
+    },
+    "aorta": {
+     "nearest": "brachiocephalic_vein_left",
+     "distance_voxels": 0.0
+    },
+    "pulmonary_artery": {
+     "nearest": "lung_upper_lobe_left",
+     "distance_voxels": 4.1
+    },
+    "superior_vena_cava": {
+     "nearest": "lung_upper_lobe_right",
+     "distance_voxels": 1.0
+    },
+    "esophagus": {
+     "nearest": "trachea",
+     "distance_voxels": 2.0
+    },
+    "spinal_cord": {
+     "nearest": "vertebrae",
+     "distance_voxels": 0.0
+    },
+    "sternum": {
+     "nearest": "lung_upper_lobe_left",
+     "distance_voxels": 5.0
+    },
+    "vertebrae": {
+     "nearest": "spinal_cord",
+     "distance_voxels": 0.0
+    },
+    "brachiocephalic_vein_left": {
+     "nearest": "aorta",
+     "distance_voxels": 0.0
+    },
+    "ascending_aorta": {
+     "nearest": "aorta",
+     "distance_voxels": 0.0
+    }
+   },
+   "adjacency_eval": [
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_right",
+      "superior_vena_cava"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_right",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "brachiocephalic_vein_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "ascending_aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "superior_vena_cava",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "spinal_cord",
+      "vertebrae"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "vertebrae",
+      "spinal_cord"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "brachiocephalic_vein_left",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ascending_aorta",
+      "aorta"
+     ],
+     "touching_3d": true
+    }
+   ]
+  },
+  {
+   "slice": 57,
+   "anchor": "carina",
+   "llm": {
+    "meta": {
+     "model": "deepseek-flash",
+     "usage": {
+      "completion_tokens": 17581,
+      "prompt_tokens": 1549,
+      "total_tokens": 19130,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": null,
+       "audio_tokens": null,
+       "reasoning_tokens": 15374,
+       "rejected_prediction_tokens": null,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": null,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1549
+     },
+     "timestamp": "2026-10-02T00:30:21+0800"
+    },
+    "result": {
+     "slice_summary": "胸部轴位CT（约相当于气管隆突/主肺动脉层面）。图像方位相对标准体位有旋转：像素 x 增大方向为由后向前（前），像素 y 增大方向为由患者左侧向右侧（右）；可据此读出各结构的前后、左右关系。本层同时显示双侧肺上、下叶，气管与主支气管，食管，心脏及大血管（肺动脉干、升主动脉、主动脉、上腔静脉），以及前纵隔胸腺、胸骨和脊柱（椎骨、脊髓）。",
+     "structures": [
+      {
+       "name": "lung_upper_lobe_left",
+       "adjacent_to": [
+        "lung_lower_lobe_left",
+        "bronchi"
+       ],
+       "spatial_note": "中心 (210.8, 124.4)，位于层面左前部（x 偏大、y 最小），即左肺前上部、患者左前侧。与左肺下叶表面距离 0 体素，两者在斜裂处直接相贴；内侧与主支气管相邻（0 体素）。",
+       "teaching_note": "左肺只有斜裂，它是上、下叶唯一的天然分界，沿斜裂连续追踪才能可靠判断病变的肺叶归属。"
+      },
+      {
+       "name": "lung_lower_lobe_left",
+       "adjacent_to": [
+        "lung_upper_lobe_left",
+        "aorta"
+       ],
+       "spatial_note": "中心 (136.1, 129.4)，位于左肺后下部（x 最小、靠后，y 偏小、属左侧）。与左肺上叶直接相贴（0 体素），内侧缘与主动脉相邻，后方紧邻后胸壁胸膜面。",
+       "teaching_note": "左肺下叶内缘紧贴胸主动脉，肺内肿块与主动脉接触面广泛时需与纵隔来源病变相鉴别。"
+      },
+      {
+       "name": "lung_upper_lobe_right",
+       "adjacent_to": [
+        "lung_lower_lobe_right"
+       ],
+       "spatial_note": "中心 (189.1, 245.4)，位于层面最右侧（y 最大）、右肺前上部。与右肺下叶相贴（0 体素）；是距胸骨最近的肺结构（约 5 体素），两者之间仅隔前纵隔脂肪与胸膜。",
+       "teaching_note": "右肺上叶前段紧邻胸骨与前纵隔，是胸骨转移、前纵隔肿瘤最易直接累及的肺叶，勿误判为胸膜外病变。"
+      },
+      {
+       "name": "lung_lower_lobe_right",
+       "adjacent_to": [
+        "lung_upper_lobe_right"
+       ],
+       "spatial_note": "中心 (137.7, 218.2)，位于右肺后下部（x 偏小、靠后，y 偏大、属右侧）。与右肺上叶直接相贴（0 体素），后方构成后肋胸膜面，内侧靠近脊柱旁区。",
+       "teaching_note": "右肺除斜裂外还有水平裂，后方的下叶与脊柱旁沟、后肋膈角关系密切，是坠积性病变与胸腔积液的好发部位。"
+      },
+      {
+       "name": "trachea",
+       "adjacent_to": [
+        "esophagus"
+       ],
+       "spatial_note": "中心 (174.6, 189.1)，位于中线稍偏右、脊柱前方。其后方与食管仅相距约 1 体素，是纵隔内最紧密的毗邻关系之一，两侧为纵隔脂肪。",
+       "teaching_note": "气管后壁与食管仅隔一层薄壁（气管食管沟），纵隔气肿、气管肿瘤向后侵犯或食管穿孔时首先累及此间隙。"
+      },
+      {
+       "name": "bronchi",
+       "adjacent_to": [
+        "lung_upper_lobe_left"
+       ],
+       "spatial_note": "中心 (173.5, 136.0)，位于气管分叉远侧、中线偏左（y 小于中线）。与左肺上叶直接相贴（0 体素），其后内侧为食管、主动脉等纵隔结构。",
+       "teaching_note": "主支气管层面即隆突层面，是纵隔分区的关键标志；左主支气管细长，右主支气管粗短而陡直，异物更易坠入右侧。"
+      },
+      {
+       "name": "heart",
+       "adjacent_to": [
+        "pulmonary_artery",
+        "ascending_aorta"
+       ],
+       "spatial_note": "中心 (197.1, 158.9)，位于中纵隔、中线稍偏左（y 略小于中线）。上方与肺动脉干、升主动脉均直接相邻（表面距离 0 体素），两侧为肺组织，前方为前纵隔。",
+       "teaching_note": "心脏上缘与肺动脉干、升主动脉直接延续，该层面是辨认心包横窦及两大血管轴位关系的理想层面。"
+      },
+      {
+       "name": "aorta",
+       "adjacent_to": [
+        "lung_lower_lobe_left",
+        "pulmonary_artery",
+        "esophagus",
+        "ascending_aorta"
+       ],
+       "spatial_note": "中心 (198.2, 175.9)，位于脊柱前方、中线略偏左。前外方与肺动脉干及升主动脉相连，后方与食管相贴，左侧缘与左肺下叶相邻（均 0 体素）。",
+       "teaching_note": "胸主动脉始终沿脊柱左前方下行，是纵隔内最可靠的“中线偏左”参照，可用来快速判断其他纵隔结构的前后与左右方位。"
+      },
+      {
+       "name": "pulmonary_artery",
+       "adjacent_to": [
+        "heart",
+        "aorta",
+        "ascending_aorta"
+       ],
+       "spatial_note": "中心 (194.3, 156.9)，位于中纵隔前部、升主动脉左侧（y 小于升主动脉，更靠患者左侧），紧邻心脏上方，与心脏、主动脉、升主动脉均直接相邻（0 体素）。",
+       "teaching_note": "肺动脉干位于升主动脉左侧，横断面上两者呈并列的“双管”结构；肺动脉主干径线增宽（>29 mm）提示肺动脉高压。"
+      },
+      {
+       "name": "superior_vena_cava",
+       "adjacent_to": [],
+       "spatial_note": "中心 (206.5, 209.4)，位于中纵隔右前部（y 明显大于中线，属患者右侧），偏前（x 偏大）。本层未与任何已分割结构接触，最近邻为主动脉（约 1.4 体素），其内侧为升主动脉。",
+       "teaching_note": "上腔静脉位于升主动脉右后方、右上纵隔前部，是评估右侧纵隔肿块（淋巴结、胸腺瘤、淋巴瘤）是否造成上腔静脉受压的重要结构。"
+      },
+      {
+       "name": "esophagus",
+       "adjacent_to": [
+        "trachea",
+        "aorta"
+       ],
+       "spatial_note": "中心 (164.0, 178.6)，位于气管后方、中线略偏左（x 小于气管，位置更靠后）。前壁与气管相距约 1 体素，前外方与主动脉相贴。",
+       "teaching_note": "食管居气管与椎体之间、略偏左，是纵隔内位置恒定的后中线结构；管壁增厚或腔内气液平面提示食管病变。"
+      },
+      {
+       "name": "spinal_cord",
+       "adjacent_to": [
+        "vertebrae"
+       ],
+       "spatial_note": "中心 (128.7, 186.7)，位于层面最靠后的中线区（x 最小），被椎骨环绕，与椎骨表面距离 0 体素，周围为脑脊液及硬膜外脂肪。",
+       "teaching_note": "脊髓位于椎管中央，凭借周围脑脊液与硬膜外脂肪的衬托易于辨认；硬膜外脂肪消失或脊髓偏移提示占位、出血或外伤。"
+      },
+      {
+       "name": "sternum",
+       "adjacent_to": [],
+       "spatial_note": "中心 (272.1, 198.3)，位于前胸壁最前、中线处（x 值最大）。本层不与任何已分割结构接触，最近邻为右肺上叶（约 5 体素），其后方为前纵隔脂肪与胸腺区。",
+       "teaching_note": "胸骨是前胸壁的中线骨性标志，其后方前纵隔是胸腺、纵隔气肿与血肿的所在，胸骨骨折或转移灶应在此层面重点观察。"
+      },
+      {
+       "name": "vertebrae",
+       "adjacent_to": [
+        "spinal_cord"
+       ],
+       "spatial_note": "中心 (131.1, 187.3)，位于层面后部中线（x 最小）。椎管包绕脊髓，与脊髓表面距离 0 体素，两侧为椎旁肌及肋椎关节区。",
+       "teaching_note": "椎体是胸部轴位图像左右对称性的骨性基准，读片时先看椎体可迅速发现层面旋转、骨质破坏或转移。"
+      },
+      {
+       "name": "ascending_aorta",
+       "adjacent_to": [
+        "heart",
+        "aorta",
+        "pulmonary_artery"
+       ],
+       "spatial_note": "中心 (216.7, 182.6)，位于中纵隔前部、肺动脉干右侧（y 略大于肺动脉干），与心脏、主动脉、肺动脉干均直接相邻（0 体素）。",
+       "teaching_note": "升主动脉与肺动脉干、右心流出道紧密相贴，管径 >4 cm 提示动脉瘤；其与肺动脉干的相对位置随层面上下移动而变化，需多层面连续观察。"
+      },
+      {
+       "name": "thymus",
+       "adjacent_to": [],
+       "spatial_note": "中心 (254.0, 174.5)，位于前纵隔、胸骨后方（x 接近前胸壁），居中略偏左。本层不与其他已分割结构接触，最近邻为左肺上叶前缘（约 5.8 体素）。",
+       "teaching_note": "胸腺位于前纵隔胸骨后区、成人多退化为脂肪密度，是胸腺瘤、畸胎瘤、淋巴瘤等前纵隔占位的首发部位。"
+      }
+     ]
+    }
+   },
+   "geometry_touching_pairs": [
+    [
+     "lung_upper_lobe_left",
+     "lung_lower_lobe_left"
+    ],
+    [
+     "lung_upper_lobe_left",
+     "bronchi"
+    ],
+    [
+     "lung_lower_lobe_left",
+     "aorta"
+    ],
+    [
+     "lung_upper_lobe_right",
+     "lung_lower_lobe_right"
+    ],
+    [
+     "trachea",
+     "esophagus"
+    ],
+    [
+     "heart",
+     "pulmonary_artery"
+    ],
+    [
+     "heart",
+     "ascending_aorta"
+    ],
+    [
+     "aorta",
+     "pulmonary_artery"
+    ],
+    [
+     "aorta",
+     "esophagus"
+    ],
+    [
+     "aorta",
+     "ascending_aorta"
+    ],
+    [
+     "pulmonary_artery",
+     "ascending_aorta"
+    ],
+    [
+     "spinal_cord",
+     "vertebrae"
+    ]
+   ],
+   "geometry_nearest": {
+    "lung_upper_lobe_left": {
+     "nearest": "lung_lower_lobe_left",
+     "distance_voxels": 0.0
+    },
+    "lung_lower_lobe_left": {
+     "nearest": "lung_upper_lobe_left",
+     "distance_voxels": 0.0
+    },
+    "lung_upper_lobe_right": {
+     "nearest": "lung_lower_lobe_right",
+     "distance_voxels": 0.0
+    },
+    "lung_lower_lobe_right": {
+     "nearest": "lung_upper_lobe_right",
+     "distance_voxels": 0.0
+    },
+    "trachea": {
+     "nearest": "esophagus",
+     "distance_voxels": 1.0
+    },
+    "bronchi": {
+     "nearest": "lung_upper_lobe_left",
+     "distance_voxels": 0.0
+    },
+    "heart": {
+     "nearest": "pulmonary_artery",
+     "distance_voxels": 0.0
+    },
+    "aorta": {
+     "nearest": "ascending_aorta",
+     "distance_voxels": 0.0
+    },
+    "pulmonary_artery": {
+     "nearest": "heart",
+     "distance_voxels": 0.0
+    },
+    "superior_vena_cava": {
+     "nearest": "aorta",
+     "distance_voxels": 1.4
+    },
+    "esophagus": {
+     "nearest": "trachea",
+     "distance_voxels": 1.0
+    },
+    "spinal_cord": {
+     "nearest": "vertebrae",
+     "distance_voxels": 0.0
+    },
+    "sternum": {
+     "nearest": "lung_upper_lobe_right",
+     "distance_voxels": 5.0
+    },
+    "vertebrae": {
+     "nearest": "spinal_cord",
+     "distance_voxels": 0.0
+    },
+    "ascending_aorta": {
+     "nearest": "heart",
+     "distance_voxels": 0.0
+    },
+    "thymus": {
+     "nearest": "lung_upper_lobe_left",
+     "distance_voxels": 5.8
+    }
+   },
+   "adjacency_eval": [
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "bronchi"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_right",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "trachea",
+      "esophagus"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "bronchi",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "pulmonary_artery"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "ascending_aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "pulmonary_artery"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "esophagus"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "ascending_aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "pulmonary_artery",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "pulmonary_artery",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "pulmonary_artery",
+      "ascending_aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "esophagus",
+      "trachea"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "esophagus",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "spinal_cord",
+      "vertebrae"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "vertebrae",
+      "spinal_cord"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ascending_aorta",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ascending_aorta",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ascending_aorta",
+      "pulmonary_artery"
+     ],
+     "touching_3d": true
+    }
+   ]
+  },
+  {
+   "slice": 34,
+   "anchor": "hilum_heart",
+   "llm": {
+    "meta": {
+     "model": "deepseek-flash",
+     "usage": {
+      "completion_tokens": 11628,
+      "prompt_tokens": 1418,
+      "total_tokens": 13046,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": null,
+       "audio_tokens": null,
+       "reasoning_tokens": 9601,
+       "rejected_prediction_tokens": null,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": null,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1418
+     },
+     "timestamp": "2026-10-02T00:31:26+0800"
+    },
+    "result": {
+     "slice_summary": "胸部轴位CT（大致相当于四腔心/心室中部层面），显示方位相对标准轴位旋转约90°：图像左侧为脊柱及后纵隔，右侧为前胸壁，上方为患者左侧、下方为患者右侧。层面内可见左肺上叶与下叶、右肺中叶与下叶、心脏四腔（左右心房、左右心室）、降主动脉、肺静脉、食管、脊髓与椎体；分割引擎判定左肺上下叶之间、左肺下叶与降主动脉、右肺中下叶之间、主动脉与食管、脊髓与椎体、以及各心腔之间均为直接接触，肺静脉则以约5体素贴近左肺下叶。",
+     "structures": [
+      {
+       "name": "lung_upper_lobe_left",
+       "adjacent_to": [
+        "lung_lower_lobe_left"
+       ],
+       "spatial_note": "中心像素(184, 88)，位于图像上部前份，即患者左肺前部；其最近邻为左肺下叶(137, 113)，表面距离0体素，二者直接贴邻并以斜裂为界。",
+       "teaching_note": "左肺只有一条斜裂，左肺上叶（含舌叶区）在轴位上位于斜裂前方，辨认斜裂走行是判断病灶肺叶归属的关键。"
+      },
+      {
+       "name": "lung_lower_lobe_left",
+       "adjacent_to": [
+        "lung_upper_lobe_left",
+        "aorta"
+       ],
+       "spatial_note": "中心像素(137, 113)，位于图像左上部、即左肺上叶(184, 88)的后方（患者左后）；与降主动脉(148, 155)表面距离0体素，直接贴邻，是本层唯一与主动脉接触的肺组织。",
+       "teaching_note": "左肺下叶紧邻降主动脉，下叶后基底段病变可侵及主动脉，放疗或手术规划时必须评估这一毗邻关系。"
+      },
+      {
+       "name": "lung_middle_lobe_right",
+       "adjacent_to": [
+        "lung_lower_lobe_right"
+       ],
+       "spatial_note": "中心像素(242, 240)，位于图像下部的偏前份，即患者右前肺野；与右肺下叶(152, 243)表面距离0体素，直接贴邻。",
+       "teaching_note": "右肺中叶是右肺最小的肺叶，由水平裂与斜裂共同围成，轴位上仅见于心脏前方的中下部层面，是最易发生肺不张的肺叶之一。"
+      },
+      {
+       "name": "lung_lower_lobe_right",
+       "adjacent_to": [
+        "lung_middle_lobe_right"
+       ],
+       "spatial_note": "中心像素(152, 243)，位于图像下部偏后份，即患者右后肺野，在中叶(242, 240)的后方；与右肺中叶表面距离0体素，直接贴邻。",
+       "teaching_note": "仰卧位时右肺下叶位置最低，是误吸和坠积性肺炎的好发肺叶，读片时应重点观察其后基底段。"
+      },
+      {
+       "name": "heart",
+       "adjacent_to": [
+        "atrium_left",
+        "atrium_right",
+        "ventricle_left",
+        "ventricle_right"
+       ],
+       "spatial_note": "中心像素(219, 151)，位于中纵隔中心；与左心室(213, 126)、右心室(251, 156)、左心房(185, 165)、右心房(216, 192)四腔均判定直接接触，构成四腔心排列。",
+       "teaching_note": "轴位四腔层面上右心室最靠前、左心室其后偏左，两心房位于最后方，按房室顺序逐腔辨认可避免把扩张的右心误读为心包积液。"
+      },
+      {
+       "name": "aorta",
+       "adjacent_to": [
+        "lung_lower_lobe_left",
+        "esophagus"
+       ],
+       "spatial_note": "中心像素(148, 155)，位于后纵隔偏患者左侧；与左肺下叶(137, 113)及食管(160, 175)均判定直接接触，与食管的最近距离约1体素。",
+       "teaching_note": "降主动脉位于脊柱左前方、食管左侧，是后纵隔的定位标志，其壁内钙化、内膜片及与食管的紧邻关系是急诊读片要点。"
+      },
+      {
+       "name": "pulmonary_vein",
+       "adjacent_to": [],
+       "spatial_note": "中心像素(162, 141)，位于左心房与左肺之间、降主动脉(148, 155)的前上方；本层未判定与任何结构直接接触，其最近邻为左肺下叶，表面距离约5体素。",
+       "teaching_note": "肺静脉汇入左心房，是房颤消融的靶点，术中需先确认肺静脉开口位置及其与左心耳、食管的距离。"
+      },
+      {
+       "name": "esophagus",
+       "adjacent_to": [
+        "aorta"
+       ],
+       "spatial_note": "中心像素(160, 175)，位于后纵隔、椎体(118, 177)前方约40像素处；与降主动脉(148, 155)表面距离约1体素并判定直接贴邻，本层未与左心房直接接触。",
+       "teaching_note": "食管壁薄、位置随呼吸和蠕动变化，紧邻左心房与降主动脉，是纵隔放疗剂量限制和心房-食管瘘风险的核心结构。"
+      },
+      {
+       "name": "spinal_cord",
+       "adjacent_to": [
+        "vertebrae"
+       ],
+       "spatial_note": "中心像素(111, 177)，位于图像最左侧的椎管内、椎体(118, 177)轮廓内偏后；与椎体最近距离约1体素，判定为直接贴邻。",
+       "teaching_note": "脊髓在轴位上呈均匀软组织密度、周围有脑脊液环绕，评估椎管狭窄或骨折移位时必须与椎体后缘联合观察。"
+      },
+      {
+       "name": "vertebrae",
+       "adjacent_to": [
+        "spinal_cord"
+       ],
+       "spatial_note": "中心像素(118, 177)，位于图像左侧（后正中）的骨性结构处，环绕脊髓(111, 177)，二者表面距离约1体素并判定直接接触。",
+       "teaching_note": "椎体是胸部轴位CT最重要的骨性定位标志，可据此推断层面高度（如隆突、房室沟、膈肌水平）。"
+      },
+      {
+       "name": "atrium_left",
+       "adjacent_to": [
+        "heart",
+        "atrium_right",
+        "ventricle_left"
+       ],
+       "spatial_note": "中心像素(185, 165)，位于心脏后份、房室中心偏患者左；与右心房(216, 192)、左心室(213, 126)及心脏本身均判定直接接触，其后方为食管与降主动脉所在的后纵隔（本层未判定接触）。",
+       "teaching_note": "左心房是心脏最靠后的腔室，其后壁与食管紧邻，是房颤消融中评估食管损伤及心房-食管瘘风险的关键结构。"
+      },
+      {
+       "name": "atrium_right",
+       "adjacent_to": [
+        "heart",
+        "atrium_left",
+        "ventricle_right"
+       ],
+       "spatial_note": "中心像素(216, 192)，位于图像下部偏后，即患者右后方，在左心房(185, 165)的更右侧、右心室(251, 156)的后方；与二者及心脏均判定直接接触。",
+       "teaching_note": "右心房接受上下腔静脉与冠状静脉窦回流，位置最靠右后，是中心静脉置管与起搏导线定位的参照腔室。"
+      },
+      {
+       "name": "ventricle_left",
+       "adjacent_to": [
+        "heart",
+        "atrium_left"
+       ],
+       "spatial_note": "中心像素(213, 126)，位于图像上部偏前份，即患者左前方，在左心房(185, 165)的前方；与左心房及心脏判定直接接触。",
+       "teaching_note": "左心室壁最厚（约8–12 mm）、呈圆形并构成心尖，其与右心室间的室间隔是判断心肌肥厚与心室转位的要点。"
+      },
+      {
+       "name": "ventricle_right",
+       "adjacent_to": [
+        "heart",
+        "atrium_right"
+       ],
+       "spatial_note": "中心像素(251, 156)，位于图像最右侧，即全层最靠前的心腔，与右心房(216, 192)后下方、左心房(185, 165)相距较远；与右心房及心脏判定直接接触。",
+       "teaching_note": "右心室最靠前、壁最薄（约3–5 mm）且紧贴前胸壁，是心包穿刺和心包积液时最先受压的腔室。"
+      }
+     ]
+    }
+   },
+   "geometry_touching_pairs": [
+    [
+     "lung_upper_lobe_left",
+     "lung_lower_lobe_left"
+    ],
+    [
+     "lung_lower_lobe_left",
+     "aorta"
+    ],
+    [
+     "lung_middle_lobe_right",
+     "lung_lower_lobe_right"
+    ],
+    [
+     "heart",
+     "atrium_left"
+    ],
+    [
+     "heart",
+     "atrium_right"
+    ],
+    [
+     "heart",
+     "ventricle_left"
+    ],
+    [
+     "heart",
+     "ventricle_right"
+    ],
+    [
+     "aorta",
+     "esophagus"
+    ],
+    [
+     "spinal_cord",
+     "vertebrae"
+    ],
+    [
+     "atrium_left",
+     "atrium_right"
+    ],
+    [
+     "atrium_left",
+     "ventricle_left"
+    ],
+    [
+     "atrium_right",
+     "ventricle_right"
+    ]
+   ],
+   "geometry_nearest": {
+    "lung_upper_lobe_left": {
+     "nearest": "lung_lower_lobe_left",
+     "distance_voxels": 0.0
+    },
+    "lung_lower_lobe_left": {
+     "nearest": "lung_upper_lobe_left",
+     "distance_voxels": 0.0
+    },
+    "lung_middle_lobe_right": {
+     "nearest": "lung_lower_lobe_right",
+     "distance_voxels": 0.0
+    },
+    "lung_lower_lobe_right": {
+     "nearest": "lung_middle_lobe_right",
+     "distance_voxels": 0.0
+    },
+    "heart": {
+     "nearest": "atrium_left",
+     "distance_voxels": 0.0
+    },
+    "aorta": {
+     "nearest": "lung_lower_lobe_left",
+     "distance_voxels": 0.0
+    },
+    "pulmonary_vein": {
+     "nearest": "lung_lower_lobe_left",
+     "distance_voxels": 5.0
+    },
+    "esophagus": {
+     "nearest": "aorta",
+     "distance_voxels": 1.0
+    },
+    "spinal_cord": {
+     "nearest": "vertebrae",
+     "distance_voxels": 1.0
+    },
+    "vertebrae": {
+     "nearest": "spinal_cord",
+     "distance_voxels": 1.0
+    },
+    "atrium_left": {
+     "nearest": "heart",
+     "distance_voxels": 0.0
+    },
+    "atrium_right": {
+     "nearest": "heart",
+     "distance_voxels": 0.0
+    },
+    "ventricle_left": {
+     "nearest": "heart",
+     "distance_voxels": 0.0
+    },
+    "ventricle_right": {
+     "nearest": "heart",
+     "distance_voxels": 0.0
+    }
+   },
+   "adjacency_eval": [
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_middle_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_right",
+      "lung_middle_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "atrium_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "atrium_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "ventricle_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "ventricle_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "esophagus"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "esophagus",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "spinal_cord",
+      "vertebrae"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "vertebrae",
+      "spinal_cord"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "atrium_left",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "atrium_left",
+      "atrium_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "atrium_left",
+      "ventricle_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "atrium_right",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "atrium_right",
+      "atrium_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "atrium_right",
+      "ventricle_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ventricle_left",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ventricle_left",
+      "atrium_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ventricle_right",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ventricle_right",
+      "atrium_right"
+     ],
+     "touching_3d": true
+    }
+   ]
+  }
+ ]
+}

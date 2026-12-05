@@ -1,0 +1,124 @@
+{
+ "case": "valid_101_b_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 37,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 180,
+      "total_tokens": 3700
+     },
+     "timestamp": "2026-09-21T23:36:01+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "slice_summary中出现“图像逆时针旋转90度显示，左侧为背侧，右侧为腹侧，上方为左侧，下方为右侧”的描述，在无特定几何事实支持的情况下属于严重的图像方位幻觉，违背标准轴位CT的阅片常识，会严重误导初学者。",
+      "左肺下叶的空间描述“内侧紧邻降主动脉的左后方”存在语病且易引起歧义，建议修改为“内侧紧邻降主动脉，位于降主动脉的左后方”或“降主动脉位于其内侧前方”。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 63,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1858,
+      "completion_tokens": 229,
+      "total_tokens": 4104
+     },
+     "timestamp": "2026-09-21T23:35:45+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "命名不够严谨：'aorta' 在自身条目的描述中未明确指出是降主动脉，仅在 'ascending_aorta' 的条目中才补充说明为'主动脉（降部）'，容易引起混淆。",
+      "空间毗邻描述略显牵强：受限于输入的毗邻对，将升主动脉与降主动脉描述为直接'紧邻其前方/后方'不完全符合真实解剖（两者之间通常有气管分叉、左右肺动脉等结构相隔）。",
+      "层面解剖常识冲突：气管（分叉以上）与心脏主体通常不会在同一标准横断面上同时出现。虽然这是基于给定几何事实生成的，但 slice_summary 中称'该层面展示了胸部中段的核心解剖结构'忽略了这一纵向跨度过大的问题。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1383,
+      "completion_tokens": 36,
+      "total_tokens": 3027
+     },
+     "timestamp": "2026-09-21T23:35:23+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 77,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2244,
+      "completion_tokens": 153,
+      "total_tokens": 4144
+     },
+     "timestamp": "2026-09-21T23:35:06+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间描述中直接使用了“约3个体素”这种底层图像处理术语（见于胸骨、左颈总动脉的描述），属于原始数据泄露，不符合临床解剖学图谱的专业表述规范。",
+      "层面总结中描述该层为“主动脉弓上方的上纵隔层面”，但结构列表中却包含了“升主动脉（ascending_aorta）”和“主动脉（aorta）”，层面整体定位的总结与实际包含的结构存在轻微矛盾。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 95,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1274,
+      "completion_tokens": 145,
+      "total_tokens": 2465
+     },
+     "timestamp": "2026-09-21T23:34:47+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 4,
+     "issues": [
+      "双侧颈总动脉的空间方位描述有误：解剖学上颈总动脉通常位于气管的侧方或前外侧，而非描述中的‘左后方’或‘右后方’。",
+      "该层面（胸廓入口/颈胸交界处）遗漏了重要的静脉结构（如颈内静脉、锁骨下静脉或头臂静脉），这些静脉在中心静脉置管等临床操作中具有重要意义。"
+     ]
+    }
+   }
+  }
+ ]
+}

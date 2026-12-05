@@ -1,0 +1,121 @@
+{
+ "case": "valid_1027_a_1",
+ "slices": [
+  {
+   "slice": 50,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1590,
+      "completion_tokens": 297,
+      "total_tokens": 7011
+     },
+     "timestamp": "2026-10-02T15:44:31+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的方位解析错误：生成器将横断面图像的X轴（左右方向）完全错误地理解为“上下”方向。例如，将X坐标较小的左颈总动脉(148)描述为“上部”，将X坐标较大的右颈总动脉(193)和右锁骨下动脉(217)描述为“下方”，将X坐标极大的心影(335)描述为“最下方”。同一横断面内不存在上下关系。",
+      "逻辑与常识冲突：既然心影在当前二维切面内有坐标，说明其存在于该层面，但描述却称“远低于颈部各结构”、“远离心脏平面”，自相矛盾。实际上心影的X坐标(335)位于极右侧，极可能是AI识别错误（如将右侧肩部结构误认），图谱不应将其强行解释为“下方”。",
+      "解剖描述不严谨：描述“甲状腺位于气管前方”不够全面。甲状腺包含峡部和两侧叶，侧叶包绕气管两侧，这也是其能与右颈总动脉直接相贴的解剖基础。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 42,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2538,
+      "completion_tokens": 227,
+      "total_tokens": 8450
+     },
+     "timestamp": "2026-10-02T15:45:23+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面定位与解剖常识冲突：摘要将层面定位为“胸廓入口/上纵隔（约T1–T2水平）”，且在左肺下叶的教学提示中称“肺尖层面同时见到上、下叶”。实际上，升主动脉、上腔静脉及左肺下叶背段的出现，明确提示该层面已达到主动脉弓或更低水平（约T4-T5），左肺下叶不可能在真正的“肺尖/T1-T2”层面出现。",
+      "局部毗邻描述不准确：左锁骨下动脉（subclavian_artery_left）的空间描述称其位于“气管左前方”，但在正常解剖中，左锁骨下动脉应位于气管的左侧偏后方（气管左前方通常为左颈总动脉）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 39,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1966,
+      "completion_tokens": 36,
+      "total_tokens": 5942
+     },
+     "timestamp": "2026-10-02T15:45:56+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 36,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2658,
+      "completion_tokens": 36,
+      "total_tokens": 4625
+     },
+     "timestamp": "2026-10-02T15:46:13+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 25,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2236,
+      "completion_tokens": 302,
+      "total_tokens": 8422
+     },
+     "timestamp": "2026-10-02T15:47:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "心脏各房室的坐标与相对位置完全违背解剖常识：根据坐标，右心房（x=199）位于左心房（x=170）的图像右侧（即患者左侧）；右心室（y=152）位于左心室（y=120）的后方，而正常解剖中右心室应为最靠前的心腔。",
+      "肺叶的坐标与方位描述存在严重的左右颠倒与前后错乱：右肺中叶（x=212）被描述为“位于图像偏右”（即患者左侧），且 y=243 被描述为“后下部”，这与其 teaching_note 中“位于右肺前内侧”的正确常识直接自相矛盾；左肺下叶（x=123）被错误地描述为“图像偏左”（即患者右侧）。",
+      "空间定位描述（spatial_note）完全依赖于混乱的坐标数据，导致大量“偏左/偏右”、“前/后”的描述与解剖结构的命名（如右肺、左心室等）产生严重冲突，极易误导读者。"
+     ]
+    }
+   }
+  }
+ ]
+}

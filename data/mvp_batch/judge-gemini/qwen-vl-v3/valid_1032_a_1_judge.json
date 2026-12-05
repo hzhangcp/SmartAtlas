@@ -1,0 +1,135 @@
+{
+ "case": "valid_1032_a_1",
+ "slices": [
+  {
+   "slice": 117,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1184,
+      "completion_tokens": 102,
+      "total_tokens": 2306
+     },
+     "timestamp": "2026-10-02T16:14:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重解剖学常识错误：椎体位于脊髓前方，构成椎管前壁，而输出中描述椎体位于脊髓后方并构成椎管后壁与侧壁。",
+      "严重解剖学常识错误：左颈总动脉正常位于甲状腺左叶的后外侧，而输出中描述其位于甲状腺左叶内侧偏前。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 95,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2984,
+      "completion_tokens": 258,
+      "total_tokens": 6473
+     },
+     "timestamp": "2026-10-02T16:15:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "气管与食管的方位关系错误：解剖上气管位于食管前方，而非输出中所述的‘气管紧邻食管左侧’、‘食管左侧紧贴气管’。",
+      "主动脉与食管的方位关系严重错误：主动脉弓位于气管和食管的左侧，输出却描述为‘主动脉与食管右缘相邻’、‘食管右侧紧贴主动脉弓’，左右关系完全颠倒。",
+      "右下肺叶毗邻描述违背解剖常识：输出称右下肺叶‘内侧邻近食管与降主动脉’，但降主动脉位于左侧后纵隔，右下肺叶不可能与其邻近。",
+      "方位描述存在自相矛盾：在主动脉的描述中，既称其‘位于中线偏左’，又称其‘与食管右缘相邻’（食管本身位于中线附近），逻辑不能自洽。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 92,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2288,
+      "completion_tokens": 281,
+      "total_tokens": 3933
+     },
+     "timestamp": "2026-10-02T16:15:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "左上叶（lung_upper_lobe_left）的空间描述称其位于'主动脉右侧'，方位严重错误，左肺应在主动脉的左侧（外侧）。",
+      "右下叶（lung_lower_lobe_right）的教学笔记称'与右上叶以水平裂分隔'，解剖常识错误，右下叶与右上叶由斜裂分隔，水平裂分隔的是右上叶与右中叶。",
+      "肺动脉（pulmonary_artery）的教学笔记称'主肺动脉干在主动脉弓上方呈人字形分叉'，解剖常识错误，肺动脉干及其分叉位于主动脉弓下方。",
+      "食管（esophagus）的空间描述称'紧贴主动脉左侧'，方位错误，在主动脉弓水平，主动脉弓跨过食管左侧，食管应在主动脉的右侧。",
+      "主动脉（aorta）的空间描述称'紧邻升主动脉右侧'，方位错误，主动脉弓通常位于升主动脉的左后方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 88,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2816,
+      "completion_tokens": 315,
+      "total_tokens": 5233
+     },
+     "timestamp": "2026-10-02T16:15:43+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "肺动脉干位置及毗邻描述严重错误：描述称肺动脉干“位置略高于主动脉弓”及“位于其右前方”，违背解剖常识，肺动脉干应位于主动脉弓下方及升主动脉的左后方/左侧。",
+      "食管与主动脉相对位置错误：描述称食管位于“主动脉左侧”，实际上在纵隔内食管位于降主动脉及主动脉弓的右侧。",
+      "层面高度与包含结构存在矛盾：Summary称该层面位于“主动脉弓水平”，但结构中却出现了“主支气管（气管分叉下方）”。正常解剖中主动脉弓高于气管隆突，典型的弓部层面不应看到主支气管。",
+      "主动脉结构描述自相矛盾：既描述aorta为“典型C形弯曲”的主动脉弓，又将其与“升主动脉”作为并列的独立结构描述，且称升主动脉位于主动脉弓右侧，不符合横断层解剖特征。",
+      "气管与食管相对位置描述不准确：描述称食管紧贴气管“左侧”，实际上食管主要位于气管的正后方（可略偏左）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3960,
+      "completion_tokens": 284,
+      "total_tokens": 7130
+     },
+     "timestamp": "2026-10-02T16:16:10+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "椎体和脊髓的方位描述存在严重常识错误：在横断面（轴位）CT中，脊柱应位于图像中线后方（正下方），而文本描述椎体“位于图像最左侧”，完全违背影像解剖常识。",
+      "层面解剖逻辑矛盾（幻觉）：总结及“心脏”、“升主动脉”的描述中多次提及“主动脉弓”并称其与心脏紧贴。在已经显示左右心室的偏下层面上，主动脉弓位于更上方，不可能与心室同层出现并紧贴。",
+      "心腔及大血管空间方位错误：右心室是心脏最靠前的结构，文本却描述为“位于心脏右下方”；肺动脉干通常位于升主动脉左侧偏前，文本却描述为“前方偏右”。",
+      "主动脉解剖关系解释不合理：文本将aorta描述为“降主动脉起始段”，却又称其紧贴“左心室”和“升主动脉”。降主动脉起始段位于较高层面，不可能与左心室直接相邻。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "case": "valid_1025_c_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 46,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3193,
+      "completion_tokens": 276,
+      "total_tokens": 6375
+     },
+     "timestamp": "2026-09-21T23:39:53+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "解剖常识错误：对右肺上叶（lung_upper_lobe_right）的空间描述“位于右侧胸腔后部，前方紧邻右肺下叶”严重违背解剖学常识。正常情况下，斜裂将右肺分为前上的上/中叶和后下的下叶，因此右肺下叶应位于后部，上叶位于前部。",
+      "层面定位矛盾：Slice summary 中准确指出该层面展示了“心脏四腔室”（属于较低的心室层面），但对支气管（bronchi）的描述却称其位于“分叉处”（即气管隆突水平，位置较高），两者在同一横断面上存在明显的解剖高度矛盾。此处的支气管应为下叶支气管分支。",
+      "幻觉信息：在主动脉（aorta）、食管（esophagus）、脊髓（spinal_cord）及椎骨（vertebrae）的空间描述中，无中生有地编造了“距离1体素”的具体数值，超出了给定几何事实的范围。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2163,
+      "completion_tokens": 186,
+      "total_tokens": 4308
+     },
+     "timestamp": "2026-09-21T23:39:25+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "层面定位存在轻微矛盾：总结中称此为'主肺动脉窗层面'，但结构中出现了'heart'（并描述为心室/心房基底部），通常主肺动脉窗层面较高，不应显示心室/心房，该层面更可能是肺动脉分叉或主动脉根部层面。",
+      "aorta（主动脉）的空间描述'位于纵隔中部气管左前方'不够准确。由于已有独立的ascending_aorta（升主动脉）标签，此处的aorta若指代降主动脉，应位于气管左后方；若指代主动脉弓，则通常高于主肺动脉窗层面。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 74,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1644,
+      "completion_tokens": 346,
+      "total_tokens": 3775
+     },
+     "timestamp": "2026-09-21T23:39:06+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "层面总结中声称'图像显示方向已逆时针旋转90度，左侧为背侧，右侧为腹侧'，这严重违背了临床标准CT轴位阅片习惯（上方为前/腹侧，下方为后/背侧），极易对住院医师造成空间认知误导。",
+      "空间描述中大量使用'表面距离X.X体素'等底层图像处理术语，不符合临床影像解剖学的表述规范，降低了教学适切性。",
+      "结构命名不够严谨：同一层面同时出现了'aorta'和'ascending_aorta'。在主动脉弓下层面，应明确区分为升主动脉（ascending aorta）和降主动脉（descending aorta），单独使用'aorta'指代不明。",
+      "胸骨（sternum）的空间描述'最靠近右后方的右肺上叶'不符合解剖常识。胸骨正后方应为前纵隔结构（如胸腺残余、脂肪间隙）及大血管，右肺上叶并非其最直接或最重要的毗邻。",
+      "食管（esophagus）描述为'最靠近左前方的血管主动脉'不够准确。在主动脉弓下层面，食管的左前方通常是气管或左主支气管，而降主动脉通常位于其左侧或左后方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 80,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2360,
+      "completion_tokens": 317,
+      "total_tokens": 7585
+     },
+     "timestamp": "2026-09-21T23:38:46+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间方位描述存在严重常识错误：总结中称“图像显示方向已逆时针旋转90度，左侧为后，右侧为前，上方为左，下方为右”，这种坐标映射在标准CT（由足向头侧观察）中属于镜像翻转后的结果，违背了放射学标准阅片习惯，极易误导初学者。",
+      "层面整体定位与解剖常识矛盾：总结将该层面定性为“主动脉弓上水平”，但结构列表中却同时出现了“肺动脉”和“升主动脉”。肺动脉解剖位置在主动脉弓下方，通常不可能在典型的弓上水平与三大分支同时出现。",
+      "幻觉具体数值：在气管、食管、脊髓、胸骨的描述中，无中生有地捏造了具体的“体素距离”（如2.0体素、10.2体素），这些信息既不在给定事实中，也不符合解剖学描述规范。",
+      "局部方位描述不严谨：将肺动脉笼统描述为“位于主动脉左后方”不够准确（肺动脉干位于升主动脉左前方，右肺动脉位于升主动脉后方，左肺动脉位于降主动脉前方）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1783,
+      "completion_tokens": 219,
+      "total_tokens": 3914
+     },
+     "timestamp": "2026-09-21T23:38:00+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 4,
+     "issues": [
+      "层面总结（slice_summary）中出现了严重的图像显示方向幻觉（描述为'图像左侧为背侧，右侧为腹侧，上方为患者左侧，下方为患者右侧'）。这不仅违背了常规轴位CT的阅片习惯，也与具体结构描述中使用的标准解剖方位（如椎骨位于背侧、甲状腺位于气管前方）相矛盾，容易对初学者造成严重误导。",
+      "在颈胸交界处（上纵隔）层面，除了动脉外，通常还会有重要的静脉结构（如双侧头臂静脉或颈内静脉下段），输出中完全未提及静脉结构（虽可能受限于底层算法的分割目标，但从解剖图谱的完整性来看存在轻微遗漏）。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "case": "valid_101_b_1",
+ "slices": [
+  {
+   "slice": 95,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1763,
+      "completion_tokens": 122,
+      "total_tokens": 4681
+     },
+     "timestamp": "2026-10-02T15:38:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "椎体的teaching_note中称'椎体是本层面唯一的骨性标志'，但胸廓入口/上纵隔层面通常还可见第一肋、胸骨柄或锁骨等其他骨性结构，且在左肺上叶的teaching_note中已经提及了'第一肋圈内'，存在上下文矛盾与解剖学表述不严谨。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 77,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3160,
+      "completion_tokens": 115,
+      "total_tokens": 10741
+     },
+     "timestamp": "2026-10-02T15:39:21+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "右头臂静脉（brachiocephalic_vein_right）的空间描述中提到‘向头侧延续为上腔静脉’存在解剖学常识错误。头臂静脉的血液流向心脏，因此应是向足侧（尾侧）延续并汇合成上腔静脉，而非向头侧。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1612,
+      "completion_tokens": 258,
+      "total_tokens": 3644
+     },
+     "timestamp": "2026-10-02T15:39:41+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 4,
+     "issues": [
+      "椎体（vertebrae）的方位描述存在明显常识错误：椎体主要位于脊髓前方（标准轴位图像的下方），而输出中描述为“位于脊髓周围/后方（图像左侧）”，脊柱应居于图像中线，而非图像左侧。",
+      "层面定位与解剖结构存在矛盾：摘要中定位为“气管隆嵴附近层面”，但结构描述中将aorta描述为“主动脉（弓部）”且与升主动脉紧邻（距离0-1体素）。在真正的隆嵴层面，升主动脉与降主动脉通常是分离的；若两者紧邻，则应为更高的主动脉弓层面。",
+      "升主动脉（ascending_aorta）的方位描述略欠准确：描述为“气管右前方（右侧纵隔）”，实际上升主动脉多位于气管正前方或略偏右，真正的右前纵隔结构是上腔静脉。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 63,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2365,
+      "completion_tokens": 36,
+      "total_tokens": 4030
+     },
+     "timestamp": "2026-10-02T15:39:58+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 37,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2670,
+      "completion_tokens": 254,
+      "total_tokens": 9279
+     },
+     "timestamp": "2026-10-02T15:40:53+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "空间方位描述存在严重的解剖学左右颠倒错误。例如，右肺中叶被描述为“位于图像下部偏右”（放射学惯例中图像右侧为患者左侧）；右心室被描述为位于心脏中心的“右侧”（实应为图像左侧，即患者右侧）。",
+      "结构间的相对位置描述违背解剖常识。例如，描述左肺下叶位于左肺上叶的“左下方”（将其置于图像左侧/患者右侧）；描述右心室位于右心房的“右上方”（右心室应在右心房的左前侧/患者右前侧）。",
+      "心脏各腔室的前后关系推断错误。根据空间描述推导出的位置关系（如左心室比右心室更靠前，右心房比左心房更靠后）与真实解剖（右心室最靠前，左心房最靠后）完全矛盾。"
+     ]
+    }
+   }
+  }
+ ]
+}

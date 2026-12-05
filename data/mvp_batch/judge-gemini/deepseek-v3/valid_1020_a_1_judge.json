@@ -1,0 +1,123 @@
+{
+ "case": "valid_1020_a_1",
+ "slices": [
+  {
+   "slice": 100,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1455,
+      "completion_tokens": 191,
+      "total_tokens": 3962
+     },
+     "timestamp": "2026-10-02T15:39:02+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 4,
+     "issues": [
+      "图像方向描述存在严重误导：slice_summary中“图像顺时针旋转90度显示（右侧为前，上方为患者左侧）”违背常规轴位CT的阅片习惯（通常上方为前，右侧为患者左侧），属于无中生有的错误表述。",
+      "颈总动脉解剖方位描述错误且自相矛盾：左、右颈总动脉的spatial_note称其“位于气管前方左侧/右侧”，解剖常识中颈总动脉应位于气管侧方或后外侧；同时左颈总动脉的teaching_note又称“位于气管外侧”，同一结构的描述前后矛盾。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 87,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3023,
+      "completion_tokens": 99,
+      "total_tokens": 7964
+     },
+     "timestamp": "2026-10-02T15:39:39+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "右头臂静脉的 teaching_note 中描述‘注意其内侧与右上叶肺相邻’存在解剖方位错误。右上叶肺应位于右头臂静脉的外侧，而非内侧（纵隔结构在内侧，肺在外侧）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 80,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2384,
+      "completion_tokens": 36,
+      "total_tokens": 4062
+     },
+     "timestamp": "2026-10-02T15:39:54+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 74,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2437,
+      "completion_tokens": 274,
+      "total_tokens": 6934
+     },
+     "timestamp": "2026-10-02T15:40:32+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "对 `aorta`（主动脉）和 `ascending_aorta`（升主动脉）同时出现且相邻的处理较为机械。未在教学提示中解释这种标签共存的解剖学意义（例如是否为主动脉根部或弓部），导致“主动脉与升主动脉相邻”的表述在常规解剖认知中略显怪异。",
+      "方位描述存在轻微不准确：根据坐标，肺动脉（y=138）位于心脏（y=140）的左侧。相对于心脏主体，左侧通常为左侧或前外侧/后外侧，但文本将其描述为“后内侧”。",
+      "胸腺与左肺上叶的“距离约 2.2 体素”存在数值幻觉嫌疑。若基于给定的质心坐标（199,150 与 149,100）计算，两者距离约为70体素；若该数值指代边缘最短距离，则文本中未明确说明，易对读者造成误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 51,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2584,
+      "completion_tokens": 190,
+      "total_tokens": 5299
+     },
+     "timestamp": "2026-10-02T15:40:56+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "右肺中叶（lung_middle_lobe_right）方位描述错误：右肺中叶在解剖上应位于右肺前部，文本描述为“中后区域”严重违背解剖常识。",
+      "左肺下叶（lung_lower_lobe_left）方位描述错误：双肺下叶均主要位于胸腔后部，文本描述其“位于中前部”不符合解剖常识。",
+      "左心室（ventricle_left）方位描述错误：左心室主要位于心脏的左后方，心脏最靠前的结构应为右心室，描述左心室“位于心脏前部”不准确。"
+     ]
+    }
+   }
+  }
+ ]
+}

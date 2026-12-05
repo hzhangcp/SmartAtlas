@@ -1,0 +1,107 @@
+{
+  "experiment": "Ontology-corrected conservative sensitivity with patient-cluster bootstrap",
+  "ontology_revision": "canonical keys resolve exactly; left/right main bronchi and ascending aorta map to specific canonical classes",
+  "historical_results_preserved": true,
+  "no_api_calls": true,
+  "arms": {
+    "2d": {
+      "volume": {
+        "precision_all_claims_fail_if_unverifiable": 0.5673,
+        "patient_cluster_ci95": [
+          0.5175,
+          0.6116
+        ]
+      },
+      "video": {
+        "precision_all_claims_fail_if_unverifiable": 0.5358,
+        "patient_cluster_ci95": [
+          0.5012,
+          0.5696
+        ]
+      },
+      "e5": {
+        "precision_all_claims_fail_if_unverifiable": 0.179,
+        "patient_cluster_ci95": [
+          0.1454,
+          0.2205
+        ]
+      },
+      "e6": {
+        "precision_all_claims_fail_if_unverifiable": 0.1106,
+        "patient_cluster_ci95": [
+          0.0548,
+          0.1923
+        ]
+      }
+    },
+    "3d": {
+      "volume": {
+        "precision_all_claims_fail_if_unverifiable": 0.9079,
+        "patient_cluster_ci95": [
+          0.8761,
+          0.9326
+        ]
+      },
+      "video": {
+        "precision_all_claims_fail_if_unverifiable": 0.8933,
+        "patient_cluster_ci95": [
+          0.8617,
+          0.9213
+        ]
+      },
+      "e5": {
+        "precision_all_claims_fail_if_unverifiable": 0.4891,
+        "patient_cluster_ci95": [
+          0.46,
+          0.522
+        ]
+      },
+      "e6": {
+        "precision_all_claims_fail_if_unverifiable": 0.4471,
+        "patient_cluster_ci95": [
+          0.3681,
+          0.519
+        ]
+      }
+    }
+  },
+  "paired": {
+    "2d": {
+      "volume_minus_e5": {
+        "paired_diff_a_minus_b_pp": 38.83,
+        "diff_ci95_pp": [
+          33.51,
+          43.07
+        ]
+      },
+      "volume_minus_e6": {
+        "paired_diff_a_minus_b_pp": 45.67,
+        "diff_ci95_pp": [
+          35.87,
+          53.4
+        ]
+      }
+    },
+    "3d": {
+      "volume_minus_e5": {
+        "paired_diff_a_minus_b_pp": 41.87,
+        "diff_ci95_pp": [
+          37.38,
+          45.48
+        ]
+      },
+      "volume_minus_e6": {
+        "paired_diff_a_minus_b_pp": 46.08,
+        "diff_ci95_pp": [
+          38.09,
+          54.43
+        ]
+      }
+    }
+  },
+  "bootstrap": {
+    "unit": "patient",
+    "n_boot": 10000,
+    "seed": 42
+  }
+}

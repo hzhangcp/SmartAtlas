@@ -1,0 +1,121 @@
+{
+ "case": "valid_1016_b_1",
+ "slices": [
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2012,
+      "completion_tokens": 97,
+      "total_tokens": 3013
+     },
+     "timestamp": "2026-10-02T15:30:51+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "左颈总动脉的教学笔记中称其位于'气管食管沟内'，解剖学上气管食管沟内主要走行喉返神经，颈总动脉位于其外侧的颈动脉鞘内，表述不准确。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2570,
+      "completion_tokens": 36,
+      "total_tokens": 7954
+     },
+     "timestamp": "2026-10-02T15:31:36+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 72,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2255,
+      "completion_tokens": 170,
+      "total_tokens": 7360
+     },
+     "timestamp": "2026-10-02T15:32:17+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "升主动脉的教学要点中描述“升主动脉位于……右肺与上腔静脉之间”存在解剖常识错误。实际上，上腔静脉位于升主动脉的右侧，即上腔静脉处于升主动脉与右肺之间。",
+      "主动脉（aorta）的空间描述中称其位于“中纵隔区（轮廓含主动脉弓—胸主动脉段）”不准确。解剖学上，胸主动脉（降主动脉）位于后纵隔，主动脉弓位于上纵隔，不属于中纵隔。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 66,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2506,
+      "completion_tokens": 122,
+      "total_tokens": 5238
+     },
+     "timestamp": "2026-10-02T15:32:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "aorta的中心坐标x=130大于气管的x=115，在设定的坐标系（x越大越靠前）中应位于气管前方，但描述中称其位于'纵隔中部偏后'，且解剖上降主动脉应位于气管左后方，此处坐标与解剖常识存在轻微矛盾。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 45,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2979,
+      "completion_tokens": 313,
+      "total_tokens": 7842
+     },
+     "timestamp": "2026-10-02T15:33:19+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重遗漏几何事实：给定的几何事实中明确包含 `[atrium_left, ventricle_left]` 和 `[atrium_right, ventricle_right]` 的毗邻关系，但在输出的左心房、左心室、右心房、右心室的 `adjacent_to` 列表中均被遗漏，与给定事实矛盾。",
+      "解剖学常识错误（切面方位）：输出明确指出这是“胸部CT轴位层面”，但在空间描述中大量使用“上方/下方”（如描述支气管相对肺叶“位于其下方/上方”）。轴位图像的二维平面仅包含前后和左右方向，不存在上下方向。",
+      "坐标系映射完全错误导致方位描述混乱：根据给定的坐标数据（如脊髓X=46，心脏X=163，说明X轴实际为后前方向；左肺Y=86，右肺Y=231，说明Y轴实际为左右方向），但生成文本机械地将X轴当作左右、Y轴当作上下进行描述（例如将X坐标较小的主动脉描述为比食管“更靠左”），导致所有相对方位的描述与实际解剖完全不符，会严重误导住院医师。"
+     ]
+    }
+   }
+  }
+ ]
+}

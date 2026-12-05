@@ -1,0 +1,122 @@
+{
+ "case": "valid_100_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 49,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2041,
+      "completion_tokens": 36,
+      "total_tokens": 3238
+     },
+     "timestamp": "2026-09-21T23:30:21+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 71,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1775,
+      "completion_tokens": 226,
+      "total_tokens": 3804
+     },
+     "timestamp": "2026-09-21T23:30:09+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面总结中提到“图像逆时针旋转90度显示，左侧为背侧，右侧为腹侧”，这严重违背了标准临床CT轴位图像的显示惯例（标准显示为上方为腹侧，下方为背侧，图像左侧为人体右侧），会对住院医师造成误导。",
+      "结构命名中，`aorta` 实际上被用来描述降主动脉（以与 `ascending_aorta` 区分），在临床教学中直接命名为降主动脉（descending aorta）会更严谨，避免与主动脉整体混淆。",
+      "`heart` 与 `ventricle_right` 属于整体与部分的关系，将右心室作为心脏的“毗邻”结构进行描述在解剖学逻辑上略显生硬（尽管这是受限于输入的几何事实）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1528,
+      "completion_tokens": 111,
+      "total_tokens": 2971
+     },
+     "timestamp": "2026-09-21T23:29:50+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "aorta的spatial_note中描述与左头臂静脉'直接相连'表述不当。主动脉与左头臂静脉为动静脉，两者之间应为'紧密毗邻'或'直接接触'，使用'相连'易引起解剖结构连通的误解。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 96,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1889,
+      "completion_tokens": 156,
+      "total_tokens": 3192
+     },
+     "timestamp": "2026-09-21T23:29:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面总结中出现严重的放射学常识错误：'图像上方为背侧，下方为腹侧'。在标准轴位CT图像中，图像上方应为腹侧（前），下方为背侧（后）。",
+      "同一层面同时描述'上腔静脉'和'右头臂静脉'可能存在解剖学上的重叠或矛盾，因为右头臂静脉向下与左头臂静脉汇合成上腔静脉，通常不在同一横断面上同时作为独立的主要结构展示。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 101,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1419,
+      "completion_tokens": 58,
+      "total_tokens": 2248
+     },
+     "timestamp": "2026-09-21T23:29:23+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 4,
+     "teaching_quality": 5,
+     "issues": [
+      "未包含静脉结构（如颈内静脉、锁骨下静脉或头臂静脉），这些是胸廓入口区域的重要解剖结构，存在一定遗漏。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "case": "valid_1019_c_1",
+ "slices": [
+  {
+   "slice": 88,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1428,
+      "completion_tokens": 182,
+      "total_tokens": 2363
+     },
+     "timestamp": "2026-10-02T16:04:52+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "左颈总动脉起源描述错误：左颈总动脉直接起自主动脉弓，而非头臂干。",
+      "右颈总动脉起源描述错误：右颈总动脉起自头臂干，而非主动脉弓。",
+      "颈内静脉位置描述错误：颈内静脉通常位于颈总动脉的外侧，而非内侧（见左颈总动脉teaching_note）。",
+      "椎体位置描述错误：椎体位于脊髓前方，构成椎管前壁；位于脊髓后方及外侧、构成椎管后壁的是椎弓/椎板（见vertebrae的spatial_note）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 75,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2778,
+      "completion_tokens": 260,
+      "total_tokens": 4794
+     },
+     "timestamp": "2026-10-02T16:05:12+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "总体概述中将左/右头臂静脉称为‘奇静脉属支’是严重的解剖学常识错误。左右头臂静脉汇合形成上腔静脉，而奇静脉是汇入上腔静脉的，并非头臂静脉是奇静脉的属支。",
+      "脊髓的描述中使用了‘脑脊液高信号环’，‘高信号’属于MRI术语，在CT图谱中使用极不规范，会给住院医师带来误导。",
+      "左锁骨下动脉的空间描述‘位于左颈总动脉下方’表述不严谨。在轴位CT图像上，通常应表述为‘后方’（即使在图像坐标系中位于下方，也应使用标准解剖方位词）。",
+      "升主动脉的描述‘被头臂干与左颈总动脉夹持’不符合实际解剖关系。升主动脉位于这些分支的近端/前下方，并非被其夹持。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 69,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2141,
+      "completion_tokens": 255,
+      "total_tokens": 3977
+     },
+     "timestamp": "2026-10-02T16:05:29+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "升主动脉与上腔静脉的左右关系描述错误：上腔静脉应位于升主动脉的右侧，而`ascending_aorta`的描述中称其“左侧邻上腔静脉”。",
+      "主动脉（aorta）与气管的前后关系描述错误：主动脉弓跨越气管的前方及左侧，而`aorta`的描述中称“前方为气管”，违背解剖常识。",
+      "左肺下叶的教学要点脱离当前层面：在主动脉弓/升主动脉层面，左心房尚未出现（位于更下方的层面），因此“易与左心房混淆”的说法存在常识错误。",
+      "气管与食管的毗邻描述不够准确：食管主要位于气管的正后方或后方略偏左，而非单纯的“气管紧邻食管右侧”或“食管紧邻气管左侧”。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 63,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2916,
+      "completion_tokens": 337,
+      "total_tokens": 5631
+     },
+     "timestamp": "2026-10-02T16:05:52+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "层面解剖严重自相矛盾：Summary称位于“主动脉弓水平”，但结构中同时出现了心脏、肺动脉干、主支气管，且椎体描述为T5-T6水平，单一横断面不可能同时包含主动脉弓全貌与心脏/右室流出道。",
+      "气管（trachea）教学笔记存在严重解剖常识错误：“高于隆突、低于主支气管分叉”逻辑矛盾，隆突即为分叉处，气管不可能低于分叉。",
+      "脊髓（spinal_cord）教学笔记存在严重影像常识错误：称“周围环绕高密度脑脊液”，实际上CT中脑脊液为低密度（水样密度，约0-15 HU），脊髓密度相对较高。",
+      "肺动脉干（pulmonary_artery）空间方位错误：称“位于心脏右前方”，实际上右室流出道及肺动脉干位于心脏的左前上方。",
+      "食管（esophagus）毗邻描述错误：称“位于主动脉后方偏左”，实际上中段食管通常位于降主动脉的右前方。",
+      "主动脉（aorta）描述不符合解剖：称“左侧与升主动脉连续”，实际上升主动脉位于右前，主动脉弓向左后走行延续为降主动脉。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 41,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2624,
+      "completion_tokens": 409,
+      "total_tokens": 4959
+     },
+     "timestamp": "2026-10-02T16:06:14+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "降主动脉（aorta）位置描述矛盾且错误：描述为'位于左前中线稍左...后方为椎体'，实际上降主动脉应位于纵隔左后方（脊柱左前方），而非'左前'。",
+      "食管（esophagus）与降主动脉的毗邻关系错误：在四腔心层面，食管通常位于降主动脉的右前方，而非描述中的'右后方'。",
+      "胸椎（vertebrae）形态描述违背解剖常识：描述胸椎椎体'前高后低'，实际上胸椎为了适应生理性后凸，椎体通常是前低后高或前后等高（腰椎和颈椎才是前高后低）。",
+      "左心室（ventricle_left）内部结构毗邻错误：描述'后方为左心室流出道'，实际上左心室流出道位于左心室的前内侧（通向主动脉根部），其后方应为流入道（二尖瓣及左心房）或左室后壁。",
+      "右心室（ventricle_right）方位描述不够准确：右心室是心脏最靠前的结构，紧贴胸骨体下部，描述为'右下方'未能突出其作为最前部心腔的解剖特征。",
+      "象限表述未明确坐标系：如左肺上叶描述为'左上象限'，若按放射学惯例（图像左侧为患者右侧），左肺应在图像右侧；若指患者解剖方位，'左上象限'表述不够规范，易引起混淆。"
+     ]
+    }
+   }
+  }
+ ]
+}

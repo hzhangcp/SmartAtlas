@@ -1,0 +1,120 @@
+{
+ "case": "valid_1010_a_1",
+ "slices": [
+  {
+   "slice": 113,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1682,
+      "completion_tokens": 36,
+      "total_tokens": 6925
+     },
+     "timestamp": "2026-10-02T15:27:06+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 96,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3082,
+      "completion_tokens": 166,
+      "total_tokens": 7265
+     },
+     "timestamp": "2026-10-02T15:27:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "升主动脉（ascending_aorta）与头臂干（brachiocephalic_trunk）的中心坐标完全相同（均为167,177），在解剖学和图像分割上不太合理，可能为数据提取或坐标计算时的伪影。",
+      "左头臂静脉的教学提示中提到“增强CT中其血管断面易被误认为肿大淋巴结”，实际上通常是在**平扫CT**中由于缺乏对比度才容易与淋巴结混淆，增强CT中血管会明显强化，极少发生误认。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 88,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2365,
+      "completion_tokens": 36,
+      "total_tokens": 8169
+     },
+     "timestamp": "2026-10-02T15:28:24+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 81,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2710,
+      "completion_tokens": 207,
+      "total_tokens": 9096
+     },
+     "timestamp": "2026-10-02T15:29:13+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "上腔静脉（superior_vena_cava）的教学提示中描述“上腔静脉位于升主动脉右前方”，解剖常识中上腔静脉应位于升主动脉的右侧偏后方；且根据坐标系（升主动脉x=169，上腔静脉x=160，图像右侧x较大代表前胸壁），上腔静脉实际位于升主动脉后方，此处表述与事实及解剖常识相悖。",
+      "心脏（heart）的空间描述称其位于“图像中央偏上”，但其中心y坐标为152（在常规256×256图像中属于下半部），实际在图像上应为“中央偏下”。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 53,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2980,
+      "completion_tokens": 245,
+      "total_tokens": 6187
+     },
+     "timestamp": "2026-10-02T15:29:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "左右方位描述混乱且存在严重错误：左肺下叶被错误描述为“位于图像左侧”，右肺中叶被错误描述为“位于图像右侧”。根据放射学惯例，左肺结构应均位于图像右侧，右肺结构应均位于图像左侧。",
+      "轴位平面方位词使用不当：在轴位（横断面）图像中，平面内方位应表述为前、后、左、右。输出中大量使用“上方/下方”（如左心室“上方/前部”，右心房“右下方”）来描述平面内的相对位置，将前后坐标轴误解为上下，违背影像解剖常识。",
+      "心腔相对位置描述不准确：左心室被描述为“位于心脏中心上方/前部”，实际上在四腔心层面，右心室才是最靠前的心腔，左心室应位于左侧偏后。"
+     ]
+    }
+   }
+  }
+ ]
+}

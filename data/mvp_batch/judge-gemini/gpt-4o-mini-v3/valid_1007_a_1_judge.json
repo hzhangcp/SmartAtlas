@@ -1,0 +1,139 @@
+{
+ "case": "valid_1007_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 46,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1922,
+      "completion_tokens": 285,
+      "total_tokens": 4279
+     },
+     "timestamp": "2026-09-21T23:04:11+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "严重的解剖学常识错误：将左心房、右心房、左心室、右心室描述为“位于心脏某侧，直接接触心脏”，违背了心房和心室是心脏组成部分的基本常识。",
+      "多处解剖方位错误：右心室应为心脏最靠前的结构而非“右侧/右下方”；左心房应为最靠后的结构而非“左侧”；肺静脉应在右下肺叶内侧/前方而非“后方”；食管在右下肺叶内侧而非“前方”。",
+      "遗漏给定的几何事实：左心房的毗邻列表中遗漏了右心房和左心室；右心房遗漏了左心房和右心室；左心室遗漏了左心房；右心室遗漏了右心房。",
+      "教学提示（teaching_note）表述极其笼统，全部为“通过与某某的相对位置/接触来识别”的模板化废话，缺乏具体的影像学特征和解剖标志，无实际教学价值。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1922,
+      "completion_tokens": 281,
+      "total_tokens": 3686
+     },
+     "timestamp": "2026-09-21T23:03:49+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "肺叶密度描述严重错误：CT中正常肺组织含气，呈极低密度，图谱中称上叶为“较高密度区域”、下叶为“较低密度区域”毫无影像学根据。",
+      "椎骨位置描述严重错误：椎骨本身构成脊柱，图谱中称“椎骨通常位于脊柱的两侧”违背基本解剖常识。",
+      "气管描述逻辑混乱：称气管“通常位于气管分叉处”表述不当，气管分叉（隆突）只是气管的末端。",
+      "空间描述（spatial_note）存在大量无信息量的“废话文学”，如“位于左肺上叶”、“位于气管”，未能提供有价值的解剖定位信息。",
+      "毗邻关系遗漏：食管（esophagus）的adjacent_to列表中遗漏了气管（trachea），尽管在给定的几何事实中存在该毗邻对。",
+      "心脏描述不准确：心脏为含血的空腔脏器，称其为“实质性结构”不准确。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 80,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2301,
+      "completion_tokens": 289,
+      "total_tokens": 4307
+     },
+     "timestamp": "2026-09-21T23:03:32+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "解剖命名错误：将'brachiocephalic_vein'错误翻译为'头臂干静脉'，正确应为'头臂静脉'（头臂干为动脉，此处存在严重混淆）；'common_carotid_left'应准确翻译为'左颈总动脉'而非笼统的'左侧颈动脉'。",
+      "表述语病：spatial_note中所有结构均使用'位于[自身结构名]'的句式（如'位于左肺上叶'、'位于气管'），属于同义反复，表述极不自然。",
+      "教学内容空洞：teaching_note高度模板化（如反复使用'呈现为较大的管状结构'、'较大且相对高的结构'），缺乏CT密度特征（如CT值范围、强化特点）及具体解剖毗邻等有效辨认要点，对住院医师缺乏实际指导意义。",
+      "数据幻觉：右肺下叶和胸骨的spatial_note中出现了'约1.4个体素'、'约5.4个体素'等未经给定事实确认的伪造距离数据。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 89,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1612,
+      "completion_tokens": 293,
+      "total_tokens": 3067
+     },
+     "timestamp": "2026-09-21T23:03:14+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 1,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "所有的 spatial_note 存在严重的逻辑错误，表述为“位于[自身]的[某方位]”（例如描述气管时称“位于气管的前方”），属于严重的生成模板错误。",
+      "空间距离使用“体素”作为单位（如“距离约1.4个体素”），在临床影像解剖教学中毫无意义，应使用解剖学毗邻描述或实际物理距离（毫米）。",
+      "teaching_note 内容极其空洞，全部套用“XX的识别可通过其与YY的相对位置来确认”的废话模板，缺乏具体的影像学特征（如形态、密度、强化特征等）指导，对住院医师毫无帮助。",
+      "解剖学常识冲突：在包含甲状腺的较高颈胸交界层面，通常上腔静脉尚未形成（应为左右头臂静脉），此处同时出现甲状腺和上腔静脉可能存在层面跨度过大或结构识别错误。",
+      "脊髓与椎骨的毗邻描述不准确：椎骨（椎管）包绕脊髓，而不是简单的“位于脊髓的前方/后方”。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 93,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1206,
+      "completion_tokens": 218,
+      "total_tokens": 2627
+     },
+     "timestamp": "2026-09-21T23:02:58+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "空间描述存在明显的模板套用错误，如“位于左侧上肺叶”、“位于气管”、“位于食管”等，将结构名称直接作为方位词，语句不通顺。",
+      "空间描述中使用了“距离约1个体素”、“距离约2.2个体素”等底层图像特征，不符合临床影像解剖学表达习惯，对医生无参考价值。",
+      "教学要点表述极其笼统且高度重复（如“X的识别可通过其与Y的接触来确认”），缺乏实际的影像辨认要点（如形态、密度、强化特征或更具体的毗邻关系）。",
+      "解剖方位描述不准确：左颈总动脉在胸廓入口及颈根部通常位于左锁骨下动脉的前内侧，而非“上方”。"
+     ]
+    }
+   }
+  }
+ ]
+}

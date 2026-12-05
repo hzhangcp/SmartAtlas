@@ -1,0 +1,400 @@
+{
+  "holdout_all_claims": {
+    "definition": "Every raw unordered adjacency claim enters the precision denominator. Unresolved claims count as failures. In the fixed-reference 2D analysis, every resolved pair is decidable against the reference relation set; therefore undecidable resolved pairs are zero. Recall is unchanged.",
+    "arms": {
+      "volume": {
+        "raw_claims": 1559,
+        "resolved_claims": 1559,
+        "unresolved_claims": 0,
+        "undecidable_resolved_claims": 0,
+        "true_positive_claims": 817,
+        "false_positive_resolved_claims": 742,
+        "all_claim_failures": 742,
+        "reference_target_pairs": 2379,
+        "covered_target_pairs": 817,
+        "all_claim_precision": 0.5240538806927517,
+        "all_claim_precision_ci95": [
+          0.48988910632746246,
+          0.5571958701164258
+        ],
+        "patients_with_zero_target_pairs": 0,
+        "patients_with_zero_resolved_claims": 0
+      },
+      "e5": {
+        "raw_claims": 2112,
+        "resolved_claims": 1746,
+        "unresolved_claims": 366,
+        "undecidable_resolved_claims": 0,
+        "true_positive_claims": 442,
+        "false_positive_resolved_claims": 1304,
+        "all_claim_failures": 1670,
+        "reference_target_pairs": 2379,
+        "covered_target_pairs": 450,
+        "all_claim_precision": 0.20928030303030304,
+        "all_claim_precision_ci95": [
+          0.18854062379494568,
+          0.22925462161916035
+        ],
+        "patients_with_zero_target_pairs": 0,
+        "patients_with_zero_resolved_claims": 0
+      },
+      "template": {
+        "raw_claims": 1369,
+        "resolved_claims": 1369,
+        "unresolved_claims": 0,
+        "undecidable_resolved_claims": 0,
+        "true_positive_claims": 773,
+        "false_positive_resolved_claims": 596,
+        "all_claim_failures": 596,
+        "reference_target_pairs": 2379,
+        "covered_target_pairs": 773,
+        "all_claim_precision": 0.5646457268078889,
+        "all_claim_precision_ci95": [
+          0.5272462797513026,
+          0.59973446130281
+        ],
+        "patients_with_zero_target_pairs": 0,
+        "patients_with_zero_resolved_claims": 0
+      }
+    },
+    "paired_volume_minus": {
+      "e5": {
+        "all_claim_precision_diff_pp": 31.477357766244868,
+        "all_claim_precision_diff_ci95_pp": [
+          28.103389282492543,
+          34.84865211624318
+        ]
+      },
+      "template": {
+        "all_claim_precision_diff_pp": -4.059184611513722,
+        "all_claim_precision_diff_ci95_pp": [
+          -5.139782583388991,
+          -2.98292792856738
+        ]
+      }
+    },
+    "macro_applicability": {
+      "n_patients": 50,
+      "all_patients_have_reference_targets": true,
+      "all_patients_have_resolved_claims": true,
+      "interpretation": "No patient-level precision, recall, or F1 division is undefined in the primary three-arm holdout; the zero-division convention does not alter these patient-macro estimates."
+    }
+  },
+  "external_all_cohort": {
+    "source_cases": 1228,
+    "evaluable_complete_core_cases": 638,
+    "not_evaluable_incomplete_core_cases": 590,
+    "successful_cases": 624,
+    "included_case_success": 0.9780564263322884,
+    "included_case_success_wilson_ci95": [
+      0.9635060008801412,
+      0.9868844602172163
+    ],
+    "all_cohort_conservative_success": 0.50814332247557,
+    "all_cohort_conservative_success_wilson_ci95": [
+      0.4801999948401137,
+      0.5360358607213211
+    ],
+    "all_cohort_definition": "The 590 cases without all ten required masks are counted as unsuccessful for a conservative whole-cohort applicability summary; they were not observed processing failures.",
+    "missing_core_counts_among_not_evaluable": {
+      "lung_upper_lobe_left": 204,
+      "lung_lower_lobe_left": 222,
+      "lung_upper_lobe_right": 334,
+      "lung_middle_lobe_right": 347,
+      "lung_lower_lobe_right": 237,
+      "trachea": 436,
+      "heart": 304,
+      "aorta": 124,
+      "esophagus": 195,
+      "superior_vena_cava": 451
+    }
+  },
+  "no_api_calls": true,
+  "frozen_results_overwritten": false,
+  "dice_absence_sensitivity": {
+    "definition": "Dice is averaged over case-structure pairs with a non-empty reference mask. Empty-reference pairs are excluded from Dice and reported as correct absence (both masks empty) or false-positive presence. This avoids assigning Dice=0 to correct joint absence.",
+    "structures": [
+      "aorta",
+      "esophagus",
+      "heart",
+      "lung_lower_lobe_left",
+      "lung_lower_lobe_right",
+      "lung_middle_lobe_right",
+      "lung_upper_lobe_left",
+      "lung_upper_lobe_right",
+      "pulmonary_vein",
+      "spinal_cord",
+      "sternum",
+      "superior_vena_cava",
+      "trachea"
+    ],
+    "native_reference_present_dice": 0.8466080185042406,
+    "native_reference_present_dice_patient_ci95": [
+      0.8300280608280608,
+      0.8602760569319251
+    ],
+    "shared_native_reference_present_dice": 0.8549234615384614,
+    "shared_video_reference_present_dice": 0.7496057692307692,
+    "paired_native_minus_video_reference_present": 0.10531769230769232,
+    "paired_native_minus_video_reference_present_patient_ci95": [
+      0.06960116264742124,
+      0.1511497813765182
+    ],
+    "bootstrap": {
+      "unit": "patient",
+      "n_boot": 10000,
+      "seed": 42
+    },
+    "arms": {
+      "native_100": {
+        "n_case_structure_pairs": 1300,
+        "status_counts": {
+          "reference_present": 1297,
+          "false_positive_empty_reference": 1,
+          "correct_absence": 2
+        }
+      },
+      "native_shared_20": {
+        "n_case_structure_pairs": 260,
+        "status_counts": {
+          "reference_present": 260
+        }
+      },
+      "video_shared_20": {
+        "n_case_structure_pairs": 260,
+        "status_counts": {
+          "reference_present": 260
+        }
+      }
+    },
+    "per_structure": {
+      "aorta": {
+        "native_100": {
+          "reference_present_n": 100,
+          "reference_present_dice": 0.8968289999999999,
+          "empty_reference_status_counts": {}
+        },
+        "native_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.8889549999999999,
+          "empty_reference_status_counts": {}
+        },
+        "video_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.8071850000000002,
+          "empty_reference_status_counts": {}
+        }
+      },
+      "esophagus": {
+        "native_100": {
+          "reference_present_n": 100,
+          "reference_present_dice": 0.8543160000000002,
+          "empty_reference_status_counts": {}
+        },
+        "native_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.8355699999999999,
+          "empty_reference_status_counts": {}
+        },
+        "video_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.8188000000000001,
+          "empty_reference_status_counts": {}
+        }
+      },
+      "heart": {
+        "native_100": {
+          "reference_present_n": 100,
+          "reference_present_dice": 0.8525769999999998,
+          "empty_reference_status_counts": {}
+        },
+        "native_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.8385149999999999,
+          "empty_reference_status_counts": {}
+        },
+        "video_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.7930499999999999,
+          "empty_reference_status_counts": {}
+        }
+      },
+      "lung_lower_lobe_left": {
+        "native_100": {
+          "reference_present_n": 100,
+          "reference_present_dice": 0.93438,
+          "empty_reference_status_counts": {}
+        },
+        "native_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.9398099999999999,
+          "empty_reference_status_counts": {}
+        },
+        "video_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.8733000000000001,
+          "empty_reference_status_counts": {}
+        }
+      },
+      "lung_lower_lobe_right": {
+        "native_100": {
+          "reference_present_n": 100,
+          "reference_present_dice": 0.9030070000000002,
+          "empty_reference_status_counts": {}
+        },
+        "native_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.9408,
+          "empty_reference_status_counts": {}
+        },
+        "video_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.910285,
+          "empty_reference_status_counts": {}
+        }
+      },
+      "lung_middle_lobe_right": {
+        "native_100": {
+          "reference_present_n": 100,
+          "reference_present_dice": 0.8434940000000001,
+          "empty_reference_status_counts": {}
+        },
+        "native_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.87719,
+          "empty_reference_status_counts": {}
+        },
+        "video_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.8111399999999998,
+          "empty_reference_status_counts": {}
+        }
+      },
+      "lung_upper_lobe_left": {
+        "native_100": {
+          "reference_present_n": 100,
+          "reference_present_dice": 0.9476360000000001,
+          "empty_reference_status_counts": {}
+        },
+        "native_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.9499000000000002,
+          "empty_reference_status_counts": {}
+        },
+        "video_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.8789950000000001,
+          "empty_reference_status_counts": {}
+        }
+      },
+      "lung_upper_lobe_right": {
+        "native_100": {
+          "reference_present_n": 100,
+          "reference_present_dice": 0.8991720000000001,
+          "empty_reference_status_counts": {}
+        },
+        "native_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.9427549999999998,
+          "empty_reference_status_counts": {}
+        },
+        "video_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.8759250000000002,
+          "empty_reference_status_counts": {}
+        }
+      },
+      "pulmonary_vein": {
+        "native_100": {
+          "reference_present_n": 100,
+          "reference_present_dice": 0.711793,
+          "empty_reference_status_counts": {}
+        },
+        "native_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.723825,
+          "empty_reference_status_counts": {}
+        },
+        "video_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.63094,
+          "empty_reference_status_counts": {}
+        }
+      },
+      "spinal_cord": {
+        "native_100": {
+          "reference_present_n": 100,
+          "reference_present_dice": 0.9142790000000001,
+          "empty_reference_status_counts": {}
+        },
+        "native_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.91867,
+          "empty_reference_status_counts": {}
+        },
+        "video_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.6574949999999999,
+          "empty_reference_status_counts": {}
+        }
+      },
+      "sternum": {
+        "native_100": {
+          "reference_present_n": 99,
+          "reference_present_dice": 0.517620202020202,
+          "empty_reference_status_counts": {
+            "false_positive_empty_reference": 1
+          }
+        },
+        "native_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.52431,
+          "empty_reference_status_counts": {}
+        },
+        "video_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.094245,
+          "empty_reference_status_counts": {}
+        }
+      },
+      "superior_vena_cava": {
+        "native_100": {
+          "reference_present_n": 99,
+          "reference_present_dice": 0.846388888888889,
+          "empty_reference_status_counts": {
+            "correct_absence": 1
+          }
+        },
+        "native_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.85688,
+          "empty_reference_status_counts": {}
+        },
+        "video_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.775485,
+          "empty_reference_status_counts": {}
+        }
+      },
+      "trachea": {
+        "native_100": {
+          "reference_present_n": 99,
+          "reference_present_dice": 0.881468686868687,
+          "empty_reference_status_counts": {
+            "correct_absence": 1
+          }
+        },
+        "native_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.876825,
+          "empty_reference_status_counts": {}
+        },
+        "video_shared_20": {
+          "reference_present_n": 20,
+          "reference_present_dice": 0.81803,
+          "empty_reference_status_counts": {}
+        }
+      }
+    }
+  }
+}

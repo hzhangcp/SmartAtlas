@@ -1,0 +1,137 @@
+{
+ "case": "valid_1001_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 43,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2222,
+      "completion_tokens": 316,
+      "total_tokens": 4339
+     },
+     "timestamp": "2026-09-21T23:02:42+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "毗邻关系遗漏：左心房（atrium_left）的 adjacent_to 列表中遗漏了与左心室（ventricle_left）的毗邻；右心房（atrium_right）遗漏了与右心室（ventricle_right）及右下肺叶（lung_lower_lobe_right）的毗邻，与给定几何事实不符。",
+      "解剖方位描述不准确：左心房被描述为'位于心脏的左侧'，实际上它是心脏最靠后的心腔；右心室被描述为'位于心脏的右下方'，实际上它是心脏最靠前的心腔；主动脉被描述为'位于左下肺叶的上方'，实际上降主动脉位于左下肺叶内侧；食管被描述为'位于右下肺叶的后方'，实际上其位于右下肺叶内侧。",
+      "教学提示（teaching_note）过于笼统：所有结构的教学提示均采用了'XX是XX的重要组成部分，了解其位置对XX疾病的评估至关重要'的模板化套话，缺乏具体的影像学辨认特征（如密度、形态、特定层面的解剖标志等），对住院医师实际阅片缺乏实质性帮助。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1746,
+      "completion_tokens": 267,
+      "total_tokens": 2893
+     },
+     "timestamp": "2026-09-21T23:02:24+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 1,
+     "issues": [
+      "气管的spatial_note表述自相矛盾（'位于气管的前方'），应为'位于食管的前方'。",
+      "脊髓的spatial_note严重违背解剖常识，脊髓位于椎管内，被椎骨包绕，而非'位于椎骨的前方'。",
+      "椎骨的spatial_note同样存在常识错误，椎体位于脊髓前方，附件在后方，不能简单描述为'位于脊髓的后方'。",
+      "teaching_note内容极度模板化、笼统（如'对...评估至关重要'、'常见于...影像学表现'），缺乏具体的影像学辨认要点（如形态、密度、关键毗邻标志），对住院医师毫无实际教学价值。",
+      "aorta与ascending_aorta的概念重叠，若aorta在此处特指降主动脉或主动脉弓，应明确指出，否则'升主动脉位于主动脉的前方'的表述在解剖学上显得混乱。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1754,
+      "completion_tokens": 282,
+      "total_tokens": 3561
+     },
+     "timestamp": "2026-09-21T23:02:12+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "所有结构的 spatial_note 均存在严重的逻辑语病，例如描述气管时称'位于气管的前方'，错误地将自身作为空间参照物。",
+      "脊髓与椎骨的空间关系描述存在解剖学常识错误。脊髓走行于椎骨的椎管内，被椎骨环绕，而非'位于椎骨后方'或'椎骨位于脊髓前方'。",
+      "教学提示（teaching_note）高度模板化且毫无信息量，仅机械重复毗邻关系，未提供任何有助于影像辨认的特征（如形态、密度、强化方式等），对住院医师无实际教学价值。",
+      "部分结构的毗邻描述逻辑混乱，例如食管本应位于气管后方，但描述中称'位于食管的后方，距离气管约1体素'，表述自相矛盾。",
+      "主动脉与升主动脉的关系描述模糊，未明确主动脉弓、升主动脉、降主动脉的具体分段与位置关系，且'位于主动脉的上方'等描述缺乏解剖学依据。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 91,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1642,
+      "completion_tokens": 228,
+      "total_tokens": 2928
+     },
+     "timestamp": "2026-09-21T23:01:54+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管的spatial_note存在明显语病：描述为'位于气管的前方'，应为'位于食管的前方'。",
+      "脊髓和脊椎的spatial_note存在严重的解剖学常识错误：脊髓位于椎管内，被脊椎（椎体和附件）包绕，不能简单描述为'位于脊椎的前方'或'脊椎位于脊髓的后方'。",
+      "教学提示（teaching_note）高度模板化（如'XX的识别可通过其在YY的相对位置来确认'），缺乏具体的影像学特征（如形态、密度、强化方式等），对住院医师的实际阅片指导意义极低。",
+      "空间距离的描述使用了'体素'作为单位，不符合临床影像学报告和教学中使用的物理单位（如毫米或厘米）习惯。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 97,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1316,
+      "completion_tokens": 209,
+      "total_tokens": 2843
+     },
+     "timestamp": "2026-09-21T23:01:39+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管的空间描述存在明显语病和逻辑错误（'位于气管的前方'应为'位于食管的前方'）。",
+      "椎骨的空间描述不准确，椎骨包绕脊髓构成椎管，而非仅仅'位于脊髓的外侧'。",
+      "教学要点（teaching_note）极其笼统，全为解剖学常识的堆砌（如'气管是呼吸道的主要通道'），缺乏CT影像学上的形态、密度或毗邻辨认要点，对住院医师读片无实际帮助。",
+      "层面总结不够精准，此层面同时包含甲状腺、颈总动脉和肺尖，应为颈胸交界处（胸廓入口）层面，而非单纯的'胸部'。"
+     ]
+    }
+   }
+  }
+ ]
+}

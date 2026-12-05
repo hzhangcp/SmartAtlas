@@ -1,0 +1,132 @@
+{
+ "case": "valid_1029_a_1",
+ "slices": [
+  {
+   "slice": 49,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1348,
+      "completion_tokens": 240,
+      "total_tokens": 3381
+     },
+     "timestamp": "2026-10-02T15:45:47+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "方位描述自相矛盾：气管的 spatial_note 中首先称气管‘为本层面最靠前的结构’，随后又称‘前方为甲状腺’，逻辑上无法成立。",
+      "坐标数值与方位描述矛盾：根据‘x 值越大越靠前’的约定，气管 x=187.5，甲状腺 x=184.0，甲状腺在坐标上应位于气管后方，但多处文本描述其‘位于气管前方’，与坐标事实相悖。",
+      "未准确反映病例特殊性：甲状腺中心 y=158.5 严重偏左（接近左颈总动脉 y=152.0），且距右颈总动脉较远，提示该层面甲状腺可能严重不对称或仅显示左叶，但描述中未明确指出这一异常，仅作常规解剖描述。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 40,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2266,
+      "completion_tokens": 223,
+      "total_tokens": 8878
+     },
+     "timestamp": "2026-10-02T15:46:41+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "主动脉（aorta，此处指主动脉弓）的空间坐标（x≈170）显示其中心位于气管（x≈165）的略微前方，但教学提示中描述为‘位于气管食管左侧偏后’，与当前层面的具体坐标存在轻微的方位矛盾。",
+      "教学提示中描述上腔静脉位于升主动脉‘右前方’。虽然这符合当前给定的坐标数据（上腔静脉 x≈190，升主动脉 x≈182），但在常规解剖学认知中，上腔静脉通常位于升主动脉的右侧或右侧偏后方，直接表述为‘右前方’可能会对初学者造成轻微误导（尽管在静脉汇合处的极高层面可能出现局部偏前的情况）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 36,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2399,
+      "completion_tokens": 324,
+      "total_tokens": 5619
+     },
+     "timestamp": "2026-10-02T15:47:11+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间方位描述存在严重的解剖学常识错误：气管被描述为位于食管的‘右下方（y更大）’，在常规轴位CT（y轴向下即向后）中意味着气管位于食管后方，这与气管位于食管前方的基本解剖常识相悖。",
+      "左右侧结构的X坐标关系混乱，违背解剖常识：例如右肺中叶X坐标（235.3）大于左肺上叶X坐标（184.6），在‘X向右’（即图像右侧，患者左侧）的坐标系中，暗示右肺中叶比左肺更偏左侧。",
+      "升主动脉与主动脉的前后位置关系错误：升主动脉的Y坐标（165.6）大于主动脉（158.4），暗示升主动脉位于更靠后的位置，与升主动脉应位于前方的常识不符。",
+      "教学提示（Teaching Note）内容本身准确且有临床价值，但与空间描述（Spatial Note）中的错误坐标方位存在明显矛盾（如正确指出‘气管后壁与食管前壁紧邻’，却在方位上描述气管在食管后方），容易对住院医师造成误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2509,
+      "completion_tokens": 269,
+      "total_tokens": 5461
+     },
+     "timestamp": "2026-10-02T15:47:39+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "存在系统性的严重图像方位认知错误：标准轴位CT图像的显示习惯是上方为前、下方为后、左侧为患者右侧、右侧为患者左侧。而输出中将图像左侧描述为后方（脊柱）、右侧描述为前方（心脏）、上方描述为左侧（左肺）、下方描述为右侧（右肺），完全违背了放射学标准阅片常识。",
+      "受上述方位认知错误影响，所有结构的 spatial_note 中的图像位置描述（如“中心位于图像左侧/右侧/上方/下方”）均是错误的，会严重误导初学者。",
+      "在气管分叉至大血管水平，升主动脉与降主动脉通常被气管、食管及肺动脉等结构分隔，不直接相贴。虽然模型是为了迎合给定的几何事实（aorta与ascending_aorta相贴），但结合其将aorta定义为降主动脉，在解剖学上显得牵强（更可能是主动脉弓水平）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 23,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2438,
+      "completion_tokens": 277,
+      "total_tokens": 4783
+     },
+     "timestamp": "2026-10-02T15:48:01+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "空间方位描述存在严重的左右混淆与自相矛盾。例如，左肺上叶被描述为'图像右上方'，而左肺下叶被描述为'图像左中部'，同一侧肺叶不可能跨越图像左右两侧。",
+      "右肺中叶被描述为'图像右下部'，右肺下叶被描述为'图像左下部'，右肺结构应统一位于图像左侧（患者右侧），描述严重违背解剖常识。",
+      "降主动脉（aorta）被描述为'图像左中部'（即患者右侧），实际上降主动脉应位于脊柱左前方（图像右侧）。",
+      "脊髓（spinal_cord）和椎体（vertebrae）被描述为'图像左中后部'，实际上应位于图像正中偏后部。",
+      "心脏各房室的相对位置描述混乱，如左心房被描述为'图像左中部'，而左心室被描述为'图像右中上部'，与实际解剖位置不符。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "case": "valid_1016_d_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 39,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1912,
+      "completion_tokens": 227,
+      "total_tokens": 4024
+     },
+     "timestamp": "2026-09-21T23:07:03+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "左肺下叶的毗邻关系中错误地包含了“支气管”（与给定几何事实不符）。",
+      "左心房的毗邻关系遗漏了“左心室”，右心房的毗邻关系遗漏了“右心室”（与给定几何事实不符）。",
+      "空间描述（spatial_note）中直接输出了机器生成的中心坐标（如(215.7, 78.2)）和体素距离（如1.4个体素），不符合人类解剖学描述习惯，属于原始数据泄露。",
+      "教学要点（teaching_note）表述极其笼统（如“...的识别对于...至关重要”、“...的健康状况直接影响...”），缺乏具体的影像解剖学特征、毗邻标志或辨认技巧，无法有效指导住院医师。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 61,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1786,
+      "completion_tokens": 294,
+      "total_tokens": 3496
+     },
+     "timestamp": "2026-09-21T23:06:45+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "脊髓与椎骨的空间关系描述严重错误：脊髓位于椎管内，被椎骨包绕，而非位于椎骨的前方。",
+      "气管与右上肺叶的空间关系描述错误：气管位于纵隔中央，右上肺叶位于其右侧，描述气管在右上肺叶前方不符合解剖常识。",
+      "主动脉（aorta）与升主动脉（ascending_aorta）的关系描述混乱：升主动脉本身是主动脉的一部分，将其并列并描述为上下关系（'aorta位于升主动脉下方'）在解剖学上不准确，此处aorta可能误指降主动脉或主动脉根部。",
+      "教学提示（teaching_note）极度笼统，充斥着'是重要组成部分'、'需注意其病变'等废话，完全缺乏在CT断层影像上辨认结构的具体解剖标志或影像特征，对住院医师毫无教学价值。",
+      "上腔静脉（superior_vena_cava）的毗邻关系中出现了系统确认事实中未提供的aorta，且未提供肺静脉的毗邻关系。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 68,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1261,
+      "completion_tokens": 271,
+      "total_tokens": 2510
+     },
+     "timestamp": "2026-09-21T23:06:27+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "严重解剖常识错误：描述'脊髓位于椎骨的前方'完全错误，脊髓应位于椎管内，被椎骨（椎体及附件）所包绕。",
+      "解剖概念与空间关系描述不当：升主动脉本身是主动脉的一部分。若系统将'aorta'（可能指代主动脉弓或降主动脉）与'ascending_aorta'区分，描述'主动脉位于升主动脉的下方'不够准确且容易引起误解。",
+      "教学提示（teaching_note）毫无价值：所有结构的教学提示均为'通过与某结构的直接接触/解剖位置来确认'的模板化废话，缺乏对形态、密度、周围关键解剖标志等实质性影像学特征的描述，对住院医师无帮助。",
+      "表述不符合临床习惯：直接向用户输出'中心坐标(180.7, 100.0)'和'距离约1.4个体素'等底层算法数据，缺乏转化为临床解剖学语言的过程。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 75,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2155,
+      "completion_tokens": 319,
+      "total_tokens": 4169
+     },
+     "timestamp": "2026-09-21T23:06:14+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "空间描述语法生硬且重复，如'位于左肺上叶'、'位于气管'、'位于主动脉'，不符合正常的解剖学或中文表达习惯。",
+      "输出中直接暴露了像素/体素中心坐标（如'中心坐标为(166.5, 103.9)'），这属于系统内部数据，对住院医师的临床阅片教学毫无意义。",
+      "教学要点极其笼统且缺乏信息量，例如'左肺上叶的识别要点是其位于左侧，通常在CT图像中呈现为上方的肺组织'、'左侧头臂静脉...呈现为大静脉结构'，未能提供基于CT密度的影像特征或关键毗邻关系的辨认技巧。",
+      "左侧颈总动脉的教学要点称其'在颈部呈现为管状结构'，但结合主动脉、上腔静脉、头臂干等结构，当前层面明显属于胸部上纵隔层面，描述其在'颈部'不符合当前层面的解剖语境。",
+      "右侧头臂静脉的毗邻列表中遗漏了上腔静脉（尽管在几何事实中上腔静脉毗邻右侧头臂静脉）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 91,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1076,
+      "completion_tokens": 234,
+      "total_tokens": 2881
+     },
+     "timestamp": "2026-09-21T23:05:55+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管的空间描述出现严重的自我指代错误（'位于气管的下方'），逻辑不通。",
+      "甲状腺与气管的空间关系描述有误，甲状腺通常位于气管的前方及两侧（前外侧），而非'上方'。",
+      "层面总结将其统称为'胸部'解剖结构，但实际上包含了甲状腺、颈总动脉等典型的颈部结构，准确来说应为颈胸交界区。",
+      "空间描述和教学提示中大量使用'距离约X个体素'，体素并非临床影像教学中的有效解剖距离单位，对住院医师毫无实际指导意义。",
+      "椎骨的教学提示建议'通过其与颈动脉的接触关系'来识别，这不符合影像解剖学常识，椎骨本身具有极高对比度的骨性标志，不需要依赖颈动脉来定位。"
+     ]
+    }
+   }
+  }
+ ]
+}

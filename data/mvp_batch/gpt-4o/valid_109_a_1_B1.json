@@ -1,0 +1,213 @@
+{
+ "slices": [
+  {
+   "slice": 0,
+   "anchor": "carina",
+   "llm": {
+    "meta": {
+     "model": "gpt-4o-2024-08-06",
+     "usage": {
+      "completion_tokens": 139,
+      "prompt_tokens": 583,
+      "total_tokens": 722,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     }
+    },
+    "result": {
+     "orientation_note": "图像左侧为患者右侧，图像右侧为患者左侧，图像上方为患者前方，图像下方为患者后方。",
+     "structures": [
+      {
+       "name": "气管",
+       "point": [
+        185,
+        180
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "食管",
+       "point": [
+        180,
+        200
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "锁骨",
+       "point": [
+        100,
+        50
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "锁骨",
+       "point": [
+        270,
+        50
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "肩胛骨",
+       "point": [
+        50,
+        150
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "肩胛骨",
+       "point": [
+        320,
+        150
+       ],
+       "confidence": "medium"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "气管",
+     "matched": true,
+     "candidates": [
+      "trachea"
+     ],
+     "point": [
+      185,
+      180
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 8.5,
+     "nearest_structure": "trachea",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 3.2
+    },
+    {
+     "name": "食管",
+     "matched": true,
+     "candidates": [
+      "esophagus"
+     ],
+     "point": [
+      180,
+      200
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "锁骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "锁骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "肩胛骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "肩胛骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    }
+   ]
+  },
+  {
+   "slice": 23,
+   "anchor": "rml_max+heart_max",
+   "llm": {
+    "meta": {
+     "model": "gpt-4o-2024-08-06",
+     "usage": {
+      "completion_tokens": 81,
+      "prompt_tokens": 583,
+      "total_tokens": 664,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     }
+    },
+    "result": {
+     "orientation_note": "图像为头部CT轴位层面，左侧为患者右侧，右侧为患者左侧。",
+     "structures": [
+      {
+       "name": "大脑",
+       "point": [
+        150,
+        150
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "蝶窦",
+       "point": [
+        230,
+        180
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "颅骨",
+       "point": [
+        180,
+        120
+       ],
+       "confidence": "high"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "大脑",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "蝶窦",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "颅骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    }
+   ]
+  }
+ ]
+}

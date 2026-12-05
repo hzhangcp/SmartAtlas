@@ -1,0 +1,139 @@
+{
+ "case": "valid_1012_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 40,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2222,
+      "completion_tokens": 414,
+      "total_tokens": 5042
+     },
+     "timestamp": "2026-09-21T23:05:27+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "遗漏了部分给定的几何事实（毗邻关系）：例如心脏的adjacent_to列表中遗漏了左肺下叶和右肺下叶；左心房遗漏了左心室；右心房遗漏了右心室和右肺下叶。",
+      "解剖常识严重错误（主动脉与食管）：结合毗邻关系，此处的aorta为降主动脉，应位于心脏后方、食管的左后方。但输出将其错误描述为“位于心脏的上方”、“在食管的前方”；相应地，食管被错误描述为“位于主动脉的后方”。",
+      "解剖常识错误（肺下叶位置）：在包含心脏的CT横断面中，双侧肺下叶主要位于心脏的后方，而教学要点中描述为“通常在心脏的下方”，容易对轴位阅片造成误导。",
+      "解剖常识错误（心脏房室空间关系）：右心室是心脏最靠前（腹侧）的腔室，左心房是最靠后（背侧）的腔室。输出仅笼统且不准确地将其描述为“心脏的右侧”和“心脏的左侧”，缺乏三维空间概念。",
+      "解剖描述不准确（脊髓）：脊髓位于椎管内（椎体的后方），但不能笼统地表述为“在椎骨的后方”，因为椎弓和棘突在脊髓的后方。",
+      "表述笼统且同义反复：多个结构的spatial_note以废话开头（如“位于左肺上叶”、“位于右肺中叶”），未能提供有价值的相对空间位置信息。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 66,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1837,
+      "completion_tokens": 310,
+      "total_tokens": 3802
+     },
+     "timestamp": "2026-09-21T23:05:03+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "遗漏了给定几何事实中左肺下叶与主动脉（lung_lower_lobe_left, aorta）的毗邻关系。",
+      "解剖常识错误：椎骨的教学提示称其'通常在脊柱的后方'，椎骨本身构成脊柱，该表述逻辑混乱且错误。",
+      "解剖常识错误：脊髓的教学提示称其'通常在椎骨后方'，实际上脊髓位于椎管内（椎体后方，被椎弓包绕），表述不准确。",
+      "空间描述语言生硬且存在模板化废话，如'位于左肺上叶'、'位于主动脉'，未能提供有价值的空间方位信息。",
+      "教学提示过于笼统，如'左肺下叶在左侧下方'、'主动脉是大而弯曲的形状'，缺乏CT影像学上（如叶间裂、血管强化特征等）的实际辨认要点，对住院医师帮助有限。",
+      "输出了未在给定事实中提供的结构（肺动脉、胸骨）及其精确的体素距离（如1.4体素、3.2体素），暴露了生硬的机器生成痕迹。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1603,
+      "completion_tokens": 227,
+      "total_tokens": 2878
+     },
+     "timestamp": "2026-09-21T23:04:46+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "所有的 spatial_note 存在严重的逻辑错误，例如用“位于左肺上叶的上方”来描述左肺上叶自身的方位，属于明显的模板生成错误。",
+      "teaching_note 内容极其笼统，全是“临床上需关注其病变”等套话，缺乏针对CT影像的解剖辨认要点（如密度、形态、与周围结构的相对关系），对住院医师毫无教学价值。",
+      "aorta 和 ascending_aorta 同时出现且距离为0，解剖学上 aorta 是整体概念，若此处 aorta 指代降主动脉或主动脉弓应明确命名，避免与 ascending_aorta 概念重叠和混淆。",
+      "几何事实中未提供 trachea 和 esophagus 的毗邻关系，但图谱中自行生成了距离1.4体素，存在数据幻觉的嫌疑。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 75,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1871,
+      "completion_tokens": 181,
+      "total_tokens": 3629
+     },
+     "timestamp": "2026-09-21T23:04:31+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 1,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "所有结构的 spatial_note 均存在严重的自指逻辑错误，例如描述气管‘位于气管的前方’、主动脉‘位于主动脉的前方’，表述完全混乱且不可用。",
+      "teaching_note 极其笼统且高度模板化，仅简单重复几何毗邻关系（如‘可通过其与...的接触来确认’），缺乏对住院医师有实际帮助的形态、密度或相对位置等影像学辨认要点。",
+      "空间描述中直接使用‘约1个体素’、‘约4个体素’等底层数据表述，不符合临床影像解剖的专业表达习惯。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 93,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1272,
+      "completion_tokens": 246,
+      "total_tokens": 2655
+     },
+     "timestamp": "2026-09-21T23:04:12+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重方位错误：解剖常识中，升主动脉位于胸腔，甲状腺位于颈部，升主动脉应在甲状腺的下方，输出却描述为'位于甲状腺的上方'。",
+      "严重方位错误：右侧锁骨下动脉跨过胸膜顶，正常解剖中应位于右上肺叶（肺尖）的上方，输出却描述为'位于右上肺叶的下方'。",
+      "表述机械生硬：空间描述中大量使用'距离约X.X个体素'，这种基于像素/体素的绝对距离在临床影像学中毫无意义，不符合医学描述习惯。",
+      "教学要点缺乏信息量：teaching_note几乎全是同义反复的废话（如'脊髓的识别可通过其在脊椎内的解剖位置'），未能提供如形态、密度、典型毗邻等真正有助于住院医师辨认的影像学特征。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,989 @@
+{
+  "case": "valid_512_a_1",
+  "model": "gpt-4o-mini",
+  "design": "Shared reference slice and TS contours/names/centroids, no geometric adjacency or nearest-neighbor facts",
+  "post_freeze_sensitivity": true,
+  "slices": [
+    {
+      "slice": 54,
+      "anchor": "thoracic_inlet",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 499,
+            "prompt_tokens": 9298,
+            "total_tokens": 9797,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "structures": [
+            {
+              "name": "trachea",
+              "adjacent_to": [
+                "esophagus",
+                "thyroid"
+              ],
+              "spatial_note": "位于食管前方，甲状腺上方",
+              "teaching_note": "识别气管时注意其与食管的相对位置，气管通常位于食管前方。"
+            },
+            {
+              "name": "esophagus",
+              "adjacent_to": [
+                "trachea"
+              ],
+              "spatial_note": "位于气管后方",
+              "teaching_note": "食管通常位于气管的后方，注意其与气管的相对位置。"
+            },
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [],
+              "spatial_note": "位于图像的后方，靠近脊柱",
+              "teaching_note": "脊髓在CT图像中通常位于后方，注意其与其他结构的相对位置。"
+            },
+            {
+              "name": "common_carotid_left",
+              "adjacent_to": [],
+              "spatial_note": "位于左侧，靠近气管",
+              "teaching_note": "左侧颈动脉通常位于气管的侧面，注意其位置。"
+            },
+            {
+              "name": "common_carotid_right",
+              "adjacent_to": [],
+              "spatial_note": "位于右侧，靠近气管",
+              "teaching_note": "右侧颈动脉通常位于气管的侧面，注意其位置。"
+            },
+            {
+              "name": "subclavian_artery_left",
+              "adjacent_to": [],
+              "spatial_note": "位于左侧，靠近胸部",
+              "teaching_note": "左侧锁骨下动脉通常位于胸部的下方，注意其位置。"
+            },
+            {
+              "name": "subclavian_artery_right",
+              "adjacent_to": [],
+              "spatial_note": "位于右侧，靠近胸部",
+              "teaching_note": "右侧锁骨下动脉通常位于胸部的下方，注意其位置。"
+            },
+            {
+              "name": "thyroid",
+              "adjacent_to": [
+                "trachea"
+              ],
+              "spatial_note": "位于气管的两侧",
+              "teaching_note": "甲状腺通常位于气管的两侧，注意其形状和位置。"
+            }
+          ],
+          "slice_summary": "该层面展示了颈部重要解剖结构，包括气管、食管、脊髓及颈动脉等，适合用于理解颈部的解剖关系及临床应用。"
+        }
+      },
+      "input_structures": [
+        {
+          "name": "trachea",
+          "centroid_px": [
+            237.0,
+            219.3
+          ]
+        },
+        {
+          "name": "esophagus",
+          "centroid_px": [
+            218.9,
+            223.3
+          ]
+        },
+        {
+          "name": "spinal_cord",
+          "centroid_px": [
+            183.3,
+            221.6
+          ]
+        },
+        {
+          "name": "common_carotid_left",
+          "centroid_px": [
+            223.4,
+            198.6
+          ]
+        },
+        {
+          "name": "common_carotid_right",
+          "centroid_px": [
+            234.3,
+            246.1
+          ]
+        },
+        {
+          "name": "subclavian_artery_left",
+          "centroid_px": [
+            208.7,
+            157.5
+          ]
+        },
+        {
+          "name": "subclavian_artery_right",
+          "centroid_px": [
+            224.4,
+            267.2
+          ]
+        },
+        {
+          "name": "thyroid",
+          "centroid_px": [
+            238.8,
+            220.2
+          ]
+        }
+      ]
+    },
+    {
+      "slice": 46,
+      "anchor": "aortic_arch",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 791,
+            "prompt_tokens": 9442,
+            "total_tokens": 10233,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "slice_summary": "该层面展示了胸腔内的主要解剖结构，包括肺叶、气管、食管及相关血管。",
+          "structures": [
+            {
+              "name": "lung_upper_lobe_left",
+              "adjacent_to": [
+                "lung_lower_lobe_left",
+                "trachea"
+              ],
+              "spatial_note": "位于左侧上方，靠近气管的左侧",
+              "teaching_note": "左上肺叶的识别对于肺部疾病的诊断至关重要。"
+            },
+            {
+              "name": "lung_lower_lobe_left",
+              "adjacent_to": [
+                "lung_upper_lobe_left"
+              ],
+              "spatial_note": "位于左侧下方，直接接触左上肺叶",
+              "teaching_note": "左下肺叶的病变可能影响呼吸功能。"
+            },
+            {
+              "name": "lung_upper_lobe_right",
+              "adjacent_to": [
+                "trachea"
+              ],
+              "spatial_note": "位于右侧上方，靠近气管的右侧",
+              "teaching_note": "右上肺叶的解剖位置对于右侧肺部疾病的评估非常重要。"
+            },
+            {
+              "name": "trachea",
+              "adjacent_to": [
+                "esophagus",
+                "lung_upper_lobe_left",
+                "lung_upper_lobe_right"
+              ],
+              "spatial_note": "位于气管的中间，前方是食管，左右两侧是肺上叶",
+              "teaching_note": "气管的解剖位置是气道管理和插管的重要参考。"
+            },
+            {
+              "name": "esophagus",
+              "adjacent_to": [
+                "trachea"
+              ],
+              "spatial_note": "位于气管的后方",
+              "teaching_note": "食管的解剖位置对于吞咽障碍的评估至关重要。"
+            },
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [],
+              "spatial_note": "位于图像的后方，远离其他结构",
+              "teaching_note": "脊髓的保护和评估对于神经系统疾病的诊断非常重要。"
+            },
+            {
+              "name": "sternum",
+              "adjacent_to": [],
+              "spatial_note": "位于图像的前方，远离其他结构",
+              "teaching_note": "胸骨的解剖位置对于心脏和肺部的评估非常重要。"
+            },
+            {
+              "name": "brachiocephalic_trunk",
+              "adjacent_to": [
+                "common_carotid_left",
+                "subclavian_artery_left"
+              ],
+              "spatial_note": "位于胸腔的中间，靠近左侧的颈动脉和锁骨下动脉",
+              "teaching_note": "臂头干的解剖位置对于心血管疾病的评估非常重要。"
+            },
+            {
+              "name": "common_carotid_left",
+              "adjacent_to": [
+                "brachiocephalic_trunk"
+              ],
+              "spatial_note": "位于左侧，靠近臂头干",
+              "teaching_note": "左侧颈动脉的解剖位置对于颈部血流评估至关重要。"
+            },
+            {
+              "name": "subclavian_artery_left",
+              "adjacent_to": [
+                "brachiocephalic_trunk"
+              ],
+              "spatial_note": "位于左侧，靠近臂头干",
+              "teaching_note": "左侧锁骨下动脉的解剖位置对于上肢血流评估非常重要。"
+            },
+            {
+              "name": "brachiocephalic_vein_left",
+              "adjacent_to": [],
+              "spatial_note": "位于左侧，远离其他结构",
+              "teaching_note": "左侧臂头静脉的解剖位置对于静脉通路的建立非常重要。"
+            },
+            {
+              "name": "brachiocephalic_vein_right",
+              "adjacent_to": [],
+              "spatial_note": "位于右侧，远离其他结构",
+              "teaching_note": "右侧臂头静脉的解剖位置对于静脉通路的建立非常重要。"
+            }
+          ]
+        }
+      },
+      "input_structures": [
+        {
+          "name": "lung_upper_lobe_left",
+          "centroid_px": [
+            217.5,
+            159.1
+          ]
+        },
+        {
+          "name": "lung_lower_lobe_left",
+          "centroid_px": [
+            159.3,
+            165.3
+          ]
+        },
+        {
+          "name": "lung_upper_lobe_right",
+          "centroid_px": [
+            208.9,
+            286.3
+          ]
+        },
+        {
+          "name": "trachea",
+          "centroid_px": [
+            210.9,
+            230.7
+          ]
+        },
+        {
+          "name": "esophagus",
+          "centroid_px": [
+            198.2,
+            220.6
+          ]
+        },
+        {
+          "name": "spinal_cord",
+          "centroid_px": [
+            158.9,
+            225.7
+          ]
+        },
+        {
+          "name": "sternum",
+          "centroid_px": [
+            285.9,
+            215.5
+          ]
+        },
+        {
+          "name": "brachiocephalic_trunk",
+          "centroid_px": [
+            241.5,
+            224.8
+          ]
+        },
+        {
+          "name": "common_carotid_left",
+          "centroid_px": [
+            233.1,
+            207.1
+          ]
+        },
+        {
+          "name": "subclavian_artery_left",
+          "centroid_px": [
+            212.7,
+            199.6
+          ]
+        },
+        {
+          "name": "brachiocephalic_vein_left",
+          "centroid_px": [
+            252.2,
+            223.6
+          ]
+        },
+        {
+          "name": "brachiocephalic_vein_right",
+          "centroid_px": [
+            241.1,
+            253.7
+          ]
+        }
+      ]
+    },
+    {
+      "slice": 42,
+      "anchor": "ap_window",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 873,
+            "prompt_tokens": 9360,
+            "total_tokens": 10233,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "slice_summary": "该层面展示了胸腔内主要解剖结构，包括肺叶、气管、主动脉、上腔静脉、食管和脊髓。",
+          "structures": [
+            {
+              "name": "lung_upper_lobe_left",
+              "adjacent_to": [
+                "trachea",
+                "aorta",
+                "superior_vena_cava"
+              ],
+              "spatial_note": "位于气管的左侧，主动脉的前方，上腔静脉的左侧",
+              "teaching_note": "左上肺叶的识别对于评估肺部疾病至关重要。"
+            },
+            {
+              "name": "lung_lower_lobe_left",
+              "adjacent_to": [
+                "trachea",
+                "esophagus",
+                "spinal_cord"
+              ],
+              "spatial_note": "位于气管的下方，食管的前方，脊髓的左侧",
+              "teaching_note": "左下肺叶的解剖位置有助于理解肺部感染的传播路径。"
+            },
+            {
+              "name": "lung_upper_lobe_right",
+              "adjacent_to": [
+                "trachea",
+                "aorta",
+                "superior_vena_cava"
+              ],
+              "spatial_note": "位于气管的右侧，主动脉的前方，上腔静脉的右侧",
+              "teaching_note": "右上肺叶的解剖特征对于肺部肿瘤的定位非常重要。"
+            },
+            {
+              "name": "lung_lower_lobe_right",
+              "adjacent_to": [
+                "trachea",
+                "esophagus",
+                "spinal_cord"
+              ],
+              "spatial_note": "位于气管的下方，食管的前方，脊髓的右侧",
+              "teaching_note": "右下肺叶的解剖位置有助于评估肺部病变的影响。"
+            },
+            {
+              "name": "trachea",
+              "adjacent_to": [
+                "lung_upper_lobe_left",
+                "lung_upper_lobe_right",
+                "lung_lower_lobe_left",
+                "lung_lower_lobe_right",
+                "aorta",
+                "superior_vena_cava",
+                "esophagus"
+              ],
+              "spatial_note": "位于两侧肺叶的中间，主动脉的前方，上腔静脉的上方，食管的前方",
+              "teaching_note": "气管的解剖位置是气道管理和插管的重要参考。"
+            },
+            {
+              "name": "aorta",
+              "adjacent_to": [
+                "trachea",
+                "lung_upper_lobe_left",
+                "lung_upper_lobe_right",
+                "superior_vena_cava"
+              ],
+              "spatial_note": "位于气管的后方，左上肺叶的后方，右上肺叶的后方，上腔静脉的前方",
+              "teaching_note": "主动脉的解剖位置对于心血管疾病的评估至关重要。"
+            },
+            {
+              "name": "superior_vena_cava",
+              "adjacent_to": [
+                "trachea",
+                "lung_upper_lobe_left",
+                "lung_upper_lobe_right",
+                "aorta"
+              ],
+              "spatial_note": "位于气管的右侧，主动脉的前方，左上肺叶的右侧，右上肺叶的右侧",
+              "teaching_note": "上腔静脉的解剖位置对于评估静脉回流障碍非常重要。"
+            },
+            {
+              "name": "esophagus",
+              "adjacent_to": [
+                "trachea",
+                "lung_lower_lobe_left",
+                "lung_lower_lobe_right",
+                "spinal_cord"
+              ],
+              "spatial_note": "位于气管的后方，左下肺叶的前方，右下肺叶的前方，脊髓的前方",
+              "teaching_note": "食管的解剖位置对于消化系统疾病的评估至关重要。"
+            },
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [
+                "lung_lower_lobe_left",
+                "lung_lower_lobe_right",
+                "esophagus"
+              ],
+              "spatial_note": "位于两侧下肺叶的后方，食管的后方",
+              "teaching_note": "脊髓的解剖位置对于神经系统疾病的评估非常重要。"
+            },
+            {
+              "name": "sternum",
+              "adjacent_to": [],
+              "spatial_note": "位于胸腔的前方，肺叶的前方",
+              "teaching_note": "胸骨的解剖位置是进行胸部手术的重要参考。"
+            }
+          ]
+        }
+      },
+      "input_structures": [
+        {
+          "name": "lung_upper_lobe_left",
+          "centroid_px": [
+            236.9,
+            156.6
+          ]
+        },
+        {
+          "name": "lung_lower_lobe_left",
+          "centroid_px": [
+            156.5,
+            164.1
+          ]
+        },
+        {
+          "name": "lung_upper_lobe_right",
+          "centroid_px": [
+            225.7,
+            287.2
+          ]
+        },
+        {
+          "name": "lung_lower_lobe_right",
+          "centroid_px": [
+            152.4,
+            301.4
+          ]
+        },
+        {
+          "name": "trachea",
+          "centroid_px": [
+            204.9,
+            234.4
+          ]
+        },
+        {
+          "name": "aorta",
+          "centroid_px": [
+            220.0,
+            214.3
+          ]
+        },
+        {
+          "name": "superior_vena_cava",
+          "centroid_px": [
+            238.6,
+            254.9
+          ]
+        },
+        {
+          "name": "esophagus",
+          "centroid_px": [
+            192.7,
+            221.9
+          ]
+        },
+        {
+          "name": "spinal_cord",
+          "centroid_px": [
+            149.6,
+            228.0
+          ]
+        },
+        {
+          "name": "sternum",
+          "centroid_px": [
+            305.5,
+            211.8
+          ]
+        }
+      ]
+    },
+    {
+      "slice": 39,
+      "anchor": "carina",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 802,
+            "prompt_tokens": 9390,
+            "total_tokens": 10192,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "structures": [
+            {
+              "name": "lung_upper_lobe_left",
+              "adjacent_to": [
+                "trachea",
+                "heart"
+              ],
+              "spatial_note": "位于气管的左侧，心脏的左上方",
+              "teaching_note": "左上肺叶通常在气管的左侧，注意其与心脏的相对位置。"
+            },
+            {
+              "name": "lung_lower_lobe_left",
+              "adjacent_to": [
+                "trachea",
+                "heart"
+              ],
+              "spatial_note": "位于气管的左侧，心脏的下方",
+              "teaching_note": "左下肺叶位于左上肺叶下方，注意与心脏的相对位置。"
+            },
+            {
+              "name": "lung_upper_lobe_right",
+              "adjacent_to": [
+                "trachea",
+                "heart"
+              ],
+              "spatial_note": "位于气管的右侧，心脏的右上方",
+              "teaching_note": "右上肺叶通常在气管的右侧，注意其与心脏的相对位置。"
+            },
+            {
+              "name": "lung_lower_lobe_right",
+              "adjacent_to": [
+                "trachea",
+                "heart"
+              ],
+              "spatial_note": "位于气管的右侧，心脏的下方",
+              "teaching_note": "右下肺叶位于右上肺叶下方，注意与心脏的相对位置。"
+            },
+            {
+              "name": "trachea",
+              "adjacent_to": [
+                "heart",
+                "esophagus"
+              ],
+              "spatial_note": "位于心脏的前方，食管的前方",
+              "teaching_note": "气管是呼吸道的主要通道，位于心脏前方，注意其与食管的关系。"
+            },
+            {
+              "name": "heart",
+              "adjacent_to": [
+                "trachea",
+                "aorta",
+                "superior_vena_cava",
+                "esophagus"
+              ],
+              "spatial_note": "位于气管的下方，主动脉的前方",
+              "teaching_note": "心脏位于气管下方，主动脉前方，注意其与周围结构的关系。"
+            },
+            {
+              "name": "aorta",
+              "adjacent_to": [
+                "heart",
+                "superior_vena_cava"
+              ],
+              "spatial_note": "位于心脏的后方，上腔静脉的右侧",
+              "teaching_note": "主动脉是主要的动脉，位于心脏后方，注意其与上腔静脉的相对位置。"
+            },
+            {
+              "name": "superior_vena_cava",
+              "adjacent_to": [
+                "heart",
+                "aorta"
+              ],
+              "spatial_note": "位于心脏的右侧，主动脉的前方",
+              "teaching_note": "上腔静脉负责将血液从上半身回流至心脏，注意其与心脏和主动脉的关系。"
+            },
+            {
+              "name": "esophagus",
+              "adjacent_to": [
+                "trachea",
+                "heart"
+              ],
+              "spatial_note": "位于气管的后方，心脏的后方",
+              "teaching_note": "食管是消化道的一部分，位于气管和心脏的后方，注意其位置。"
+            },
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [],
+              "spatial_note": "位于胸腔的后方",
+              "teaching_note": "脊髓是中枢神经系统的一部分，位于胸腔的后方，通常不与其他结构直接接触。"
+            },
+            {
+              "name": "sternum",
+              "adjacent_to": [],
+              "spatial_note": "位于胸腔的前方",
+              "teaching_note": "胸骨是胸腔的前壁，通常不与其他结构直接接触。"
+            }
+          ],
+          "slice_summary": "该层面展示了胸腔内主要解剖结构，包括肺叶、气管、心脏及大血管等。通过观察这些结构的相对位置，可以帮助理解胸腔的解剖关系及其临床意义。"
+        }
+      },
+      "input_structures": [
+        {
+          "name": "lung_upper_lobe_left",
+          "centroid_px": [
+            244.0,
+            153.2
+          ]
+        },
+        {
+          "name": "lung_lower_lobe_left",
+          "centroid_px": [
+            157.6,
+            159.6
+          ]
+        },
+        {
+          "name": "lung_upper_lobe_right",
+          "centroid_px": [
+            239.5,
+            291.9
+          ]
+        },
+        {
+          "name": "lung_lower_lobe_right",
+          "centroid_px": [
+            158.5,
+            294.5
+          ]
+        },
+        {
+          "name": "trachea",
+          "centroid_px": [
+            203.3,
+            237.8
+          ]
+        },
+        {
+          "name": "heart",
+          "centroid_px": [
+            219.3,
+            200.7
+          ]
+        },
+        {
+          "name": "aorta",
+          "centroid_px": [
+            217.2,
+            221.0
+          ]
+        },
+        {
+          "name": "superior_vena_cava",
+          "centroid_px": [
+            233.8,
+            257.7
+          ]
+        },
+        {
+          "name": "esophagus",
+          "centroid_px": [
+            192.4,
+            222.6
+          ]
+        },
+        {
+          "name": "spinal_cord",
+          "centroid_px": [
+            144.7,
+            230.2
+          ]
+        },
+        {
+          "name": "sternum",
+          "centroid_px": [
+            312.8,
+            211.6
+          ]
+        }
+      ]
+    },
+    {
+      "slice": 28,
+      "anchor": "hilum_heart",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 785,
+            "prompt_tokens": 9392,
+            "total_tokens": 10177,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "slice_summary": "该层面展示了胸腔内主要解剖结构，包括肺叶、心脏、大血管及食管等，适合进行胸部解剖学习与临床应用。",
+          "structures": [
+            {
+              "name": "lung_upper_lobe_left",
+              "adjacent_to": [
+                "lung_lower_lobe_left",
+                "heart"
+              ],
+              "spatial_note": "位于左肺下叶的上方，心脏的左侧稍偏上方。",
+              "teaching_note": "左上肺叶的识别对于肺部疾病的诊断至关重要。"
+            },
+            {
+              "name": "lung_lower_lobe_left",
+              "adjacent_to": [
+                "lung_upper_lobe_left",
+                "heart"
+              ],
+              "spatial_note": "位于左上肺叶的下方，心脏的左侧稍偏下方。",
+              "teaching_note": "左下肺叶的病变可能影响呼吸功能，需仔细评估。"
+            },
+            {
+              "name": "lung_middle_lobe_right",
+              "adjacent_to": [
+                "lung_lower_lobe_right",
+                "heart"
+              ],
+              "spatial_note": "位于右下肺叶的上方，心脏的右侧稍偏上方。",
+              "teaching_note": "右中肺叶的病变常见于肺炎和肿瘤，需注意其位置。"
+            },
+            {
+              "name": "lung_lower_lobe_right",
+              "adjacent_to": [
+                "lung_middle_lobe_right",
+                "heart"
+              ],
+              "spatial_note": "位于右中肺叶的下方，心脏的右侧稍偏下方。",
+              "teaching_note": "右下肺叶的病变可能导致呼吸困难，需及时诊断。"
+            },
+            {
+              "name": "heart",
+              "adjacent_to": [
+                "lung_upper_lobe_left",
+                "lung_lower_lobe_left",
+                "lung_middle_lobe_right",
+                "lung_lower_lobe_right",
+                "aorta",
+                "esophagus"
+              ],
+              "spatial_note": "位于胸腔中央，肺叶的下方，稍偏左侧。",
+              "teaching_note": "心脏的解剖位置对于心血管疾病的评估至关重要。"
+            },
+            {
+              "name": "aorta",
+              "adjacent_to": [
+                "heart",
+                "pulmonary_vein"
+              ],
+              "spatial_note": "位于心脏的左侧，稍偏上方，向上延伸。",
+              "teaching_note": "主动脉的解剖位置对于心脏病和血管疾病的诊断非常重要。"
+            },
+            {
+              "name": "pulmonary_vein",
+              "adjacent_to": [
+                "heart",
+                "aorta"
+              ],
+              "spatial_note": "位于心脏的后方，主动脉的下方。",
+              "teaching_note": "肺静脉的解剖位置对于肺部疾病的评估非常重要。"
+            },
+            {
+              "name": "esophagus",
+              "adjacent_to": [
+                "heart"
+              ],
+              "spatial_note": "位于心脏的后方，稍偏左侧。",
+              "teaching_note": "食管的解剖位置对于消化系统疾病的评估非常重要。"
+            },
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [],
+              "spatial_note": "位于胸腔的后方，远离其他结构。",
+              "teaching_note": "脊髓的保护与评估对于神经系统疾病的诊断至关重要。"
+            },
+            {
+              "name": "sternum",
+              "adjacent_to": [
+                "heart"
+              ],
+              "spatial_note": "位于心脏的前方，胸腔的中央。",
+              "teaching_note": "胸骨的解剖位置对于胸部外伤的评估非常重要。"
+            },
+            {
+              "name": "inferior_vena_cava",
+              "adjacent_to": [
+                "heart"
+              ],
+              "spatial_note": "位于心脏的下方，稍偏右侧。",
+              "teaching_note": "下腔静脉的解剖位置对于血液循环的评估非常重要。"
+            }
+          ]
+        }
+      },
+      "input_structures": [
+        {
+          "name": "lung_upper_lobe_left",
+          "centroid_px": [
+            259.9,
+            122.2
+          ]
+        },
+        {
+          "name": "lung_lower_lobe_left",
+          "centroid_px": [
+            170.6,
+            150.7
+          ]
+        },
+        {
+          "name": "lung_middle_lobe_right",
+          "centroid_px": [
+            278.9,
+            296.2
+          ]
+        },
+        {
+          "name": "lung_lower_lobe_right",
+          "centroid_px": [
+            188.3,
+            305.6
+          ]
+        },
+        {
+          "name": "heart",
+          "centroid_px": [
+            255.5,
+            199.5
+          ]
+        },
+        {
+          "name": "aorta",
+          "centroid_px": [
+            183.5,
+            212.1
+          ]
+        },
+        {
+          "name": "pulmonary_vein",
+          "centroid_px": [
+            201.7,
+            261.7
+          ]
+        },
+        {
+          "name": "esophagus",
+          "centroid_px": [
+            198.7,
+            228.1
+          ]
+        },
+        {
+          "name": "spinal_cord",
+          "centroid_px": [
+            137.2,
+            233.6
+          ]
+        },
+        {
+          "name": "sternum",
+          "centroid_px": [
+            324.0,
+            215.0
+          ]
+        },
+        {
+          "name": "inferior_vena_cava",
+          "centroid_px": [
+            229.1,
+            252.3
+          ]
+        }
+      ]
+    }
+  ]
+}

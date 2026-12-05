@@ -1,0 +1,141 @@
+{
+ "case": "valid_1025_b_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 60,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2372,
+      "completion_tokens": 401,
+      "total_tokens": 5148
+     },
+     "timestamp": "2026-09-21T23:11:16+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "毗邻关系遗漏：pulmonary_vein 的 adjacent_to 遗漏了 lung_lower_lobe_right；atrium_left 遗漏了 ventricle_left；atrium_right 遗漏了 ventricle_right（均在给定几何事实中）。",
+      "解剖学常识错误（肺静脉）：teaching_note 中称肺静脉“通常位于肺的边缘”，实际上肺静脉主要走行于肺段之间并汇入肺门及左心房，绝不位于肺的边缘。",
+      "解剖学常识错误（食管）：spatial_note 称食管“位于主动脉的后方”，实际上在胸部，食管通常位于降主动脉的右前方或前方。",
+      "解剖学常识错误（心腔方位）：左心房（atrium_left）被描述为“位于心脏的左侧”，实际上它是心脏最靠后的心腔；右心室（ventricle_right）被描述为“位于心脏的下方”，实际上它是心脏最靠前的心腔（紧贴胸骨后方）。",
+      "空间描述不准确（主动脉）：该层面已显示四腔心，此时的主动脉应为降主动脉，位于心脏后方、脊柱左前方，而非 spatial_note 和 teaching_note 中描述的“位于左肺下叶的上方”或“心脏的上方”。",
+      "空间描述笼统（支气管）：称支气管“位于左肺下叶和右肺下叶之间”表述不准确，支气管应经肺门分支进入各肺叶，而非简单处于两下叶之间。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 81,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1975,
+      "completion_tokens": 295,
+      "total_tokens": 3466
+     },
+     "timestamp": "2026-09-21T23:10:51+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "严重解剖常识错误：描述左/右肺上/下叶在CT图像中“呈现为较大且较亮的区域”，实际上肺组织含气，在CT图像上应为低密度（较暗）区域。",
+      "严重解剖常识错误：描述升主动脉“位于主动脉的上方”，实际上升主动脉是主动脉的起始部分，在横断面CT上通常位于降主动脉的前方，而非其上方。",
+      "严重解剖常识错误：描述上腔静脉“位于右肺上方”，实际上上腔静脉位于上纵隔，在右肺的内侧而非上方。",
+      "遗漏几何事实：左肺下叶的毗邻结构中遗漏了主动脉（aorta）；气管的毗邻结构中遗漏了右肺上叶等，未完全覆盖给定的毗邻对。",
+      "教学适切性极差：所有结构的教学要点高度模板化且表述极其笼统（如“通常在CT图像中较为明显”、“呈现为一条较大的管道结构”），缺乏具体的解剖标志、密度特征或空间定位技巧，对住院医师毫无实际指导意义。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 92,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1584,
+      "completion_tokens": 240,
+      "total_tokens": 2703
+     },
+     "timestamp": "2026-09-21T23:10:38+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 1,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "所有结构的 spatial_note 均存在严重的逻辑错误，描述为'位于[自身]的[某方位]'（如'位于气管的前方'、'位于左侧上肺叶的上方'），属于明显的生成模板错误或幻觉。",
+      "teaching_note 表述极其笼统且重复，如'通过其与某结构的相对位置来确认'，缺乏具体的影像学特征和解剖学标志，对住院医师毫无教学价值。",
+      "空间距离描述使用'0体素'、'1体素'，不符合临床影像解剖的常规描述习惯，应转换为解剖学上的紧密毗邻或具体物理距离。",
+      "aorta（主动脉）和 ascending_aorta（升主动脉）的关系描述混乱，升主动脉本身就是主动脉的一部分，将其作为并列结构并描述为'距离0体素'不符合解剖学常识。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 102,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1663,
+      "completion_tokens": 219,
+      "total_tokens": 3048
+     },
+     "timestamp": "2026-09-21T23:10:24+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管的空间描述存在明显语病和逻辑错误（'位于气管前方'，应为'位于食管前方'）。",
+      "空间描述中使用了'体素'作为距离单位（如'约5个体素'、'约1.4个体素'），不符合临床影像解剖学规范，应使用实际物理距离或解剖学相对位置。",
+      "教学提示（teaching_note）过于模板化和笼统（大量重复'对于...至关重要'），缺乏具体的影像学辨认要点（如形态、密度、特征性毗邻等），对住院医师实际阅片帮助极小。",
+      "椎骨（vertebrae）的空间描述'位于脊髓外侧'不够准确，解剖上椎骨（椎管）是包绕脊髓的。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 108,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1350,
+      "completion_tokens": 281,
+      "total_tokens": 2664
+     },
+     "timestamp": "2026-09-21T23:10:10+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：右肺中叶（lung_middle_lobe_right）不可能出现在包含甲状腺和颈总动脉的颈胸交界层面。",
+      "教学提示存在严重误导：指出'右侧中肺叶可通过其与右侧颈总动脉的相对位置来识别'完全违背解剖学常识。",
+      "层面总结不够准确：该层面包含甲状腺和颈总动脉，应为颈胸交界处（胸廓入口）层面，而非单纯的'胸部'。",
+      "气管的教学提示不准确：在横断面上，气管位于甲状腺侧叶内侧、峡部后方，而非单纯的'下方'。",
+      "空间描述表述生硬且存在语病：如'位于左侧上肺叶'、'位于气管'，应直接使用结构名称。",
+      "教学提示高度模板化：大量重复'XX的识别可通过其与YY的接触来确认'，缺乏实际的影像学辨认要点（如密度、形态等），信息量低。"
+     ]
+    }
+   }
+  }
+ ]
+}

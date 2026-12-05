@@ -1,0 +1,20 @@
+{
+ "n_slices": 249,
+ "n_cases": 50,
+ "total_cooccurring_pairs": 21196,
+ "total_touching_pairs": 2257,
+ "all_pairs_precision": 0.1065,
+ "per_slice_median_touching_fraction": 0.1026,
+ "per_slice_mean_touching_fraction": 0.1038,
+ "random_k_pairs_baseline": {
+  "expected_precision": 0.1065,
+  "derivation": "从该层 C(n,2) 个共现对中均匀随机抽 k 对声称毗邻，命中数服从超几何分布，期望精度 = 接触对/共现对，与 k 无关；因此随机基线期望精度恒等于 all-pairs 基线，无需蒙特卡洛模拟。"
+ },
+ "population": "无约束臂同批 50 例 × 5 层；(case, slice) 取自 data/mvp_batch/gpt-4o-mini-v3/*_B3.json（汇总文档 §2b 载明 v3/TS 臂与无约束 50 例同批病例），掩码为 RadGenome 银标准，接触定义为 2D 层面 1 体素膨胀接触（slice_touching_pairs），与无约束 LLM 看 2D 层面图判断的口径一致。",
+ "unconstrained_reference": {
+  "precision": 0.657,
+  "n_cases": 50,
+  "n_claimed_pairs": 7916,
+  "source": "论文 Table 2 / 肺癌gpt项目/SmartAtlas_论文1_MVP结果汇总.md §2 'B3 无几何约束（LLM 自由判断）' 行；仅聚合数字，无逐对缓存（tools/stats_tests.py A1 已注明全盘未见明细）。"
+ }
+}

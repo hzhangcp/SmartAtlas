@@ -1,0 +1,1450 @@
+{
+ "slices": [
+  {
+   "slice": 87,
+   "anchor": "thoracic_inlet",
+   "llm": {
+    "meta": {
+     "model": "gpt-5-2025-08-07",
+     "usage": {
+      "completion_tokens": 4312,
+      "prompt_tokens": 536,
+      "total_tokens": 4848,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 3968,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "timestamp": "2026-09-19T23:53:45+0800"
+    },
+    "result": {
+     "orientation_note": "轴位胸部CT的默认方位约定：图像上方=前方（anterior），下方=后方（posterior）；图像左侧=患者右侧（right），图像右侧=患者左侧（left）。原点 (0,0) 在图像左上角，坐标单位为像素。",
+     "structures": [
+      {
+       "name": "气管（trachea）",
+       "point": [
+        175,
+        102
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "右肺尖（right lung apex）",
+       "point": [
+        112,
+        135
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左肺尖（left lung apex）",
+       "point": [
+        238,
+        135
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "胸骨柄（manubrium of sternum）",
+       "point": [
+        175,
+        80
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "右锁骨内侧端（right clavicle, medial end）",
+       "point": [
+        135,
+        94
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左锁骨内侧端（left clavicle, medial end）",
+       "point": [
+        215,
+        94
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "第一肋骨（右）",
+       "point": [
+        96,
+        178
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "第一肋骨（左）",
+       "point": [
+        254,
+        178
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "胸椎椎体（thoracic vertebral body）",
+       "point": [
+        175,
+        214
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "椎管（spinal canal）",
+       "point": [
+        175,
+        226
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "食管（esophagus）",
+       "point": [
+        188,
+        118
+       ],
+       "confidence": "medium"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "气管（trachea）",
+     "matched": true,
+     "candidates": [
+      "trachea"
+     ],
+     "point": [
+      175,
+      102
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 36.0,
+     "nearest_structure": "trachea",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 91.0
+    },
+    {
+     "name": "右肺尖（right lung apex）",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_right",
+      "lung_middle_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "point": [
+      112,
+      135
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 35.2,
+     "nearest_structure": "lung_upper_lobe_right",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 17.9
+    },
+    {
+     "name": "左肺尖（left lung apex）",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "point": [
+      238,
+      135
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 41.7,
+     "nearest_structure": "lung_upper_lobe_left",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 18.4
+    },
+    {
+     "name": "胸骨柄（manubrium of sternum）",
+     "matched": true,
+     "candidates": [
+      "sternum"
+     ],
+     "point": [
+      175,
+      80
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "右锁骨内侧端（right clavicle, medial end）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "左锁骨内侧端（left clavicle, medial end）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "第一肋骨（右）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "第一肋骨（左）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "胸椎椎体（thoracic vertebral body）",
+     "matched": true,
+     "candidates": [
+      "vertebrae"
+     ],
+     "point": [
+      175,
+      214
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "vertebrae",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 32.0
+    },
+    {
+     "name": "椎管（spinal canal）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "食管（esophagus）",
+     "matched": true,
+     "candidates": [
+      "esophagus"
+     ],
+     "point": [
+      188,
+      118
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 40.0,
+     "nearest_structure": "esophagus",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 65.6
+    }
+   ]
+  },
+  {
+   "slice": 79,
+   "anchor": "aortic_arch",
+   "llm": {
+    "meta": {
+     "model": "gpt-5-2025-08-07",
+     "usage": {
+      "completion_tokens": 4677,
+      "prompt_tokens": 536,
+      "total_tokens": 5213,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 4160,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "timestamp": "2026-09-19T23:54:34+0800"
+    },
+    "result": {
+     "orientation_note": "CT 轴位，仰卧位，自足端向头端观察：图像左侧为患者右侧，图像右侧为患者左侧；图像上方为前方，下方为后方。坐标以图像左上角为原点，格式 [x, y]。",
+     "structures": [
+      {
+       "name": "气管",
+       "point": [
+        178,
+        162
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "胸骨柄",
+       "point": [
+        176,
+        130
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "锁骨（右）",
+       "point": [
+        120,
+        140
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "锁骨（左）",
+       "point": [
+        232,
+        140
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "右肺上叶（肺尖区）",
+       "point": [
+        115,
+        185
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左肺上叶（肺尖区）",
+       "point": [
+        235,
+        185
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "胸椎椎体",
+       "point": [
+        176,
+        258
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "椎管",
+       "point": [
+        176,
+        276
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "棘突",
+       "point": [
+        176,
+        305
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "第一肋骨（右后段）",
+       "point": [
+        124,
+        258
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "第一肋骨（左后段）",
+       "point": [
+        228,
+        258
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "肩胛骨（右）",
+       "point": [
+        82,
+        280
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "肩胛骨（左）",
+       "point": [
+        268,
+        280
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "食管",
+       "point": [
+        188,
+        176
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "甲状腺峡部",
+       "point": [
+        176,
+        146
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "甲状腺右叶",
+       "point": [
+        160,
+        146
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "甲状腺左叶",
+       "point": [
+        192,
+        146
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "胸大肌（右）",
+       "point": [
+        118,
+        126
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "胸大肌（左）",
+       "point": [
+        234,
+        126
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "旁脊肌/竖脊肌（右）",
+       "point": [
+        150,
+        290
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "旁脊肌/竖脊肌（左）",
+       "point": [
+        202,
+        290
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "CT 检查床板",
+       "point": [
+        176,
+        342
+       ],
+       "confidence": "high"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "气管",
+     "matched": true,
+     "candidates": [
+      "trachea"
+     ],
+     "point": [
+      178,
+      162
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "trachea",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 19.0
+    },
+    {
+     "name": "胸骨柄",
+     "matched": true,
+     "candidates": [
+      "sternum"
+     ],
+     "point": [
+      176,
+      130
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "锁骨（右）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "锁骨（左）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "右肺上叶（肺尖区）",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_right"
+     ],
+     "point": [
+      115,
+      185
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "lung_upper_lobe_right",
+     "point_in_mask_yflip": true,
+     "drift_voxels_yflip": null
+    },
+    {
+     "name": "左肺上叶（肺尖区）",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_left"
+     ],
+     "point": [
+      235,
+      185
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "lung_upper_lobe_left",
+     "point_in_mask_yflip": true,
+     "drift_voxels_yflip": null
+    },
+    {
+     "name": "胸椎椎体",
+     "matched": true,
+     "candidates": [
+      "vertebrae"
+     ],
+     "point": [
+      176,
+      258
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 5.4,
+     "nearest_structure": "vertebrae",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 91.0
+    },
+    {
+     "name": "椎管",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "棘突",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "第一肋骨（右后段）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "第一肋骨（左后段）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "肩胛骨（右）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "肩胛骨（左）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "食管",
+     "matched": true,
+     "candidates": [
+      "esophagus"
+     ],
+     "point": [
+      188,
+      176
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 4.0,
+     "nearest_structure": "esophagus",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 5.0
+    },
+    {
+     "name": "甲状腺峡部",
+     "matched": true,
+     "candidates": [
+      "thyroid"
+     ],
+     "point": [
+      176,
+      146
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "甲状腺右叶",
+     "matched": true,
+     "candidates": [
+      "thyroid"
+     ],
+     "point": [
+      160,
+      146
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "甲状腺左叶",
+     "matched": true,
+     "candidates": [
+      "thyroid"
+     ],
+     "point": [
+      192,
+      146
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "胸大肌（右）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "胸大肌（左）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "旁脊肌/竖脊肌（右）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "旁脊肌/竖脊肌（左）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "CT 检查床板",
+     "matched": false,
+     "reason": "name_unresolved"
+    }
+   ]
+  },
+  {
+   "slice": 70,
+   "anchor": "ap_window",
+   "llm": {
+    "meta": {
+     "model": "gpt-5-2025-08-07",
+     "usage": {
+      "completion_tokens": 3864,
+      "prompt_tokens": 536,
+      "total_tokens": 4400,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 3648,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "timestamp": "2026-09-19T23:55:25+0800"
+    },
+    "result": {
+     "orientation_note": "约定与放射学常规一致：图像左侧对应患者右侧，图像右侧对应患者左侧；图像上方为前（腹侧），下方为后（背侧）。坐标原点在图像左上角，[x, y] 单位为像素。",
+     "structures": [
+      {
+       "name": "气管",
+       "point": [
+        175,
+        150
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "食管",
+       "point": [
+        165,
+        182
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "右肺（患者右侧）",
+       "point": [
+        110,
+        175
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左肺（患者左侧）",
+       "point": [
+        240,
+        175
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "胸骨（胸骨柄）",
+       "point": [
+        175,
+        105
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "右侧胸大肌",
+       "point": [
+        95,
+        125
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "左侧胸大肌",
+       "point": [
+        255,
+        125
+       ],
+       "confidence": "medium"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "气管",
+     "matched": true,
+     "candidates": [
+      "trachea"
+     ],
+     "point": [
+      175,
+      150
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 16.2,
+     "nearest_structure": "trachea",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 19.6
+    },
+    {
+     "name": "食管",
+     "matched": true,
+     "candidates": [
+      "esophagus"
+     ],
+     "point": [
+      165,
+      182
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 5.0,
+     "nearest_structure": "esophagus",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 14.1
+    },
+    {
+     "name": "右肺（患者右侧）",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_right",
+      "lung_middle_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "point": [
+      110,
+      175
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "lung_upper_lobe_right",
+     "point_in_mask_yflip": true,
+     "drift_voxels_yflip": null
+    },
+    {
+     "name": "左肺（患者左侧）",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "point": [
+      240,
+      175
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "lung_upper_lobe_left",
+     "point_in_mask_yflip": true,
+     "drift_voxels_yflip": null
+    },
+    {
+     "name": "胸骨（胸骨柄）",
+     "matched": true,
+     "candidates": [
+      "sternum"
+     ],
+     "point": [
+      175,
+      105
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 9.0,
+     "nearest_structure": "sternum",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 113.3
+    },
+    {
+     "name": "右侧胸大肌",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "左侧胸大肌",
+     "matched": false,
+     "reason": "name_unresolved"
+    }
+   ]
+  },
+  {
+   "slice": 61,
+   "anchor": "carina",
+   "llm": {
+    "meta": {
+     "model": "gpt-5-2025-08-07",
+     "usage": {
+      "completion_tokens": 4349,
+      "prompt_tokens": 536,
+      "total_tokens": 4885,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 4032,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "timestamp": "2026-09-19T23:56:12+0800"
+    },
+    "result": {
+     "orientation_note": "轴位胸部CT，放射学显示约定：图像左=患者右，图像右=患者左，图像上=前，图像下=后；坐标原点在图像左上角，像素坐标为 [x, y]。",
+     "structures": [
+      {
+       "name": "右肺",
+       "point": [
+        95,
+        175
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左肺",
+       "point": [
+        255,
+        175
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "右主支气管",
+       "point": [
+        160,
+        168
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左主支气管",
+       "point": [
+        195,
+        170
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "胸骨体",
+       "point": [
+        175,
+        80
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "胸椎椎体",
+       "point": [
+        175,
+        270
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "椎管",
+       "point": [
+        175,
+        285
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "降主动脉",
+       "point": [
+        210,
+        245
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "上腔静脉",
+       "point": [
+        120,
+        150
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "右后肋骨（未编号）",
+       "point": [
+        55,
+        240
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左后肋骨（未编号）",
+       "point": [
+        295,
+        240
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "右肩胛骨",
+       "point": [
+        80,
+        215
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "左肩胛骨",
+       "point": [
+        270,
+        215
+       ],
+       "confidence": "medium"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "右肺",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_right",
+      "lung_middle_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "point": [
+      95,
+      175
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "lung_upper_lobe_right",
+     "point_in_mask_yflip": true,
+     "drift_voxels_yflip": null
+    },
+    {
+     "name": "左肺",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "point": [
+      255,
+      175
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "lung_upper_lobe_left",
+     "point_in_mask_yflip": true,
+     "drift_voxels_yflip": null
+    },
+    {
+     "name": "右主支气管",
+     "matched": true,
+     "candidates": [
+      "bronchi"
+     ],
+     "point": [
+      160,
+      168
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 28.6,
+     "nearest_structure": "bronchi",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 26.0
+    },
+    {
+     "name": "左主支气管",
+     "matched": true,
+     "candidates": [
+      "bronchi"
+     ],
+     "point": [
+      195,
+      170
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 28.3,
+     "nearest_structure": "bronchi",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 22.8
+    },
+    {
+     "name": "胸骨体",
+     "matched": true,
+     "candidates": [
+      "sternum"
+     ],
+     "point": [
+      175,
+      80
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 29.4,
+     "nearest_structure": "sternum",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 156.2
+    },
+    {
+     "name": "胸椎椎体",
+     "matched": true,
+     "candidates": [
+      "vertebrae"
+     ],
+     "point": [
+      175,
+      270
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "vertebrae",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 127.0
+    },
+    {
+     "name": "椎管",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "降主动脉",
+     "matched": true,
+     "candidates": [
+      "aorta"
+     ],
+     "point": [
+      210,
+      245
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 43.8,
+     "nearest_structure": "aorta",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 48.4
+    },
+    {
+     "name": "上腔静脉",
+     "matched": true,
+     "candidates": [
+      "superior_vena_cava"
+     ],
+     "point": [
+      120,
+      150
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 28.2,
+     "nearest_structure": "superior_vena_cava",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 41.0
+    },
+    {
+     "name": "右后肋骨（未编号）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "左后肋骨（未编号）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "右肩胛骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "左肩胛骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    }
+   ]
+  },
+  {
+   "slice": 39,
+   "anchor": "hilum_heart",
+   "llm": {
+    "meta": {
+     "model": "gpt-5-2025-08-07",
+     "usage": {
+      "completion_tokens": 3847,
+      "prompt_tokens": 536,
+      "total_tokens": 4383,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 3520,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "timestamp": "2026-09-19T23:56:52+0800"
+    },
+    "result": {
+     "orientation_note": "轴位CT，按放射学约定显示：观察方向为自足端向头端；图像左侧为患者右侧，右侧为患者左侧；图像上方为前方、下方为后方。坐标原点位于图像左上角，单位为像素。",
+     "structures": [
+      {
+       "name": "右肺",
+       "point": [
+        110,
+        190
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左肺",
+       "point": [
+        265,
+        195
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "心脏",
+       "point": [
+        175,
+        150
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "胸椎椎体",
+       "point": [
+        175,
+        290
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "椎管",
+       "point": [
+        175,
+        305
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "胸骨",
+       "point": [
+        175,
+        60
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "右后肋骨",
+       "point": [
+        60,
+        260
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左后肋骨",
+       "point": [
+        315,
+        260
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "右肺门肺动脉分支",
+       "point": [
+        145,
+        195
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "左肺门肺动脉分支",
+       "point": [
+        225,
+        200
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "降主动脉",
+       "point": [
+        215,
+        275
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "右膈肌穹隆",
+       "point": [
+        120,
+        305
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "左膈肌穹隆",
+       "point": [
+        260,
+        310
+       ],
+       "confidence": "medium"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "右肺",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_right",
+      "lung_middle_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "point": [
+      110,
+      190
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "lung_lower_lobe_right",
+     "point_in_mask_yflip": true,
+     "drift_voxels_yflip": null
+    },
+    {
+     "name": "左肺",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "point": [
+      265,
+      195
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "lung_lower_lobe_left",
+     "point_in_mask_yflip": true,
+     "drift_voxels_yflip": null
+    },
+    {
+     "name": "心脏",
+     "matched": true,
+     "candidates": [
+      "heart"
+     ],
+     "point": [
+      175,
+      150
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "heart",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 11.0
+    },
+    {
+     "name": "胸椎椎体",
+     "matched": true,
+     "candidates": [
+      "vertebrae"
+     ],
+     "point": [
+      175,
+      290
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 16.3,
+     "nearest_structure": "vertebrae",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 153.0
+    },
+    {
+     "name": "椎管",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "胸骨",
+     "matched": true,
+     "candidates": [
+      "sternum"
+     ],
+     "point": [
+      175,
+      60
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "右后肋骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "左后肋骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "右肺门肺动脉分支",
+     "matched": true,
+     "candidates": [
+      "pulmonary_artery"
+     ],
+     "point": [
+      145,
+      195
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "左肺门肺动脉分支",
+     "matched": true,
+     "candidates": [
+      "pulmonary_artery"
+     ],
+     "point": [
+      225,
+      200
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "降主动脉",
+     "matched": true,
+     "candidates": [
+      "aorta"
+     ],
+     "point": [
+      215,
+      275
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 70.7,
+     "nearest_structure": "aorta",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 124.5
+    },
+    {
+     "name": "右膈肌穹隆",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "左膈肌穹隆",
+     "matched": false,
+     "reason": "name_unresolved"
+    }
+   ]
+  }
+ ]
+}

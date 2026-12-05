@@ -1,0 +1,660 @@
+{
+ "slices": [
+  {
+   "slice": 25,
+   "anchor": "heart_max",
+   "llm": {
+    "meta": {
+     "model": "gpt-4o-2024-08-06",
+     "usage": {
+      "completion_tokens": 114,
+      "prompt_tokens": 583,
+      "total_tokens": 697,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     }
+    },
+    "result": {
+     "orientation_note": "图像为胸部CT轴位层面，患者身体为仰卧位，图像左侧为患者右侧。",
+     "structures": [
+      {
+       "name": "气管",
+       "point": [
+        180,
+        150
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "右肺",
+       "point": [
+        100,
+        200
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左肺",
+       "point": [
+        250,
+        200
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "心脏",
+       "point": [
+        200,
+        250
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "脊柱",
+       "point": [
+        180,
+        300
+       ],
+       "confidence": "high"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "气管",
+     "matched": true,
+     "candidates": [
+      "trachea"
+     ],
+     "point": [
+      180,
+      150
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "右肺",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_right",
+      "lung_middle_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "point": [
+      100,
+      200
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 19.4,
+     "nearest_structure": "lung_lower_lobe_right",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 47.9
+    },
+    {
+     "name": "左肺",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "point": [
+      250,
+      200
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 55.4,
+     "nearest_structure": "lung_upper_lobe_left",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 26.9
+    },
+    {
+     "name": "心脏",
+     "matched": true,
+     "candidates": [
+      "heart"
+     ],
+     "point": [
+      200,
+      250
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 12.0,
+     "nearest_structure": "heart",
+     "point_in_mask_yflip": true,
+     "drift_voxels_yflip": null
+    },
+    {
+     "name": "脊柱",
+     "matched": true,
+     "candidates": [
+      "vertebrae"
+     ],
+     "point": [
+      180,
+      300
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 100.6,
+     "nearest_structure": "vertebrae",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 123.2
+    }
+   ]
+  },
+  {
+   "slice": 28,
+   "anchor": "rml_max",
+   "llm": {
+    "meta": {
+     "model": "gpt-4o-2024-08-06",
+     "usage": {
+      "completion_tokens": 104,
+      "prompt_tokens": 583,
+      "total_tokens": 687,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     }
+    },
+    "result": {
+     "orientation_note": "图像为胸部CT轴位层面，患者的左侧在图像的右侧，患者的右侧在图像的左侧。",
+     "structures": [
+      {
+       "name": "心脏",
+       "point": [
+        180,
+        180
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左肺",
+       "point": [
+        100,
+        150
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "右肺",
+       "point": [
+        250,
+        150
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "脊柱",
+       "point": [
+        180,
+        250
+       ],
+       "confidence": "high"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "心脏",
+     "matched": true,
+     "candidates": [
+      "heart"
+     ],
+     "point": [
+      180,
+      180
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "heart",
+     "point_in_mask_yflip": true,
+     "drift_voxels_yflip": null
+    },
+    {
+     "name": "左肺",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "point": [
+      100,
+      150
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "lung_lower_lobe_left",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 47.4
+    },
+    {
+     "name": "右肺",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_right",
+      "lung_middle_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "point": [
+      250,
+      150
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 53.9,
+     "nearest_structure": "lung_middle_lobe_right",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 9.1
+    },
+    {
+     "name": "脊柱",
+     "matched": true,
+     "candidates": [
+      "vertebrae"
+     ],
+     "point": [
+      180,
+      250
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 60.8,
+     "nearest_structure": "vertebrae",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 82.1
+    }
+   ]
+  },
+  {
+   "slice": 35,
+   "anchor": "pulmonary_art_max+carina",
+   "llm": {
+    "meta": {
+     "model": "gpt-4o-2024-08-06",
+     "usage": {
+      "completion_tokens": 136,
+      "prompt_tokens": 583,
+      "total_tokens": 719,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     }
+    },
+    "result": {
+     "orientation_note": "图像为胸部CT轴位层面，患者身体的左侧在图像的右侧，右侧在图像的左侧。",
+     "structures": [
+      {
+       "name": "气管",
+       "point": [
+        180,
+        150
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "升主动脉",
+       "point": [
+        200,
+        180
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "降主动脉",
+       "point": [
+        100,
+        200
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左肺",
+       "point": [
+        80,
+        250
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "右肺",
+       "point": [
+        250,
+        250
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "脊柱",
+       "point": [
+        150,
+        300
+       ],
+       "confidence": "high"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "气管",
+     "matched": true,
+     "candidates": [
+      "trachea"
+     ],
+     "point": [
+      180,
+      150
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 42.0,
+     "nearest_structure": "trachea",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 44.4
+    },
+    {
+     "name": "升主动脉",
+     "matched": true,
+     "candidates": [
+      "aorta"
+     ],
+     "point": [
+      200,
+      180
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 6.7,
+     "nearest_structure": "aorta",
+     "point_in_mask_yflip": true,
+     "drift_voxels_yflip": null
+    },
+    {
+     "name": "降主动脉",
+     "matched": true,
+     "candidates": [
+      "aorta"
+     ],
+     "point": [
+      100,
+      200
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 26.2,
+     "nearest_structure": "aorta",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 13.0
+    },
+    {
+     "name": "左肺",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "point": [
+      80,
+      250
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 79.4,
+     "nearest_structure": "lung_lower_lobe_left",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 15.6
+    },
+    {
+     "name": "右肺",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_right",
+      "lung_middle_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "point": [
+      250,
+      250
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 11.0,
+     "nearest_structure": "lung_upper_lobe_right",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 84.0
+    },
+    {
+     "name": "脊柱",
+     "matched": true,
+     "candidates": [
+      "vertebrae"
+     ],
+     "point": [
+      150,
+      300
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 90.5,
+     "nearest_structure": "vertebrae",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 118.3
+    }
+   ]
+  },
+  {
+   "slice": 39,
+   "anchor": "aorta_max",
+   "llm": {
+    "meta": {
+     "model": "gpt-4o-2024-08-06",
+     "usage": {
+      "completion_tokens": 128,
+      "prompt_tokens": 583,
+      "total_tokens": 711,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     }
+    },
+    "result": {
+     "orientation_note": "患者的右侧在图像的左侧，患者的前侧在图像的上方。",
+     "structures": [
+      {
+       "name": "气管",
+       "point": [
+        180,
+        150
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "右肺",
+       "point": [
+        100,
+        200
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左肺",
+       "point": [
+        250,
+        200
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "脊柱",
+       "point": [
+        180,
+        300
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "升主动脉",
+       "point": [
+        180,
+        180
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "上腔静脉",
+       "point": [
+        140,
+        160
+       ],
+       "confidence": "medium"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "气管",
+     "matched": true,
+     "candidates": [
+      "trachea"
+     ],
+     "point": [
+      180,
+      150
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 46.6,
+     "nearest_structure": "trachea",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 13.6
+    },
+    {
+     "name": "右肺",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_right",
+      "lung_middle_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "point": [
+      100,
+      200
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 24.6,
+     "nearest_structure": "lung_lower_lobe_right",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 51.5
+    },
+    {
+     "name": "左肺",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "point": [
+      250,
+      200
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 27.5,
+     "nearest_structure": "lung_upper_lobe_left",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 25.1
+    },
+    {
+     "name": "脊柱",
+     "matched": true,
+     "candidates": [
+      "vertebrae"
+     ],
+     "point": [
+      180,
+      300
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 102.0,
+     "nearest_structure": "vertebrae",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 125.4
+    },
+    {
+     "name": "升主动脉",
+     "matched": true,
+     "candidates": [
+      "aorta"
+     ],
+     "point": [
+      180,
+      180
+     ],
+     "point_in_mask": true,
+     "drift_voxels": null,
+     "nearest_structure": "aorta",
+     "point_in_mask_yflip": true,
+     "drift_voxels_yflip": null
+    },
+    {
+     "name": "上腔静脉",
+     "matched": true,
+     "candidates": [
+      "superior_vena_cava"
+     ],
+     "point": [
+      140,
+      160
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 66.0,
+     "nearest_structure": "superior_vena_cava",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 37.2
+    }
+   ]
+  }
+ ]
+}

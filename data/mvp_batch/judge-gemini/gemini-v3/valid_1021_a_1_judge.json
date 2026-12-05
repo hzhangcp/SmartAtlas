@@ -1,0 +1,117 @@
+{
+ "case": "valid_1021_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 42,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2578,
+      "completion_tokens": 36,
+      "total_tokens": 4149
+     },
+     "timestamp": "2026-09-21T23:36:42+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 69,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2033,
+      "completion_tokens": 157,
+      "total_tokens": 4681
+     },
+     "timestamp": "2026-09-21T23:36:28+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "层面总结中描述“俯卧位视角，上方为背侧，下方为腹侧”存在严重的放射学常识错误。标准轴位CT图像的显示习惯为仰卧位视角（从足侧向头侧观察），图像上方应为腹侧（前），下方为背侧（后）。",
+      "右肺中叶的空间描述“位于右胸腔最外侧”存在解剖学错误。右肺中叶主要位于右半胸的前内侧（邻近右心缘），而非最外侧。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 80,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2480,
+      "completion_tokens": 220,
+      "total_tokens": 5280
+     },
+     "timestamp": "2026-09-21T23:36:05+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "空间描述（spatial_note）中多次直接暴露了底层数据格式，如“距离0.0体素”、“距离1.4体素”等。在面向临床医师的解剖图谱中，直接使用“体素”作为距离单位不符合医学表述习惯，建议转化为定性描述（如“紧密贴合”、“相邻”）或换算为实际物理距离（毫米）。",
+      "在主动脉弓上层面（五血管腔静脉层面），严格意义上“升主动脉”已移行至主动脉弓。虽然系统给定的几何事实中包含了“ascending_aorta”，模型在教学提示中也做了一定弥补（“主动脉弓向上发出的分支起始部”），但若能进一步明确指出此处为主动脉弓与分支的移行处会更严谨。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 92,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2369,
+      "completion_tokens": 36,
+      "total_tokens": 5635
+     },
+     "timestamp": "2026-09-21T23:35:38+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 98,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1598,
+      "completion_tokens": 36,
+      "total_tokens": 2514
+     },
+     "timestamp": "2026-09-21T23:35:09+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "case": "valid_1025_b_1",
+ "slices": [
+  {
+   "slice": 108,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1979,
+      "completion_tokens": 177,
+      "total_tokens": 3192
+     },
+     "timestamp": "2026-10-02T16:09:39+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重解剖学常识错误：在胸廓入口/甲状腺水平，不可能出现右肺中叶（lung_middle_lobe_right），右中叶位于心脏水平的更低层面。",
+      "严重解剖学常识错误：右锁骨下动脉（subclavian_artery_right）的描述中提及‘位于右下肺区域’，胸廓入口层面不可能出现右下肺。",
+      "右上叶肺（lung_upper_lobe_right）的描述中提及‘距右中叶约8.2体素’，同样违背该层面的解剖常识。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 102,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2350,
+      "completion_tokens": 323,
+      "total_tokens": 5170
+     },
+     "timestamp": "2026-10-02T16:10:02+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "椎体（vertebrae）方位描述严重错误：称其“位于图像左侧中线”，实际在轴位CT上椎体应位于图像中线偏后（下方）。",
+      "气管与食管的毗邻关系描述自相矛盾且不准确：气管描述中称“紧邻食管左侧”，食管描述中又称“紧贴气管左侧”，实际上气管主要位于食管的正前方（略偏右）。",
+      "右头臂静脉与上腔静脉的解剖关系颠倒：右头臂静脉描述称“上方为上腔静脉”，实际上右头臂静脉位于上腔静脉的上方，并向下汇入上腔静脉。",
+      "跨层面解剖常识错误：该层面为主动脉弓上方的头臂血管层面，距离肺门区较远，左肺上叶描述中称“下方为左上叶支气管起始部”严重脱离实际空间距离。",
+      "图像方位描述不符合放射学惯例：左肺上叶描述为“图像左上象限”，右肺上叶描述为“图像右上象限”，在标准轴位CT图像中，患者左侧应对应图像右侧，患者右侧对应图像左侧。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 92,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2577,
+      "completion_tokens": 214,
+      "total_tokens": 5136
+     },
+     "timestamp": "2026-10-02T16:10:23+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "左肺下叶教学提示中提到“包绕心影左侧”，但在主动脉弓层面心脏尚未出现，属于严重的解剖常识错误。",
+      "食管空间描述称“右侧为降主动脉”，实际上降主动脉位于食管的左侧或左后方。",
+      "气管空间描述称“位于中线偏左”，实际上在主动脉弓层面气管通常居中或受主动脉弓推挤而偏右。",
+      "脊髓和椎体空间描述称“位于左后方”，实际上它们是典型的后正中线结构。",
+      "主动脉（aorta）空间描述称“位于中线偏右后”，但教学提示又指代降主动脉并称“位于食管左侧”，前后矛盾且方位错误。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 81,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2636,
+      "completion_tokens": 294,
+      "total_tokens": 4550
+     },
+     "timestamp": "2026-10-02T16:10:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "解剖常识错误：摘要中称‘右肺上、下叶以水平裂分隔’，实际上右肺上、下叶由斜裂分隔，水平裂分隔的是上叶与中叶。",
+      "解剖常识错误：肺动脉干（pulmonary_artery）描述为‘位于心影右侧’且‘上方与升主动脉汇合’严重违背解剖学常识，肺动脉干应位于左侧，且作为独立大血管绝不与升主动脉汇合。",
+      "方位描述错误：升主动脉（ascending_aorta）描述为‘右侧邻肺动脉’，实际上升主动脉位于肺动脉干的右侧，因此其左侧才相邻肺动脉干。",
+      "解剖常识错误：支气管（bronchi）描述中‘左主支气管向左上延伸’错误，正常应向左下外方延伸。",
+      "层面定位自相矛盾：摘要定位为‘主动脉弓水平’，但该层面通常无法同时显示心脏（心室）、肺动脉干以及支气管分叉，整体描述在Z轴空间上存在混乱。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 60,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2968,
+      "completion_tokens": 349,
+      "total_tokens": 5203
+     },
+     "timestamp": "2026-10-02T16:10:59+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的影像学常识错误：肺静脉的教学描述中称其在CT上'表现为低密度管状结构（因含氧血）'。CT图像的密度取决于组织的X线衰减系数（与原子序数和物理密度有关），与血液含氧量毫无关系；且平扫时血管呈软组织密度，增强时呈高密度。",
+      "影像学描述不准确：左心房的教学描述中称其为'低密度腔'。在平扫CT上，心腔内血液与心肌呈等密度（约30-50 HU），并非低密度；若为增强CT则应为高密度。",
+      "临床教学要点不妥：食管的教学描述中提到管腔狭窄需排除'Crohn病累及'。虽然Crohn病理论上可累及全消化道，但累及食管极其罕见，作为住院医师的常规教学要点非常不合适，更常见且应重点提示的疾病是食管癌或反流性食管炎。",
+      "潜在的左右方位混淆：空间描述中称左上叶位于'图像左上象限'，右中叶位于'右中偏前'。按照标准放射学惯例，图像的左侧应为患者的右侧，图像的右侧为患者的左侧，此处的表述可能未遵循放射学体位标准。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "case": "valid_1015_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 26,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2132,
+      "completion_tokens": 324,
+      "total_tokens": 4493
+     },
+     "timestamp": "2026-09-21T23:06:43+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "空间方位描述存在严重解剖常识错误：降主动脉应位于食管的左后方，而非前方；食管应位于降主动脉的右前方，而非后方。",
+      "空间方位描述存在严重解剖常识错误：脊髓位于椎管内（椎体后方），而非“椎骨的前方”。",
+      "空间方位描述不准确：在同一横断面上，升主动脉通常位于降主动脉的右前方，而非“上方”。",
+      "毗邻关系遗漏：右下肺叶（lung_lower_lobe_right）和下腔静脉（inferior_vena_cava）的adjacent_to列表中均遗漏了彼此（与给定几何事实不符）。",
+      "毗邻关系遗漏：左心房（atrium_left）的adjacent_to遗漏了左心室（ventricle_left），右心房（atrium_right）遗漏了右心室（ventricle_right）。",
+      "教学提示（teaching_note）内容极其笼统且全是废话（如“是重要组成部分”、“需注意其病变”、“需定期检查”），完全缺乏影像学密度特征、形态或关键毗邻等辨认要点，对住院医师毫无教学价值。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 38,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2045,
+      "completion_tokens": 275,
+      "total_tokens": 3489
+     },
+     "timestamp": "2026-09-21T23:06:20+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "气管(trachea)的空间描述为'位于气管的下方'，存在明显的逻辑错误。",
+      "脊髓(spinal_cord)描述为'位于椎骨的前方'，椎骨(vertebrae)描述为'位于脊髓的后方'，严重违背解剖学常识，脊髓应位于椎骨的椎管内被其包绕。",
+      "毗邻关系存在多处遗漏：心脏(heart)的毗邻遗漏了升主动脉(ascending_aorta)；肺动脉(pulmonary_artery)遗漏了主动脉(aorta)；食管(esophagus)遗漏了气管(trachea)；升主动脉(ascending_aorta)遗漏了主动脉(aorta)和肺动脉(pulmonary_artery)。",
+      "教学提示(teaching_note)大量使用'对于评估XX疾病非常重要/至关重要'的模板化套话，表述过于笼统，缺乏具体的影像学辨认要点和解剖学特征描述。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 42,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1355,
+      "completion_tokens": 211,
+      "total_tokens": 2789
+     },
+     "timestamp": "2026-09-21T23:06:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "严重解剖错误：描述脊髓位于椎骨的前方、椎骨位于脊髓的后方，实际上脊髓位于椎管内，被椎骨包绕，椎体位于脊髓前方。",
+      "教学笔记毫无价值：所有teaching_note均为套话（如是重要组成部分，需注意病变），缺乏影像学辨认要点（如形态、密度、关键毗邻）。",
+      "空间描述生硬且不专业：使用距离下叶接触、约1个体素等机器语言，不符合临床影像解剖学表述习惯。",
+      "术语不严谨：aorta在此层面应明确指代降主动脉（与升主动脉对应），直接用aorta并描述位于升主动脉后方容易引起混淆。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 45,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1764,
+      "completion_tokens": 278,
+      "total_tokens": 3756
+     },
+     "timestamp": "2026-09-21T23:05:52+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "空间描述出现明显的自指和语病错误，例如气管的描述为‘位于气管前方’，上腔静脉的描述为‘位于上腔静脉’。",
+      "解剖方位描述存在多处常识性错误：右头臂静脉汇入上腔静脉，应位于其上方而非‘右侧’；升主动脉本身就是主动脉的一部分，描述为‘位于主动脉的上方’逻辑混乱且不准确；左锁骨下动脉通常位于左肺尖内侧或前上方，而非‘左上肺叶下方’。",
+      "遗漏了系统已确认的部分几何事实（毗邻关系）：未提及食管与左锁骨下动脉的毗邻、头臂干与升主动脉的毗邻、左头臂静脉与升主动脉的毗邻。",
+      "教学要点表述过于模板化和笼统（大量重复‘识别可通过其与某结构的相对位置/直接接触’），缺乏具体的影像学特征、密度差异或明确的方位指引，对住院医师的实际认图帮助有限。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 52,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1312,
+      "completion_tokens": 265,
+      "total_tokens": 3512
+     },
+     "timestamp": "2026-09-21T23:05:33+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：同一个二维层面（尤其是轴位）不可能同时清晰展示甲状腺（颈部）与心脏（中下胸部）。",
+      "毗邻关系违背常识：描述升主动脉与甲状腺直接接触，正常解剖中两者距离较远（即使系统给出了该几何事实，也应提示可能为识别错误或如胸骨后甲状腺肿等严重病理变异，而非直接作为正常解剖陈述）。",
+      "教学要点缺乏影像学价值：大量使用生理功能（如“食物通道”、“传递神经信号”、“分泌甲状腺激素”）代替CT影像学特征（如密度、形态、强化特征），对住院医师实际阅片帮助极小。",
+      "空间描述生硬且非临床化：直接输出“中心坐标(111.0, 163.4)”和“相距70.8个体素”等机器底层数据，未转化为临床习惯的解剖学方位和距离描述。"
+     ]
+    }
+   }
+  }
+ ]
+}

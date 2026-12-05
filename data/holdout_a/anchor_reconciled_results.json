@@ -1,0 +1,5796 @@
+{
+  "experiment": "Post-freeze merged-anchor reconciliation of the independent holdout",
+  "no_api_calls": true,
+  "raw_outputs_modified": false,
+  "evaluation_unit": "patient x component proxy; merged rows expanded to each component",
+  "n_patients": 50,
+  "n_proxy_positions": 250,
+  "raw_level_counts": {
+    "reference": 244,
+    "volume": 249
+  },
+  "expanded_level_counts": {
+    "reference": 249,
+    "volume": 250
+  },
+  "merged_rows": {
+    "reference": [
+      {
+        "case": "valid_207_a_1",
+        "anchor": "thoracic_inlet+carina",
+        "slice": 55
+      },
+      {
+        "case": "valid_394_a_1",
+        "anchor": "thoracic_inlet+ap_window",
+        "slice": 95
+      },
+      {
+        "case": "valid_693_a_1",
+        "anchor": "aortic_arch+thoracic_inlet",
+        "slice": 51
+      },
+      {
+        "case": "valid_880_a_1",
+        "anchor": "thoracic_inlet+carina",
+        "slice": 106
+      },
+      {
+        "case": "valid_99_a_1",
+        "anchor": "ap_window+carina",
+        "slice": 72
+      }
+    ],
+    "volume": [
+      {
+        "case": "valid_1290_a_1",
+        "anchor": "ap_window+carina",
+        "slice": 38
+      }
+    ]
+  },
+  "scopes": {
+    "all_33": {
+      "arms": {
+        "volume": {
+          "micro": {
+            "structure_recall": 0.6800239234449761,
+            "relation_precision": 0.511002444987775,
+            "relation_recall": 0.3480432972522898,
+            "relation_f1": 0.4140663694898465,
+            "target_structures": 3344,
+            "predicted_structures": 2551,
+            "covered_structures": 2274,
+            "target_pairs": 2402,
+            "predicted_pairs": 1636,
+            "true_positive_claims": 836,
+            "covered_target_pairs": 836,
+            "unresolved_claims": 0,
+            "unmatched_anchor_raw_claims": 8,
+            "unmatched_anchor_resolved_claims": 8,
+            "unmatched_anchor_unresolved_claims": 0
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.6669699658091377,
+              0.692401042473874
+            ],
+            "relation_precision": [
+              0.47368342262842733,
+              0.5472520085722805
+            ],
+            "relation_recall": [
+              0.3304490708253684,
+              0.3652077694228083
+            ],
+            "relation_f1": [
+              0.3902556604601154,
+              0.43648867163308197
+            ]
+          },
+          "patient_macro": {
+            "structure_recall": 0.6795405286528948,
+            "relation_precision": 0.5096874934003541,
+            "relation_recall": 0.3439752680806659,
+            "relation_f1": 0.40793541562818414,
+            "relation_f1_patient_quantiles": {
+              "q25": 0.37003105590062113,
+              "median": 0.41763565891472865,
+              "q75": 0.46808510638297873
+            },
+            "zero_division": "0 for patient-level macro metrics"
+          },
+          "all_claim": {
+            "raw_claims": 1644,
+            "resolved_claims_at_reference_anchors": 1636,
+            "unresolved_claims_at_reference_anchors": 0,
+            "undecidable_resolved_claims_at_ts_only_anchors": 8,
+            "unresolved_claims_at_ts_only_anchors": 0,
+            "true_positive_claims": 836,
+            "false_positive_resolved_claims": 800,
+            "reference_target_pairs": 2402,
+            "covered_target_pairs": 836,
+            "all_claim_precision": 0.5085158150851582
+          },
+          "all_claim_ci95": [
+            0.46908350319913933,
+            0.5461123366631282
+          ]
+        },
+        "e5": {
+          "micro": {
+            "structure_recall": 0.5206339712918661,
+            "relation_precision": 0.25241066364152015,
+            "relation_recall": 0.18859283930058285,
+            "relation_f1": 0.21588419778220314,
+            "target_structures": 3344,
+            "predicted_structures": 2049,
+            "covered_structures": 1741,
+            "target_pairs": 2402,
+            "predicted_pairs": 1763,
+            "true_positive_claims": 445,
+            "covered_target_pairs": 453,
+            "unresolved_claims": 368,
+            "unmatched_anchor_raw_claims": 0,
+            "unmatched_anchor_resolved_claims": 0,
+            "unmatched_anchor_unresolved_claims": 0
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.5008833532758739,
+              0.5400187260994995
+            ],
+            "relation_precision": [
+              0.22841200903232187,
+              0.2752558749423108
+            ],
+            "relation_recall": [
+              0.16925333954620334,
+              0.2082287437779004
+            ],
+            "relation_f1": [
+              0.1950637285381157,
+              0.2357079892895268
+            ]
+          },
+          "patient_macro": {
+            "structure_recall": 0.524725807479593,
+            "relation_precision": 0.24889792965900945,
+            "relation_recall": 0.1897720328225072,
+            "relation_f1": 0.21243873383805442,
+            "relation_f1_patient_quantiles": {
+              "q25": 0.16069767441860466,
+              "median": 0.20763975752910613,
+              "q75": 0.2701295519279655
+            },
+            "zero_division": "0 for patient-level macro metrics"
+          },
+          "all_claim": {
+            "raw_claims": 2131,
+            "resolved_claims_at_reference_anchors": 1763,
+            "unresolved_claims_at_reference_anchors": 368,
+            "undecidable_resolved_claims_at_ts_only_anchors": 0,
+            "unresolved_claims_at_ts_only_anchors": 0,
+            "true_positive_claims": 445,
+            "false_positive_resolved_claims": 1318,
+            "reference_target_pairs": 2402,
+            "covered_target_pairs": 453,
+            "all_claim_precision": 0.20882214922571563
+          },
+          "all_claim_ci95": [
+            0.18793815019359278,
+            0.22844066456368878
+          ]
+        },
+        "template": {
+          "micro": {
+            "structure_recall": 0.6800239234449761,
+            "relation_precision": 0.5496872828353023,
+            "relation_recall": 0.3293089092422981,
+            "relation_f1": 0.41187190835719867,
+            "target_structures": 3344,
+            "predicted_structures": 2551,
+            "covered_structures": 2274,
+            "target_pairs": 2402,
+            "predicted_pairs": 1439,
+            "true_positive_claims": 791,
+            "covered_target_pairs": 791,
+            "unresolved_claims": 0,
+            "unmatched_anchor_raw_claims": 7,
+            "unmatched_anchor_resolved_claims": 7,
+            "unmatched_anchor_unresolved_claims": 0
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.6669699658091377,
+              0.692401042473874
+            ],
+            "relation_precision": [
+              0.5096487313905465,
+              0.5889527642569822
+            ],
+            "relation_recall": [
+              0.3102848810591175,
+              0.3474089893344467
+            ],
+            "relation_f1": [
+              0.38690468000628986,
+              0.43520180970675176
+            ]
+          },
+          "patient_macro": {
+            "structure_recall": 0.6795405286528948,
+            "relation_precision": 0.5475777363896852,
+            "relation_recall": 0.3235438600297283,
+            "relation_f1": 0.40393619969030914,
+            "relation_f1_patient_quantiles": {
+              "q25": 0.353677447939743,
+              "median": 0.41376003835550756,
+              "q75": 0.4728194103194103
+            },
+            "zero_division": "0 for patient-level macro metrics"
+          },
+          "all_claim": {
+            "raw_claims": 1446,
+            "resolved_claims_at_reference_anchors": 1439,
+            "unresolved_claims_at_reference_anchors": 0,
+            "undecidable_resolved_claims_at_ts_only_anchors": 7,
+            "unresolved_claims_at_ts_only_anchors": 0,
+            "true_positive_claims": 791,
+            "false_positive_resolved_claims": 648,
+            "reference_target_pairs": 2402,
+            "covered_target_pairs": 791,
+            "all_claim_precision": 0.5470262793914247
+          },
+          "all_claim_ci95": [
+            0.5054937051295391,
+            0.5874376289531785
+          ]
+        }
+      },
+      "paired_volume_minus": {
+        "e5": {
+          "relation_precision_diff_pp": 25.859178134625488,
+          "relation_recall_diff_pp": 15.945045795170692,
+          "relation_f1_diff_pp": 19.818217170764335,
+          "relation_precision_diff_ci95_pp": [
+            22.079662953259927,
+            29.523200097496883
+          ],
+          "relation_recall_diff_ci95_pp": [
+            13.638240730045052,
+            18.223154777773544
+          ],
+          "relation_f1_diff_ci95_pp": [
+            17.058459657295344,
+            22.481127939544514
+          ],
+          "all_claim_precision": {
+            "difference_pp": 29.969366585944258,
+            "ci95_pp": [
+              26.028681240978674,
+              33.76359776622221
+            ]
+          }
+        },
+        "template": {
+          "relation_precision_diff_pp": -3.86848378475273,
+          "relation_recall_diff_pp": 1.8734388009991665,
+          "relation_f1_diff_pp": 0.2194461132647818,
+          "relation_precision_diff_ci95_pp": [
+            -4.9232368943990465,
+            -2.895592866432026
+          ],
+          "relation_recall_diff_ci95_pp": [
+            1.302905092193808,
+            2.4691358024691357
+          ],
+          "relation_f1_diff_ci95_pp": [
+            -0.40560652756660265,
+            0.8636906518791709
+          ],
+          "all_claim_precision": {
+            "difference_pp": -3.851046430626648,
+            "ci95_pp": [
+              -4.886666072098756,
+              -2.8852529156521065
+            ]
+          }
+        }
+      }
+    },
+    "direct_ts_22": {
+      "arms": {
+        "volume": {
+          "micro": {
+            "structure_recall": 0.8803716608594657,
+            "relation_precision": 0.511002444987775,
+            "relation_recall": 0.6645468998410174,
+            "relation_f1": 0.5777470628887353,
+            "target_structures": 2583,
+            "predicted_structures": 2551,
+            "covered_structures": 2274,
+            "target_pairs": 1258,
+            "predicted_pairs": 1636,
+            "true_positive_claims": 836,
+            "covered_target_pairs": 836,
+            "unresolved_claims": 0,
+            "unmatched_anchor_raw_claims": 8,
+            "unmatched_anchor_resolved_claims": 8,
+            "unmatched_anchor_unresolved_claims": 0
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.8593869673016497,
+              0.9000793255436551
+            ],
+            "relation_precision": [
+              0.47368342262842733,
+              0.5472520085722805
+            ],
+            "relation_recall": [
+              0.630657996400277,
+              0.6956875677214687
+            ],
+            "relation_f1": [
+              0.5441525296179234,
+              0.6086963989664391
+            ]
+          },
+          "patient_macro": {
+            "structure_recall": 0.8808760973416565,
+            "relation_precision": 0.5096874934003541,
+            "relation_recall": 0.6638196230614581,
+            "relation_f1": 0.5695340779892902,
+            "relation_f1_patient_quantiles": {
+              "q25": 0.5150060024009604,
+              "median": 0.5777777777777778,
+              "q75": 0.6449927431059507
+            },
+            "zero_division": "0 for patient-level macro metrics"
+          },
+          "all_claim": {
+            "raw_claims": 1644,
+            "resolved_claims_at_reference_anchors": 1636,
+            "unresolved_claims_at_reference_anchors": 0,
+            "undecidable_resolved_claims_at_ts_only_anchors": 8,
+            "unresolved_claims_at_ts_only_anchors": 0,
+            "true_positive_claims": 836,
+            "false_positive_resolved_claims": 800,
+            "reference_target_pairs": 1258,
+            "covered_target_pairs": 836,
+            "all_claim_precision": 0.5085158150851582
+          },
+          "all_claim_ci95": [
+            0.46908350319913933,
+            0.5461123366631282
+          ]
+        },
+        "e5": {
+          "micro": {
+            "structure_recall": 0.5319396051103368,
+            "relation_precision": 0.28716904276985744,
+            "relation_recall": 0.22972972972972974,
+            "relation_f1": 0.2552579734838401,
+            "target_structures": 2583,
+            "predicted_structures": 1605,
+            "covered_structures": 1374,
+            "target_pairs": 1258,
+            "predicted_pairs": 982,
+            "true_positive_claims": 282,
+            "covered_target_pairs": 289,
+            "unresolved_claims": 1149,
+            "unmatched_anchor_raw_claims": 0,
+            "unmatched_anchor_resolved_claims": 0,
+            "unmatched_anchor_unresolved_claims": 0
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.5072795541356427,
+              0.5565697741671413
+            ],
+            "relation_precision": [
+              0.25427092922067795,
+              0.3203044249461187
+            ],
+            "relation_recall": [
+              0.20385169313850912,
+              0.2554440817796146
+            ],
+            "relation_f1": [
+              0.228088484931552,
+              0.2815157312029631
+            ]
+          },
+          "patient_macro": {
+            "structure_recall": 0.5354908480250359,
+            "relation_precision": 0.2886978210196071,
+            "relation_recall": 0.23126814390696418,
+            "relation_f1": 0.249986483981017,
+            "relation_f1_patient_quantiles": {
+              "q25": 0.1853832442067736,
+              "median": 0.25838499443649654,
+              "q75": 0.32508484162895934
+            },
+            "zero_division": "0 for patient-level macro metrics"
+          },
+          "all_claim": {
+            "raw_claims": 2131,
+            "resolved_claims_at_reference_anchors": 982,
+            "unresolved_claims_at_reference_anchors": 1149,
+            "undecidable_resolved_claims_at_ts_only_anchors": 0,
+            "unresolved_claims_at_ts_only_anchors": 0,
+            "true_positive_claims": 282,
+            "false_positive_resolved_claims": 700,
+            "reference_target_pairs": 1258,
+            "covered_target_pairs": 289,
+            "all_claim_precision": 0.1323322383857344
+          },
+          "all_claim_ci95": [
+            0.1169123736706916,
+            0.14708524462375955
+          ]
+        },
+        "template": {
+          "micro": {
+            "structure_recall": 0.8803716608594657,
+            "relation_precision": 0.5496872828353023,
+            "relation_recall": 0.6287758346581876,
+            "relation_f1": 0.5865776789024842,
+            "target_structures": 2583,
+            "predicted_structures": 2551,
+            "covered_structures": 2274,
+            "target_pairs": 1258,
+            "predicted_pairs": 1439,
+            "true_positive_claims": 791,
+            "covered_target_pairs": 791,
+            "unresolved_claims": 0,
+            "unmatched_anchor_raw_claims": 7,
+            "unmatched_anchor_resolved_claims": 7,
+            "unmatched_anchor_unresolved_claims": 0
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.8593869673016497,
+              0.9000793255436551
+            ],
+            "relation_precision": [
+              0.5096487313905465,
+              0.5889527642569822
+            ],
+            "relation_recall": [
+              0.5942383696179473,
+              0.6604939513125354
+            ],
+            "relation_f1": [
+              0.5512766839574067,
+              0.6187430558065636
+            ]
+          },
+          "patient_macro": {
+            "structure_recall": 0.8808760973416565,
+            "relation_precision": 0.5475777363896852,
+            "relation_recall": 0.6227457361258545,
+            "relation_f1": 0.5758105834852902,
+            "relation_f1_patient_quantiles": {
+              "q25": 0.509262908947576,
+              "median": 0.5912291933418694,
+              "q75": 0.6751412429378532
+            },
+            "zero_division": "0 for patient-level macro metrics"
+          },
+          "all_claim": {
+            "raw_claims": 1446,
+            "resolved_claims_at_reference_anchors": 1439,
+            "unresolved_claims_at_reference_anchors": 0,
+            "undecidable_resolved_claims_at_ts_only_anchors": 7,
+            "unresolved_claims_at_ts_only_anchors": 0,
+            "true_positive_claims": 791,
+            "false_positive_resolved_claims": 648,
+            "reference_target_pairs": 1258,
+            "covered_target_pairs": 791,
+            "all_claim_precision": 0.5470262793914247
+          },
+          "all_claim_ci95": [
+            0.5054937051295391,
+            0.5874376289531785
+          ]
+        }
+      },
+      "paired_volume_minus": {
+        "e5": {
+          "relation_precision_diff_pp": 22.38334022179176,
+          "relation_recall_diff_pp": 43.48171701112877,
+          "relation_f1_diff_pp": 32.24890894048952,
+          "relation_precision_diff_ci95_pp": [
+            18.576434358596693,
+            26.043518335106437
+          ],
+          "relation_recall_diff_ci95_pp": [
+            39.85472739820566,
+            47.07298505696442
+          ],
+          "relation_f1_diff_ci95_pp": [
+            28.664909693209157,
+            35.66217494908416
+          ],
+          "all_claim_precision": {
+            "difference_pp": 37.618357669942384,
+            "ci95_pp": [
+              33.96238764251302,
+              41.104519340340175
+            ]
+          }
+        },
+        "template": {
+          "relation_precision_diff_pp": -3.86848378475273,
+          "relation_recall_diff_pp": 3.5771065182829798,
+          "relation_f1_diff_pp": -0.8830616013748904,
+          "relation_precision_diff_ci95_pp": [
+            -4.9232368943990465,
+            -2.895592866432026
+          ],
+          "relation_recall_diff_ci95_pp": [
+            2.47866815304847,
+            4.7535321394589385
+          ],
+          "relation_f1_diff_ci95_pp": [
+            -1.7701768312352002,
+            0.008312457514973594
+          ],
+          "all_claim_precision": {
+            "difference_pp": -3.851046430626648,
+            "ci95_pp": [
+              -4.886666072098756,
+              -2.8852529156521065
+            ]
+          }
+        }
+      }
+    },
+    "no_sternum_32": {
+      "arms": {
+        "volume": {
+          "micro": {
+            "structure_recall": 0.6723926380368098,
+            "relation_precision": 0.5443285528031291,
+            "relation_recall": 0.3480616923718216,
+            "relation_f1": 0.4246122552758708,
+            "target_structures": 3260,
+            "predicted_structures": 2352,
+            "covered_structures": 2192,
+            "target_pairs": 2399,
+            "predicted_pairs": 1534,
+            "true_positive_claims": 835,
+            "covered_target_pairs": 835,
+            "unresolved_claims": 102,
+            "unmatched_anchor_raw_claims": 8,
+            "unmatched_anchor_resolved_claims": 7,
+            "unmatched_anchor_unresolved_claims": 1
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.6595872197446895,
+              0.684729217500729
+            ],
+            "relation_precision": [
+              0.503242332415522,
+              0.5841651496002969
+            ],
+            "relation_recall": [
+              0.33057197490690726,
+              0.365105337235834
+            ],
+            "relation_f1": [
+              0.40009938837920495,
+              0.4477841959061114
+            ]
+          },
+          "patient_macro": {
+            "structure_recall": 0.6721320846621901,
+            "relation_precision": 0.543392240762007,
+            "relation_recall": 0.34394929405469193,
+            "relation_f1": 0.4181970003764359,
+            "relation_f1_patient_quantiles": {
+              "q25": 0.38004822182037373,
+              "median": 0.42813507551332086,
+              "q75": 0.4766731802638007
+            },
+            "zero_division": "0 for patient-level macro metrics"
+          },
+          "all_claim": {
+            "raw_claims": 1644,
+            "resolved_claims_at_reference_anchors": 1534,
+            "unresolved_claims_at_reference_anchors": 102,
+            "undecidable_resolved_claims_at_ts_only_anchors": 7,
+            "unresolved_claims_at_ts_only_anchors": 1,
+            "true_positive_claims": 835,
+            "false_positive_resolved_claims": 699,
+            "reference_target_pairs": 2399,
+            "covered_target_pairs": 835,
+            "all_claim_precision": 0.5079075425790754
+          },
+          "all_claim_ci95": [
+            0.46883938830958233,
+            0.5455118374578242
+          ]
+        },
+        "e5": {
+          "micro": {
+            "structure_recall": 0.5199386503067485,
+            "relation_precision": 0.25486827033218784,
+            "relation_recall": 0.18882867861609004,
+            "relation_f1": 0.21693382756889587,
+            "target_structures": 3260,
+            "predicted_structures": 1983,
+            "covered_structures": 1695,
+            "target_pairs": 2399,
+            "predicted_pairs": 1746,
+            "true_positive_claims": 445,
+            "covered_target_pairs": 453,
+            "unresolved_claims": 385,
+            "unmatched_anchor_raw_claims": 0,
+            "unmatched_anchor_resolved_claims": 0,
+            "unmatched_anchor_unresolved_claims": 0
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.500308399597501,
+              0.5396827887100871
+            ],
+            "relation_precision": [
+              0.23076814058956918,
+              0.2779017857142857
+            ],
+            "relation_recall": [
+              0.1694703375133099,
+              0.2083712862851078
+            ],
+            "relation_f1": [
+              0.19618048989073297,
+              0.23679789550926983
+            ]
+          },
+          "patient_macro": {
+            "structure_recall": 0.5239192491461853,
+            "relation_precision": 0.25144194270447306,
+            "relation_recall": 0.18987809342856782,
+            "relation_f1": 0.21335554209095392,
+            "relation_f1_patient_quantiles": {
+              "q25": 0.16069767441860466,
+              "median": 0.2093094006693033,
+              "q75": 0.2714076109012581
+            },
+            "zero_division": "0 for patient-level macro metrics"
+          },
+          "all_claim": {
+            "raw_claims": 2131,
+            "resolved_claims_at_reference_anchors": 1746,
+            "unresolved_claims_at_reference_anchors": 385,
+            "undecidable_resolved_claims_at_ts_only_anchors": 0,
+            "unresolved_claims_at_ts_only_anchors": 0,
+            "true_positive_claims": 445,
+            "false_positive_resolved_claims": 1301,
+            "reference_target_pairs": 2399,
+            "covered_target_pairs": 453,
+            "all_claim_precision": 0.20882214922571563
+          },
+          "all_claim_ci95": [
+            0.18793815019359278,
+            0.22844066456368878
+          ]
+        },
+        "template": {
+          "micro": {
+            "structure_recall": 0.6723926380368098,
+            "relation_precision": 0.5703971119133574,
+            "relation_recall": 0.32930387661525634,
+            "relation_f1": 0.41754756871035936,
+            "target_structures": 3260,
+            "predicted_structures": 2352,
+            "covered_structures": 2192,
+            "target_pairs": 2399,
+            "predicted_pairs": 1385,
+            "true_positive_claims": 790,
+            "covered_target_pairs": 790,
+            "unresolved_claims": 54,
+            "unmatched_anchor_raw_claims": 7,
+            "unmatched_anchor_resolved_claims": 6,
+            "unmatched_anchor_unresolved_claims": 1
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.6595872197446895,
+              0.684729217500729
+            ],
+            "relation_precision": [
+              0.5278179460518989,
+              0.6118518518518519
+            ],
+            "relation_recall": [
+              0.3104366431246957,
+              0.3472683824146585
+            ],
+            "relation_f1": [
+              0.3920931039576557,
+              0.4413021665046519
+            ]
+          },
+          "patient_macro": {
+            "structure_recall": 0.6721320846621901,
+            "relation_precision": 0.5681045244986523,
+            "relation_recall": 0.3234616089474773,
+            "relation_f1": 0.4094014943377624,
+            "relation_f1_patient_quantiles": {
+              "q25": 0.353677447939743,
+              "median": 0.4177973352890844,
+              "q75": 0.47965863923310725
+            },
+            "zero_division": "0 for patient-level macro metrics"
+          },
+          "all_claim": {
+            "raw_claims": 1446,
+            "resolved_claims_at_reference_anchors": 1385,
+            "unresolved_claims_at_reference_anchors": 54,
+            "undecidable_resolved_claims_at_ts_only_anchors": 6,
+            "unresolved_claims_at_ts_only_anchors": 1,
+            "true_positive_claims": 790,
+            "false_positive_resolved_claims": 595,
+            "reference_target_pairs": 2399,
+            "covered_target_pairs": 790,
+            "all_claim_precision": 0.5463347164591977
+          },
+          "all_claim_ci95": [
+            0.5048401093201405,
+            0.586755983924469
+          ]
+        }
+      },
+      "paired_volume_minus": {
+        "e5": {
+          "relation_precision_diff_pp": 28.946028247094123,
+          "relation_recall_diff_pp": 15.923301375573157,
+          "relation_f1_diff_pp": 20.767842770697495,
+          "relation_precision_diff_ci95_pp": [
+            24.870985233709337,
+            32.86977421638989
+          ],
+          "relation_recall_diff_ci95_pp": [
+            13.606318352968664,
+            18.21103878258835
+          ],
+          "relation_f1_diff_ci95_pp": [
+            17.96750915444742,
+            23.489438450636673
+          ],
+          "all_claim_precision": {
+            "difference_pp": 29.90853933533598,
+            "ci95_pp": [
+              25.97148990465341,
+              33.705263295424345
+            ]
+          }
+        },
+        "template": {
+          "relation_precision_diff_pp": -2.6068559110228318,
+          "relation_recall_diff_pp": 1.8757815756565266,
+          "relation_f1_diff_pp": 0.7064686565511458,
+          "relation_precision_diff_ci95_pp": [
+            -3.5932512534823324,
+            -1.6957428652405608
+          ],
+          "relation_recall_diff_ci95_pp": [
+            1.304471977117714,
+            2.472760935536837
+          ],
+          "relation_f1_diff_ci95_pp": [
+            0.11556154969412705,
+            1.3072806552848462
+          ],
+          "all_claim_precision": {
+            "difference_pp": -3.842717388012229,
+            "ci95_pp": [
+              -4.877960396353606,
+              -2.8762561884480293
+            ]
+          }
+        }
+      }
+    },
+    "direct_ts_no_sternum_21": {
+      "arms": {
+        "volume": {
+          "micro": {
+            "structure_recall": 0.8771508603441377,
+            "relation_precision": 0.5443285528031291,
+            "relation_recall": 0.664280031821798,
+            "relation_f1": 0.5983518452167682,
+            "target_structures": 2499,
+            "predicted_structures": 2352,
+            "covered_structures": 2192,
+            "target_pairs": 1257,
+            "predicted_pairs": 1534,
+            "true_positive_claims": 835,
+            "covered_target_pairs": 835,
+            "unresolved_claims": 102,
+            "unmatched_anchor_raw_claims": 8,
+            "unmatched_anchor_resolved_claims": 7,
+            "unmatched_anchor_unresolved_claims": 1
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.8560395299462484,
+              0.8970945632651962
+            ],
+            "relation_precision": [
+              0.503242332415522,
+              0.5841651496002969
+            ],
+            "relation_recall": [
+              0.6303122608266354,
+              0.695512944358578
+            ],
+            "relation_f1": [
+              0.5628118189513879,
+              0.6307811869874983
+            ]
+          },
+          "patient_macro": {
+            "structure_recall": 0.8780221347264472,
+            "relation_precision": 0.543392240762007,
+            "relation_recall": 0.6636112897281247,
+            "relation_f1": 0.589601386133664,
+            "relation_f1_patient_quantiles": {
+              "q25": 0.533375850340136,
+              "median": 0.6050847457627118,
+              "q75": 0.6666666666666667
+            },
+            "zero_division": "0 for patient-level macro metrics"
+          },
+          "all_claim": {
+            "raw_claims": 1644,
+            "resolved_claims_at_reference_anchors": 1534,
+            "unresolved_claims_at_reference_anchors": 102,
+            "undecidable_resolved_claims_at_ts_only_anchors": 7,
+            "unresolved_claims_at_ts_only_anchors": 1,
+            "true_positive_claims": 835,
+            "false_positive_resolved_claims": 699,
+            "reference_target_pairs": 1257,
+            "covered_target_pairs": 835,
+            "all_claim_precision": 0.5079075425790754
+          },
+          "all_claim_ci95": [
+            0.46883938830958233,
+            0.5455118374578242
+          ]
+        },
+        "e5": {
+          "micro": {
+            "structure_recall": 0.5314125650260104,
+            "relation_precision": 0.29132231404958675,
+            "relation_recall": 0.22991249005568815,
+            "relation_f1": 0.2569998707085487,
+            "target_structures": 2499,
+            "predicted_structures": 1539,
+            "covered_structures": 1328,
+            "target_pairs": 1257,
+            "predicted_pairs": 968,
+            "true_positive_claims": 282,
+            "covered_target_pairs": 289,
+            "unresolved_claims": 1163,
+            "unmatched_anchor_raw_claims": 0,
+            "unmatched_anchor_resolved_claims": 0,
+            "unmatched_anchor_unresolved_claims": 0
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.5061479888681808,
+              0.5567015511780546
+            ],
+            "relation_precision": [
+              0.25784296377802896,
+              0.3249249006255461
+            ],
+            "relation_recall": [
+              0.20401535590213615,
+              0.2555479561285766
+            ],
+            "relation_f1": [
+              0.22977172562237655,
+              0.2833269727281466
+            ]
+          },
+          "patient_macro": {
+            "structure_recall": 0.5347987867004254,
+            "relation_precision": 0.29293821577651785,
+            "relation_recall": 0.23141965905847933,
+            "relation_f1": 0.25163280001080074,
+            "relation_f1_patient_quantiles": {
+              "q25": 0.1853832442067736,
+              "median": 0.26006441223832527,
+              "q75": 0.326593137254902
+            },
+            "zero_division": "0 for patient-level macro metrics"
+          },
+          "all_claim": {
+            "raw_claims": 2131,
+            "resolved_claims_at_reference_anchors": 968,
+            "unresolved_claims_at_reference_anchors": 1163,
+            "undecidable_resolved_claims_at_ts_only_anchors": 0,
+            "unresolved_claims_at_ts_only_anchors": 0,
+            "true_positive_claims": 282,
+            "false_positive_resolved_claims": 686,
+            "reference_target_pairs": 1257,
+            "covered_target_pairs": 289,
+            "all_claim_precision": 0.1323322383857344
+          },
+          "all_claim_ci95": [
+            0.1169123736706916,
+            0.14708524462375955
+          ]
+        },
+        "template": {
+          "micro": {
+            "structure_recall": 0.8771508603441377,
+            "relation_precision": 0.5703971119133574,
+            "relation_recall": 0.6284805091487669,
+            "relation_f1": 0.5980317940953822,
+            "target_structures": 2499,
+            "predicted_structures": 2352,
+            "covered_structures": 2192,
+            "target_pairs": 1257,
+            "predicted_pairs": 1385,
+            "true_positive_claims": 790,
+            "covered_target_pairs": 790,
+            "unresolved_claims": 54,
+            "unmatched_anchor_raw_claims": 7,
+            "unmatched_anchor_resolved_claims": 6,
+            "unmatched_anchor_unresolved_claims": 1
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.8560395299462484,
+              0.8970945632651962
+            ],
+            "relation_precision": [
+              0.5278179460518989,
+              0.6118518518518519
+            ],
+            "relation_recall": [
+              0.5939541182715125,
+              0.6602255982690766
+            ],
+            "relation_f1": [
+              0.5612821702611281,
+              0.6311846141149609
+            ]
+          },
+          "patient_macro": {
+            "structure_recall": 0.8780221347264472,
+            "relation_precision": 0.5681045244986523,
+            "relation_recall": 0.6224995240046425,
+            "relation_f1": 0.5867768421447991,
+            "relation_f1_patient_quantiles": {
+              "q25": 0.5152998776009792,
+              "median": 0.5999999999999999,
+              "q75": 0.6865962180200222
+            },
+            "zero_division": "0 for patient-level macro metrics"
+          },
+          "all_claim": {
+            "raw_claims": 1446,
+            "resolved_claims_at_reference_anchors": 1385,
+            "unresolved_claims_at_reference_anchors": 54,
+            "undecidable_resolved_claims_at_ts_only_anchors": 6,
+            "unresolved_claims_at_ts_only_anchors": 1,
+            "true_positive_claims": 790,
+            "false_positive_resolved_claims": 595,
+            "reference_target_pairs": 1257,
+            "covered_target_pairs": 790,
+            "all_claim_precision": 0.5463347164591977
+          },
+          "all_claim_ci95": [
+            0.5048401093201405,
+            0.586755983924469
+          ]
+        }
+      },
+      "paired_volume_minus": {
+        "e5": {
+          "relation_precision_diff_pp": 25.300623875354233,
+          "relation_recall_diff_pp": 43.43675417661098,
+          "relation_f1_diff_pp": 34.135197450821956,
+          "relation_precision_diff_ci95_pp": [
+            21.26194435938895,
+            29.135159037173803
+          ],
+          "relation_recall_diff_ci95_pp": [
+            39.79511426319937,
+            47.03145559210526
+          ],
+          "relation_f1_diff_ci95_pp": [
+            30.40425871739499,
+            37.63563958559949
+          ],
+          "all_claim_precision": {
+            "difference_pp": 37.55753041933411,
+            "ci95_pp": [
+              33.92092929702456,
+              41.05062012387481
+            ]
+          }
+        },
+        "template": {
+          "relation_precision_diff_pp": -2.6068559110228318,
+          "relation_recall_diff_pp": 3.5799522673031103,
+          "relation_f1_diff_pp": 0.03200511213860002,
+          "relation_precision_diff_ci95_pp": [
+            -3.5932512534823324,
+            -1.6957428652405608
+          ],
+          "relation_recall_diff_ci95_pp": [
+            2.4786816557598255,
+            4.754567888543777
+          ],
+          "relation_f1_diff_ci95_pp": [
+            -0.7959576691477468,
+            0.8524520242749986
+          ],
+          "all_claim_precision": {
+            "difference_pp": -3.842717388012229,
+            "ci95_pp": [
+              -4.877960396353606,
+              -2.8762561884480293
+            ]
+          }
+        }
+      }
+    }
+  },
+  "slice_selection": {
+    "overall": {
+      "n": 249,
+      "exact": 78,
+      "within_2": 215,
+      "exact_percent": 31.32530120481928,
+      "within_2_percent": 86.34538152610442,
+      "median_absolute": 1.0,
+      "p90_absolute": 4.0
+    },
+    "by_anchor": {
+      "thoracic_inlet": {
+        "n": 50,
+        "exact": 15,
+        "within_2": 46,
+        "exact_percent": 30.0,
+        "within_2_percent": 92.0,
+        "median_absolute": 1.0,
+        "p90_absolute": 2.0
+      },
+      "aortic_arch": {
+        "n": 50,
+        "exact": 4,
+        "within_2": 36,
+        "exact_percent": 8.0,
+        "within_2_percent": 72.0,
+        "median_absolute": 2.0,
+        "p90_absolute": 14.100000000000001
+      },
+      "ap_window": {
+        "n": 49,
+        "exact": 15,
+        "within_2": 38,
+        "exact_percent": 30.612244897959183,
+        "within_2_percent": 77.55102040816327,
+        "median_absolute": 1.0,
+        "p90_absolute": 9.200000000000003
+      },
+      "carina": {
+        "n": 50,
+        "exact": 23,
+        "within_2": 45,
+        "exact_percent": 46.0,
+        "within_2_percent": 90.0,
+        "median_absolute": 1.0,
+        "p90_absolute": 3.3000000000000185
+      },
+      "hilum_heart": {
+        "n": 50,
+        "exact": 21,
+        "within_2": 50,
+        "exact_percent": 42.0,
+        "within_2_percent": 100.0,
+        "median_absolute": 1.0,
+        "p90_absolute": 2.0
+      }
+    },
+    "reference_only_positions": 0,
+    "volume_only_positions": 1,
+    "missing_both_positions": 0,
+    "reference_only_target_pairs": 0,
+    "rows": [
+      {
+        "case": "valid_1286_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 105,
+        "volume_z": 103,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_1286_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 87,
+        "volume_z": 87,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_1286_a_1",
+        "anchor": "ap_window",
+        "reference_z": 82,
+        "volume_z": 82,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_1286_a_1",
+        "anchor": "carina",
+        "reference_z": 78,
+        "volume_z": 77,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_1286_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 53,
+        "volume_z": 54,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_1290_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 50,
+        "volume_z": 50,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_1290_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 41,
+        "volume_z": 40,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_1290_a_1",
+        "anchor": "ap_window",
+        "reference_z": 39,
+        "volume_z": 38,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_1290_a_1",
+        "anchor": "carina",
+        "reference_z": 37,
+        "volume_z": 38,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_1290_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 26,
+        "volume_z": 26,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_1303_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 94,
+        "volume_z": 98,
+        "signed_difference": 4,
+        "absolute_difference": 4
+      },
+      {
+        "case": "valid_1303_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 89,
+        "volume_z": 72,
+        "signed_difference": -17,
+        "absolute_difference": 17
+      },
+      {
+        "case": "valid_1303_a_1",
+        "anchor": "ap_window",
+        "reference_z": 73,
+        "volume_z": 64,
+        "signed_difference": -9,
+        "absolute_difference": 9
+      },
+      {
+        "case": "valid_1303_a_1",
+        "anchor": "carina",
+        "reference_z": 57,
+        "volume_z": 56,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_1303_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 31,
+        "volume_z": 31,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_132_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 63,
+        "volume_z": 62,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_132_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 53,
+        "volume_z": 51,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_132_a_1",
+        "anchor": "ap_window",
+        "reference_z": 50,
+        "volume_z": 48,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_132_a_1",
+        "anchor": "carina",
+        "reference_z": 46,
+        "volume_z": 46,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_132_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 31,
+        "volume_z": 29,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_138_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 80,
+        "volume_z": 80,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_138_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 65,
+        "volume_z": 63,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_138_a_1",
+        "anchor": "ap_window",
+        "reference_z": 62,
+        "volume_z": 60,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_138_a_1",
+        "anchor": "carina",
+        "reference_z": 58,
+        "volume_z": 57,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_138_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 35,
+        "volume_z": 37,
+        "signed_difference": 2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_17_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 104,
+        "volume_z": 103,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_17_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 89,
+        "volume_z": 87,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_17_a_1",
+        "anchor": "ap_window",
+        "reference_z": 81,
+        "volume_z": 80,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_17_a_1",
+        "anchor": "carina",
+        "reference_z": 73,
+        "volume_z": 72,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_17_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 53,
+        "volume_z": 52,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_207_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 55,
+        "volume_z": 53,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_207_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 48,
+        "volume_z": 46,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_207_a_1",
+        "anchor": "ap_window",
+        "reference_z": 51,
+        "volume_z": 43,
+        "signed_difference": -8,
+        "absolute_difference": 8
+      },
+      {
+        "case": "valid_207_a_1",
+        "anchor": "carina",
+        "reference_z": 55,
+        "volume_z": 40,
+        "signed_difference": -15,
+        "absolute_difference": 15
+      },
+      {
+        "case": "valid_207_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 26,
+        "volume_z": 27,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_22_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 54,
+        "volume_z": 55,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_22_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 48,
+        "volume_z": 48,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_22_a_1",
+        "anchor": "ap_window",
+        "reference_z": 46,
+        "volume_z": 46,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_22_a_1",
+        "anchor": "carina",
+        "reference_z": 43,
+        "volume_z": 43,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_22_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 28,
+        "volume_z": 29,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_235_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 98,
+        "volume_z": 98,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_235_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 87,
+        "volume_z": 85,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_235_a_1",
+        "anchor": "ap_window",
+        "reference_z": 78,
+        "volume_z": 76,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_235_a_1",
+        "anchor": "carina",
+        "reference_z": 70,
+        "volume_z": 68,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_235_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 44,
+        "volume_z": 44,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_263_b_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 98,
+        "volume_z": 98,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_263_b_1",
+        "anchor": "aortic_arch",
+        "reference_z": 110,
+        "volume_z": 78,
+        "signed_difference": -32,
+        "absolute_difference": 32
+      },
+      {
+        "case": "valid_263_b_1",
+        "anchor": "ap_window",
+        "reference_z": 90,
+        "volume_z": 74,
+        "signed_difference": -16,
+        "absolute_difference": 16
+      },
+      {
+        "case": "valid_263_b_1",
+        "anchor": "carina",
+        "reference_z": 71,
+        "volume_z": 71,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_263_b_1",
+        "anchor": "hilum_heart",
+        "reference_z": 55,
+        "volume_z": 53,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_310_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 94,
+        "volume_z": 92,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_310_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 79,
+        "volume_z": 77,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_310_a_1",
+        "anchor": "ap_window",
+        "reference_z": 82,
+        "volume_z": 72,
+        "signed_difference": -10,
+        "absolute_difference": 10
+      },
+      {
+        "case": "valid_310_a_1",
+        "anchor": "carina",
+        "reference_z": 86,
+        "volume_z": 66,
+        "signed_difference": -20,
+        "absolute_difference": 20
+      },
+      {
+        "case": "valid_310_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 47,
+        "volume_z": 47,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_386_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 55,
+        "volume_z": 55,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_386_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 46,
+        "volume_z": 46,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_386_a_1",
+        "anchor": "ap_window",
+        "reference_z": 44,
+        "volume_z": 44,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_386_a_1",
+        "anchor": "carina",
+        "reference_z": 41,
+        "volume_z": 41,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_386_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 30,
+        "volume_z": 30,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_394_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 95,
+        "volume_z": 92,
+        "signed_difference": -3,
+        "absolute_difference": 3
+      },
+      {
+        "case": "valid_394_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 89,
+        "volume_z": 75,
+        "signed_difference": -14,
+        "absolute_difference": 14
+      },
+      {
+        "case": "valid_394_a_1",
+        "anchor": "ap_window",
+        "reference_z": 95,
+        "volume_z": 70,
+        "signed_difference": -25,
+        "absolute_difference": 25
+      },
+      {
+        "case": "valid_394_a_1",
+        "anchor": "carina",
+        "reference_z": 98,
+        "volume_z": 65,
+        "signed_difference": -33,
+        "absolute_difference": 33
+      },
+      {
+        "case": "valid_394_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 46,
+        "volume_z": 46,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_424_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 93,
+        "volume_z": 90,
+        "signed_difference": -3,
+        "absolute_difference": 3
+      },
+      {
+        "case": "valid_424_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 74,
+        "volume_z": 72,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_424_a_1",
+        "anchor": "ap_window",
+        "reference_z": 69,
+        "volume_z": 68,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_424_a_1",
+        "anchor": "carina",
+        "reference_z": 64,
+        "volume_z": 64,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_424_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 40,
+        "volume_z": 40,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_444_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 57,
+        "volume_z": 56,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_444_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 49,
+        "volume_z": 47,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_444_a_1",
+        "anchor": "ap_window",
+        "reference_z": 44,
+        "volume_z": 44,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_444_a_1",
+        "anchor": "carina",
+        "reference_z": 40,
+        "volume_z": 40,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_444_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 31,
+        "volume_z": 30,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_45_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 81,
+        "volume_z": 82,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_45_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 79,
+        "volume_z": 66,
+        "signed_difference": -13,
+        "absolute_difference": 13
+      },
+      {
+        "case": "valid_45_a_1",
+        "anchor": "ap_window",
+        "reference_z": 68,
+        "volume_z": 60,
+        "signed_difference": -8,
+        "absolute_difference": 8
+      },
+      {
+        "case": "valid_45_a_1",
+        "anchor": "carina",
+        "reference_z": 56,
+        "volume_z": 54,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_45_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 34,
+        "volume_z": 34,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_464_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 113,
+        "volume_z": 113,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_464_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 95,
+        "volume_z": 94,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_464_a_1",
+        "anchor": "ap_window",
+        "reference_z": 88,
+        "volume_z": 88,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_464_a_1",
+        "anchor": "carina",
+        "reference_z": 82,
+        "volume_z": 81,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_464_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 57,
+        "volume_z": 58,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_466_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 52,
+        "volume_z": 51,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_466_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 43,
+        "volume_z": 42,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_466_a_1",
+        "anchor": "ap_window",
+        "reference_z": 40,
+        "volume_z": 39,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_466_a_1",
+        "anchor": "carina",
+        "reference_z": 36,
+        "volume_z": 36,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_466_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 25,
+        "volume_z": 26,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_470_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 89,
+        "volume_z": 86,
+        "signed_difference": -3,
+        "absolute_difference": 3
+      },
+      {
+        "case": "valid_470_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 70,
+        "volume_z": 69,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_470_a_1",
+        "anchor": "ap_window",
+        "reference_z": 64,
+        "volume_z": 64,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_470_a_1",
+        "anchor": "carina",
+        "reference_z": 59,
+        "volume_z": 59,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_470_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 41,
+        "volume_z": 43,
+        "signed_difference": 2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_473_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 103,
+        "volume_z": 103,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_473_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 99,
+        "volume_z": 84,
+        "signed_difference": -15,
+        "absolute_difference": 15
+      },
+      {
+        "case": "valid_473_a_1",
+        "anchor": "ap_window",
+        "reference_z": 88,
+        "volume_z": 80,
+        "signed_difference": -8,
+        "absolute_difference": 8
+      },
+      {
+        "case": "valid_473_a_1",
+        "anchor": "carina",
+        "reference_z": 76,
+        "volume_z": 75,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_473_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 50,
+        "volume_z": 51,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_512_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 54,
+        "volume_z": 53,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_512_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 46,
+        "volume_z": 44,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_512_a_1",
+        "anchor": "ap_window",
+        "reference_z": 42,
+        "volume_z": 42,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_512_a_1",
+        "anchor": "carina",
+        "reference_z": 39,
+        "volume_z": 39,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_512_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 28,
+        "volume_z": 28,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_522_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 52,
+        "volume_z": 51,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_522_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 42,
+        "volume_z": 41,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_522_a_1",
+        "anchor": "ap_window",
+        "reference_z": 38,
+        "volume_z": 38,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_522_a_1",
+        "anchor": "carina",
+        "reference_z": 35,
+        "volume_z": 35,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_522_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 23,
+        "volume_z": 23,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_531_b_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 110,
+        "volume_z": 108,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_531_b_1",
+        "anchor": "aortic_arch",
+        "reference_z": 95,
+        "volume_z": 93,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_531_b_1",
+        "anchor": "ap_window",
+        "reference_z": 89,
+        "volume_z": 88,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_531_b_1",
+        "anchor": "carina",
+        "reference_z": 83,
+        "volume_z": 82,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_531_b_1",
+        "anchor": "hilum_heart",
+        "reference_z": 60,
+        "volume_z": 60,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_558_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 100,
+        "volume_z": 100,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_558_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 83,
+        "volume_z": 80,
+        "signed_difference": -3,
+        "absolute_difference": 3
+      },
+      {
+        "case": "valid_558_a_1",
+        "anchor": "ap_window",
+        "reference_z": 76,
+        "volume_z": 74,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_558_a_1",
+        "anchor": "carina",
+        "reference_z": 69,
+        "volume_z": 69,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_558_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 48,
+        "volume_z": 49,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_569_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 221,
+        "volume_z": 220,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_569_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 188,
+        "volume_z": 185,
+        "signed_difference": -3,
+        "absolute_difference": 3
+      },
+      {
+        "case": "valid_569_a_1",
+        "anchor": "ap_window",
+        "reference_z": 178,
+        "volume_z": 176,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_569_a_1",
+        "anchor": "carina",
+        "reference_z": 168,
+        "volume_z": 168,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_569_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 125,
+        "volume_z": 126,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_644_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 99,
+        "volume_z": 98,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_644_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 105,
+        "volume_z": 78,
+        "signed_difference": -27,
+        "absolute_difference": 27
+      },
+      {
+        "case": "valid_644_a_1",
+        "anchor": "carina",
+        "reference_z": 103,
+        "volume_z": 68,
+        "signed_difference": -35,
+        "absolute_difference": 35
+      },
+      {
+        "case": "valid_644_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 44,
+        "volume_z": 44,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_648_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 95,
+        "volume_z": 95,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_648_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 80,
+        "volume_z": 79,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_648_a_1",
+        "anchor": "ap_window",
+        "reference_z": 74,
+        "volume_z": 74,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_648_a_1",
+        "anchor": "carina",
+        "reference_z": 69,
+        "volume_z": 68,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_648_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 44,
+        "volume_z": 45,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_686_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 111,
+        "volume_z": 111,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_686_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 96,
+        "volume_z": 94,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_686_a_1",
+        "anchor": "ap_window",
+        "reference_z": 91,
+        "volume_z": 90,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_686_a_1",
+        "anchor": "carina",
+        "reference_z": 86,
+        "volume_z": 85,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_686_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 62,
+        "volume_z": 63,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_693_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 51,
+        "volume_z": 49,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_693_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 51,
+        "volume_z": 41,
+        "signed_difference": -10,
+        "absolute_difference": 10
+      },
+      {
+        "case": "valid_693_a_1",
+        "anchor": "ap_window",
+        "reference_z": 42,
+        "volume_z": 38,
+        "signed_difference": -4,
+        "absolute_difference": 4
+      },
+      {
+        "case": "valid_693_a_1",
+        "anchor": "carina",
+        "reference_z": 34,
+        "volume_z": 34,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_693_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 25,
+        "volume_z": 25,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_708_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 51,
+        "volume_z": 50,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_708_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 43,
+        "volume_z": 42,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_708_a_1",
+        "anchor": "ap_window",
+        "reference_z": 40,
+        "volume_z": 40,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_708_a_1",
+        "anchor": "carina",
+        "reference_z": 38,
+        "volume_z": 37,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_708_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 27,
+        "volume_z": 27,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_710_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 98,
+        "volume_z": 97,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_710_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 80,
+        "volume_z": 78,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_710_a_1",
+        "anchor": "ap_window",
+        "reference_z": 76,
+        "volume_z": 74,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_710_a_1",
+        "anchor": "carina",
+        "reference_z": 71,
+        "volume_z": 70,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_710_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 43,
+        "volume_z": 44,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_724_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 53,
+        "volume_z": 52,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_724_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 46,
+        "volume_z": 45,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_724_a_1",
+        "anchor": "ap_window",
+        "reference_z": 42,
+        "volume_z": 42,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_724_a_1",
+        "anchor": "carina",
+        "reference_z": 39,
+        "volume_z": 39,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_724_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 30,
+        "volume_z": 29,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_748_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 103,
+        "volume_z": 102,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_748_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 89,
+        "volume_z": 86,
+        "signed_difference": -3,
+        "absolute_difference": 3
+      },
+      {
+        "case": "valid_748_a_1",
+        "anchor": "ap_window",
+        "reference_z": 82,
+        "volume_z": 80,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_748_a_1",
+        "anchor": "carina",
+        "reference_z": 75,
+        "volume_z": 75,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_748_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 57,
+        "volume_z": 56,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_751_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 94,
+        "volume_z": 94,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_751_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 78,
+        "volume_z": 77,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_751_a_1",
+        "anchor": "ap_window",
+        "reference_z": 73,
+        "volume_z": 72,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_751_a_1",
+        "anchor": "carina",
+        "reference_z": 68,
+        "volume_z": 68,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_751_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 47,
+        "volume_z": 48,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_764_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 99,
+        "volume_z": 98,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_764_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 90,
+        "volume_z": 88,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_764_a_1",
+        "anchor": "ap_window",
+        "reference_z": 83,
+        "volume_z": 82,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_764_a_1",
+        "anchor": "carina",
+        "reference_z": 76,
+        "volume_z": 76,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_764_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 67,
+        "volume_z": 65,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_772_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 101,
+        "volume_z": 100,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_772_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 85,
+        "volume_z": 84,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_772_a_1",
+        "anchor": "ap_window",
+        "reference_z": 78,
+        "volume_z": 78,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_772_a_1",
+        "anchor": "carina",
+        "reference_z": 72,
+        "volume_z": 71,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_772_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 52,
+        "volume_z": 52,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_774_b_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 118,
+        "volume_z": 116,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_774_b_1",
+        "anchor": "aortic_arch",
+        "reference_z": 100,
+        "volume_z": 99,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_774_b_1",
+        "anchor": "ap_window",
+        "reference_z": 93,
+        "volume_z": 92,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_774_b_1",
+        "anchor": "carina",
+        "reference_z": 86,
+        "volume_z": 86,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_774_b_1",
+        "anchor": "hilum_heart",
+        "reference_z": 60,
+        "volume_z": 61,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_79_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 59,
+        "volume_z": 57,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_79_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 48,
+        "volume_z": 47,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_79_a_1",
+        "anchor": "ap_window",
+        "reference_z": 44,
+        "volume_z": 44,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_79_a_1",
+        "anchor": "carina",
+        "reference_z": 40,
+        "volume_z": 40,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_79_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 29,
+        "volume_z": 29,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_814_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 44,
+        "volume_z": 44,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_814_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 37,
+        "volume_z": 35,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_814_a_1",
+        "anchor": "ap_window",
+        "reference_z": 34,
+        "volume_z": 32,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_814_a_1",
+        "anchor": "carina",
+        "reference_z": 30,
+        "volume_z": 30,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_814_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 22,
+        "volume_z": 22,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_823_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 44,
+        "volume_z": 44,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_823_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 36,
+        "volume_z": 35,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_823_a_1",
+        "anchor": "ap_window",
+        "reference_z": 32,
+        "volume_z": 32,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_823_a_1",
+        "anchor": "carina",
+        "reference_z": 29,
+        "volume_z": 29,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_823_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 17,
+        "volume_z": 17,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_826_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 53,
+        "volume_z": 52,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_826_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 48,
+        "volume_z": 44,
+        "signed_difference": -4,
+        "absolute_difference": 4
+      },
+      {
+        "case": "valid_826_a_1",
+        "anchor": "ap_window",
+        "reference_z": 44,
+        "volume_z": 41,
+        "signed_difference": -3,
+        "absolute_difference": 3
+      },
+      {
+        "case": "valid_826_a_1",
+        "anchor": "carina",
+        "reference_z": 39,
+        "volume_z": 38,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_826_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 28,
+        "volume_z": 29,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_830_c_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 88,
+        "volume_z": 88,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_830_c_1",
+        "anchor": "aortic_arch",
+        "reference_z": 74,
+        "volume_z": 72,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_830_c_1",
+        "anchor": "ap_window",
+        "reference_z": 68,
+        "volume_z": 66,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_830_c_1",
+        "anchor": "carina",
+        "reference_z": 62,
+        "volume_z": 61,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_830_c_1",
+        "anchor": "hilum_heart",
+        "reference_z": 42,
+        "volume_z": 41,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_854_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 88,
+        "volume_z": 87,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_854_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 69,
+        "volume_z": 67,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_854_a_1",
+        "anchor": "ap_window",
+        "reference_z": 64,
+        "volume_z": 62,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_854_a_1",
+        "anchor": "carina",
+        "reference_z": 59,
+        "volume_z": 58,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_854_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 37,
+        "volume_z": 37,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_880_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 106,
+        "volume_z": 104,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_880_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 100,
+        "volume_z": 88,
+        "signed_difference": -12,
+        "absolute_difference": 12
+      },
+      {
+        "case": "valid_880_a_1",
+        "anchor": "ap_window",
+        "reference_z": 102,
+        "volume_z": 84,
+        "signed_difference": -18,
+        "absolute_difference": 18
+      },
+      {
+        "case": "valid_880_a_1",
+        "anchor": "carina",
+        "reference_z": 106,
+        "volume_z": 80,
+        "signed_difference": -26,
+        "absolute_difference": 26
+      },
+      {
+        "case": "valid_880_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 55,
+        "volume_z": 56,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_896_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 89,
+        "volume_z": 88,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_896_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 76,
+        "volume_z": 74,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_896_a_1",
+        "anchor": "ap_window",
+        "reference_z": 70,
+        "volume_z": 69,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_896_a_1",
+        "anchor": "carina",
+        "reference_z": 64,
+        "volume_z": 64,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_896_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 48,
+        "volume_z": 48,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_907_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 46,
+        "volume_z": 44,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_907_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 37,
+        "volume_z": 36,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_907_a_1",
+        "anchor": "ap_window",
+        "reference_z": 34,
+        "volume_z": 33,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_907_a_1",
+        "anchor": "carina",
+        "reference_z": 31,
+        "volume_z": 30,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_907_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 18,
+        "volume_z": 19,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_942_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 50,
+        "volume_z": 49,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_942_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 43,
+        "volume_z": 41,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_942_a_1",
+        "anchor": "ap_window",
+        "reference_z": 39,
+        "volume_z": 38,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_942_a_1",
+        "anchor": "carina",
+        "reference_z": 35,
+        "volume_z": 35,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_942_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 24,
+        "volume_z": 25,
+        "signed_difference": 1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_968_d_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 106,
+        "volume_z": 106,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_968_d_1",
+        "anchor": "aortic_arch",
+        "reference_z": 111,
+        "volume_z": 87,
+        "signed_difference": -24,
+        "absolute_difference": 24
+      },
+      {
+        "case": "valid_968_d_1",
+        "anchor": "ap_window",
+        "reference_z": 92,
+        "volume_z": 80,
+        "signed_difference": -12,
+        "absolute_difference": 12
+      },
+      {
+        "case": "valid_968_d_1",
+        "anchor": "carina",
+        "reference_z": 74,
+        "volume_z": 73,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_968_d_1",
+        "anchor": "hilum_heart",
+        "reference_z": 53,
+        "volume_z": 53,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_983_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 107,
+        "volume_z": 105,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_983_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 84,
+        "volume_z": 81,
+        "signed_difference": -3,
+        "absolute_difference": 3
+      },
+      {
+        "case": "valid_983_a_1",
+        "anchor": "ap_window",
+        "reference_z": 78,
+        "volume_z": 76,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_983_a_1",
+        "anchor": "carina",
+        "reference_z": 73,
+        "volume_z": 72,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_983_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 47,
+        "volume_z": 49,
+        "signed_difference": 2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_99_a_1",
+        "anchor": "thoracic_inlet",
+        "reference_z": 95,
+        "volume_z": 94,
+        "signed_difference": -1,
+        "absolute_difference": 1
+      },
+      {
+        "case": "valid_99_a_1",
+        "anchor": "aortic_arch",
+        "reference_z": 74,
+        "volume_z": 74,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_99_a_1",
+        "anchor": "ap_window",
+        "reference_z": 72,
+        "volume_z": 72,
+        "signed_difference": 0,
+        "absolute_difference": 0
+      },
+      {
+        "case": "valid_99_a_1",
+        "anchor": "carina",
+        "reference_z": 72,
+        "volume_z": 70,
+        "signed_difference": -2,
+        "absolute_difference": 2
+      },
+      {
+        "case": "valid_99_a_1",
+        "anchor": "hilum_heart",
+        "reference_z": 42,
+        "volume_z": 44,
+        "signed_difference": 2,
+        "absolute_difference": 2
+      }
+    ],
+    "exact_z": {
+      "volume": {
+        "structure_recall": 0.6820276497695853,
+        "relation_precision": 0.6385068762278978,
+        "relation_recall": 0.35832414553472985,
+        "relation_f1": 0.45903954802259883,
+        "target_structures": 1085,
+        "predicted_structures": 799,
+        "covered_structures": 740,
+        "target_pairs": 907,
+        "predicted_pairs": 509,
+        "true_positive_claims": 325,
+        "covered_target_pairs": 325,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "e5": {
+        "structure_recall": 0.5050691244239631,
+        "relation_precision": 0.28222996515679444,
+        "relation_recall": 0.18412348401323042,
+        "relation_f1": 0.22285742528584138,
+        "target_structures": 1085,
+        "predicted_structures": 667,
+        "covered_structures": 548,
+        "target_pairs": 907,
+        "predicted_pairs": 574,
+        "true_positive_claims": 162,
+        "covered_target_pairs": 167,
+        "unresolved_claims": 105,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "template": {
+        "structure_recall": 0.6820276497695853,
+        "relation_precision": 0.6782608695652174,
+        "relation_recall": 0.3439911797133407,
+        "relation_f1": 0.45647403072421366,
+        "target_structures": 1085,
+        "predicted_structures": 799,
+        "covered_structures": 740,
+        "target_pairs": 907,
+        "predicted_pairs": 460,
+        "true_positive_claims": 312,
+        "covered_target_pairs": 312,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      }
+    },
+    "mismatched_z": {
+      "volume": {
+        "structure_recall": 0.6790615316511731,
+        "relation_precision": 0.453416149068323,
+        "relation_recall": 0.34180602006688965,
+        "relation_f1": 0.38977879481311983,
+        "target_structures": 2259,
+        "predicted_structures": 1752,
+        "covered_structures": 1534,
+        "target_pairs": 1495,
+        "predicted_pairs": 1127,
+        "true_positive_claims": 511,
+        "covered_target_pairs": 511,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "e5": {
+        "structure_recall": 0.5281097830898628,
+        "relation_precision": 0.2380151387720774,
+        "relation_recall": 0.19130434782608696,
+        "relation_f1": 0.21211863107507284,
+        "target_structures": 2259,
+        "predicted_structures": 1382,
+        "covered_structures": 1193,
+        "target_pairs": 1495,
+        "predicted_pairs": 1189,
+        "true_positive_claims": 283,
+        "covered_target_pairs": 286,
+        "unresolved_claims": 263,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "template": {
+        "structure_recall": 0.6790615316511731,
+        "relation_precision": 0.48927477017364657,
+        "relation_recall": 0.3204013377926421,
+        "relation_f1": 0.3872271624898949,
+        "target_structures": 2259,
+        "predicted_structures": 1752,
+        "covered_structures": 1534,
+        "target_pairs": 1495,
+        "predicted_pairs": 979,
+        "true_positive_claims": 479,
+        "covered_target_pairs": 479,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      }
+    }
+  },
+  "row_manifest": "data/holdout_a/anchor_reconciled_manifest.csv",
+  "per_level_all_33": {
+    "thoracic_inlet": {
+      "volume": {
+        "structure_recall": 0.793168880455408,
+        "relation_precision": 0.5164835164835165,
+        "relation_recall": 0.43317972350230416,
+        "relation_f1": 0.4711779448621554,
+        "target_structures": 527,
+        "predicted_structures": 454,
+        "covered_structures": 418,
+        "target_pairs": 217,
+        "predicted_pairs": 182,
+        "true_positive_claims": 94,
+        "covered_target_pairs": 94,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "e5": {
+        "structure_recall": 0.6204933586337761,
+        "relation_precision": 0.4868421052631579,
+        "relation_recall": 0.543778801843318,
+        "relation_f1": 0.5137377184208978,
+        "target_structures": 527,
+        "predicted_structures": 416,
+        "covered_structures": 327,
+        "target_pairs": 217,
+        "predicted_pairs": 228,
+        "true_positive_claims": 111,
+        "covered_target_pairs": 118,
+        "unresolved_claims": 129,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "template": {
+        "structure_recall": 0.793168880455408,
+        "relation_precision": 0.6494845360824743,
+        "relation_recall": 0.2903225806451613,
+        "relation_f1": 0.4012738853503185,
+        "target_structures": 527,
+        "predicted_structures": 454,
+        "covered_structures": 418,
+        "target_pairs": 217,
+        "predicted_pairs": 97,
+        "true_positive_claims": 63,
+        "covered_target_pairs": 63,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      }
+    },
+    "aortic_arch": {
+      "volume": {
+        "structure_recall": 0.7024793388429752,
+        "relation_precision": 0.34153005464480873,
+        "relation_recall": 0.2840909090909091,
+        "relation_f1": 0.31017369727047145,
+        "target_structures": 726,
+        "predicted_structures": 577,
+        "covered_structures": 510,
+        "target_pairs": 440,
+        "predicted_pairs": 366,
+        "true_positive_claims": 125,
+        "covered_target_pairs": 125,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "e5": {
+        "structure_recall": 0.4696969696969697,
+        "relation_precision": 0.11356466876971609,
+        "relation_recall": 0.08181818181818182,
+        "relation_f1": 0.09511228533685602,
+        "target_structures": 726,
+        "predicted_structures": 399,
+        "covered_structures": 341,
+        "target_pairs": 440,
+        "predicted_pairs": 317,
+        "true_positive_claims": 36,
+        "covered_target_pairs": 36,
+        "unresolved_claims": 82,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "template": {
+        "structure_recall": 0.7024793388429752,
+        "relation_precision": 0.3719512195121951,
+        "relation_recall": 0.2772727272727273,
+        "relation_f1": 0.31770833333333337,
+        "target_structures": 726,
+        "predicted_structures": 577,
+        "covered_structures": 510,
+        "target_pairs": 440,
+        "predicted_pairs": 328,
+        "true_positive_claims": 122,
+        "covered_target_pairs": 122,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      }
+    },
+    "ap_window": {
+      "volume": {
+        "structure_recall": 0.6963434022257552,
+        "relation_precision": 0.4691358024691358,
+        "relation_recall": 0.4198895027624309,
+        "relation_f1": 0.44314868804664725,
+        "target_structures": 629,
+        "predicted_structures": 487,
+        "covered_structures": 438,
+        "target_pairs": 362,
+        "predicted_pairs": 324,
+        "true_positive_claims": 152,
+        "covered_target_pairs": 152,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 8,
+        "unmatched_anchor_resolved_claims": 8,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "e5": {
+        "structure_recall": 0.5548489666136724,
+        "relation_precision": 0.2,
+        "relation_recall": 0.1878453038674033,
+        "relation_f1": 0.19373219373219372,
+        "target_structures": 629,
+        "predicted_structures": 386,
+        "covered_structures": 349,
+        "target_pairs": 362,
+        "predicted_pairs": 350,
+        "true_positive_claims": 70,
+        "covered_target_pairs": 68,
+        "unresolved_claims": 49,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "template": {
+        "structure_recall": 0.6963434022257552,
+        "relation_precision": 0.49666666666666665,
+        "relation_recall": 0.4116022099447514,
+        "relation_f1": 0.4501510574018127,
+        "target_structures": 629,
+        "predicted_structures": 487,
+        "covered_structures": 438,
+        "target_pairs": 362,
+        "predicted_pairs": 300,
+        "true_positive_claims": 149,
+        "covered_target_pairs": 149,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 7,
+        "unmatched_anchor_resolved_claims": 7,
+        "unmatched_anchor_unresolved_claims": 0
+      }
+    },
+    "carina": {
+      "volume": {
+        "structure_recall": 0.6816901408450704,
+        "relation_precision": 0.5450236966824644,
+        "relation_recall": 0.3958691910499139,
+        "relation_f1": 0.4586241276171485,
+        "target_structures": 710,
+        "predicted_structures": 559,
+        "covered_structures": 484,
+        "target_pairs": 581,
+        "predicted_pairs": 422,
+        "true_positive_claims": 230,
+        "covered_target_pairs": 230,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "e5": {
+        "structure_recall": 0.4647887323943662,
+        "relation_precision": 0.19221967963386727,
+        "relation_recall": 0.14802065404475043,
+        "relation_f1": 0.16724932280693627,
+        "target_structures": 710,
+        "predicted_structures": 434,
+        "covered_structures": 330,
+        "target_pairs": 581,
+        "predicted_pairs": 437,
+        "true_positive_claims": 84,
+        "covered_target_pairs": 86,
+        "unresolved_claims": 55,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "template": {
+        "structure_recall": 0.6816901408450704,
+        "relation_precision": 0.5634517766497462,
+        "relation_recall": 0.38209982788296043,
+        "relation_f1": 0.45538461538461544,
+        "target_structures": 710,
+        "predicted_structures": 559,
+        "covered_structures": 484,
+        "target_pairs": 581,
+        "predicted_pairs": 394,
+        "true_positive_claims": 222,
+        "covered_target_pairs": 222,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      }
+    },
+    "hilum_heart": {
+      "volume": {
+        "structure_recall": 0.5638297872340425,
+        "relation_precision": 0.6871345029239766,
+        "relation_recall": 0.29301745635910226,
+        "relation_f1": 0.41083916083916083,
+        "target_structures": 752,
+        "predicted_structures": 474,
+        "covered_structures": 424,
+        "target_pairs": 802,
+        "predicted_pairs": 342,
+        "true_positive_claims": 235,
+        "covered_target_pairs": 235,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "e5": {
+        "structure_recall": 0.523936170212766,
+        "relation_precision": 0.33410672853828305,
+        "relation_recall": 0.18079800498753118,
+        "relation_f1": 0.23462914997499762,
+        "target_structures": 752,
+        "predicted_structures": 414,
+        "covered_structures": 394,
+        "target_pairs": 802,
+        "predicted_pairs": 431,
+        "true_positive_claims": 144,
+        "covered_target_pairs": 145,
+        "unresolved_claims": 53,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "template": {
+        "structure_recall": 0.5638297872340425,
+        "relation_precision": 0.734375,
+        "relation_recall": 0.29301745635910226,
+        "relation_f1": 0.41889483065953653,
+        "target_structures": 752,
+        "predicted_structures": 474,
+        "covered_structures": 424,
+        "target_pairs": 802,
+        "predicted_pairs": 320,
+        "true_positive_claims": 235,
+        "covered_target_pairs": 235,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      }
+    }
+  },
+  "e5_window_sensitivity": {
+    "arms": {
+      "e5": {
+        "micro": {
+          "structure_recall": 0.5206339712918661,
+          "relation_precision": 0.25241066364152015,
+          "relation_recall": 0.18859283930058285,
+          "relation_f1": 0.21588419778220314,
+          "target_structures": 3344,
+          "predicted_structures": 2049,
+          "covered_structures": 1741,
+          "target_pairs": 2402,
+          "predicted_pairs": 1763,
+          "true_positive_claims": 445,
+          "covered_target_pairs": 453,
+          "unresolved_claims": 368,
+          "unmatched_anchor_raw_claims": 0,
+          "unmatched_anchor_resolved_claims": 0,
+          "unmatched_anchor_unresolved_claims": 0
+        },
+        "micro_ci95": {
+          "structure_recall": [
+            0.5008833532758739,
+            0.5400187260994995
+          ],
+          "relation_precision": [
+            0.22841200903232187,
+            0.2752558749423108
+          ],
+          "relation_recall": [
+            0.16925333954620334,
+            0.2082287437779004
+          ],
+          "relation_f1": [
+            0.1950637285381157,
+            0.2357079892895268
+          ]
+        },
+        "patient_macro": {
+          "structure_recall": 0.524725807479593,
+          "relation_precision": 0.24889792965900945,
+          "relation_recall": 0.1897720328225072,
+          "relation_f1": 0.21243873383805442,
+          "relation_f1_patient_quantiles": {
+            "q25": 0.16069767441860466,
+            "median": 0.20763975752910613,
+            "q75": 0.2701295519279655
+          },
+          "zero_division": "0 for patient-level macro metrics"
+        },
+        "all_claim": {
+          "raw_claims": 2131,
+          "resolved_claims_at_reference_anchors": 1763,
+          "unresolved_claims_at_reference_anchors": 368,
+          "undecidable_resolved_claims_at_ts_only_anchors": 0,
+          "unresolved_claims_at_ts_only_anchors": 0,
+          "true_positive_claims": 445,
+          "false_positive_resolved_claims": 1318,
+          "reference_target_pairs": 2402,
+          "covered_target_pairs": 453,
+          "all_claim_precision": 0.20882214922571563
+        },
+        "all_claim_ci95": [
+          0.18793815019359278,
+          0.22844066456368878
+        ]
+      },
+      "e5_strict_lung": {
+        "micro": {
+          "structure_recall": 0.4626196172248804,
+          "relation_precision": 0.23209663503019845,
+          "relation_recall": 0.10699417152373022,
+          "relation_f1": 0.14646806518213434,
+          "target_structures": 3344,
+          "predicted_structures": 1914,
+          "covered_structures": 1547,
+          "target_pairs": 2402,
+          "predicted_pairs": 1159,
+          "true_positive_claims": 269,
+          "covered_target_pairs": 257,
+          "unresolved_claims": 146,
+          "unmatched_anchor_raw_claims": 0,
+          "unmatched_anchor_resolved_claims": 0,
+          "unmatched_anchor_unresolved_claims": 0
+        },
+        "micro_ci95": {
+          "structure_recall": [
+            0.44590985035043,
+            0.4800957036702962
+          ],
+          "relation_precision": [
+            0.20540540540540542,
+            0.25868429788898284
+          ],
+          "relation_recall": [
+            0.09284742975153044,
+            0.12137561000138881
+          ],
+          "relation_f1": [
+            0.12940201185732783,
+            0.16295843025749612
+          ]
+        },
+        "patient_macro": {
+          "structure_recall": 0.4644948499890186,
+          "relation_precision": 0.23650218569582626,
+          "relation_recall": 0.10714370183353225,
+          "relation_f1": 0.14201413465523394,
+          "relation_f1_patient_quantiles": {
+            "q25": 0.09687932056093226,
+            "median": 0.1424242424242424,
+            "q75": 0.1871184622999505
+          },
+          "zero_division": "0 for patient-level macro metrics"
+        },
+        "all_claim": {
+          "raw_claims": 1305,
+          "resolved_claims_at_reference_anchors": 1159,
+          "unresolved_claims_at_reference_anchors": 146,
+          "undecidable_resolved_claims_at_ts_only_anchors": 0,
+          "unresolved_claims_at_ts_only_anchors": 0,
+          "true_positive_claims": 269,
+          "false_positive_resolved_claims": 890,
+          "reference_target_pairs": 2402,
+          "covered_target_pairs": 257,
+          "all_claim_precision": 0.20613026819923372
+        },
+        "all_claim_ci95": [
+          0.18457943925233644,
+          0.22752840015885886
+        ]
+      },
+      "e5_strict_dual": {
+        "micro": {
+          "structure_recall": 0.4647129186602871,
+          "relation_precision": 0.2558282208588957,
+          "relation_recall": 0.16736053288925895,
+          "relation_f1": 0.20234728353171658,
+          "target_structures": 3344,
+          "predicted_structures": 1847,
+          "covered_structures": 1554,
+          "target_pairs": 2402,
+          "predicted_pairs": 1630,
+          "true_positive_claims": 417,
+          "covered_target_pairs": 402,
+          "unresolved_claims": 195,
+          "unmatched_anchor_raw_claims": 0,
+          "unmatched_anchor_resolved_claims": 0,
+          "unmatched_anchor_unresolved_claims": 0
+        },
+        "micro_ci95": {
+          "structure_recall": [
+            0.4458690369289432,
+            0.4830458685368834
+          ],
+          "relation_precision": [
+            0.2340812613705276,
+            0.2795429187974537
+          ],
+          "relation_recall": [
+            0.154508022216904,
+            0.1800008532423208
+          ],
+          "relation_f1": [
+            0.1869705324691955,
+            0.21772098503069187
+          ]
+        },
+        "patient_macro": {
+          "structure_recall": 0.4665187478567441,
+          "relation_precision": 0.25808155673480254,
+          "relation_recall": 0.16772760758493954,
+          "relation_f1": 0.20080299946364671,
+          "relation_f1_patient_quantiles": {
+            "q25": 0.16434362601345523,
+            "median": 0.20126582278481012,
+            "q75": 0.23527245949926362
+          },
+          "zero_division": "0 for patient-level macro metrics"
+        },
+        "all_claim": {
+          "raw_claims": 1825,
+          "resolved_claims_at_reference_anchors": 1630,
+          "unresolved_claims_at_reference_anchors": 195,
+          "undecidable_resolved_claims_at_ts_only_anchors": 0,
+          "unresolved_claims_at_ts_only_anchors": 0,
+          "true_positive_claims": 417,
+          "false_positive_resolved_claims": 1213,
+          "reference_target_pairs": 2402,
+          "covered_target_pairs": 402,
+          "all_claim_precision": 0.2284931506849315
+        },
+        "all_claim_ci95": [
+          0.20906443872491945,
+          0.24960454657775663
+        ]
+      }
+    },
+    "paired_volume_minus": {},
+    "paired": {
+      "e5_strict_lung_minus_original_e5": {
+        "relation_precision_diff_pp": -2.03140286113217,
+        "relation_recall_diff_pp": -8.159866777685263,
+        "relation_f1_diff_pp": -6.941613260006879,
+        "relation_precision_diff_ci95_pp": [
+          -4.123563484550396,
+          0.07291630853687513
+        ],
+        "relation_recall_diff_ci95_pp": [
+          -9.876061920910649,
+          -6.498943525034617
+        ],
+        "relation_f1_diff_ci95_pp": [
+          -8.721537375408502,
+          -5.191763957754655
+        ]
+      },
+      "e5_strict_dual_minus_original_e5": {
+        "relation_precision_diff_pp": 0.34175572173755775,
+        "relation_recall_diff_pp": -2.12323064113239,
+        "relation_f1_diff_pp": -1.3536914250486558,
+        "relation_precision_diff_ci95_pp": [
+          -2.1324497461640437,
+          2.854778467789889
+        ],
+        "relation_recall_diff_ci95_pp": [
+          -4.041258817145956,
+          -0.22361109667224732
+        ],
+        "relation_f1_diff_ci95_pp": [
+          -3.3925292137282153,
+          0.6868185253737893
+        ]
+      },
+      "strict_dual_minus_strict_lung": {
+        "relation_precision_diff_pp": 2.3731585828697277,
+        "relation_recall_diff_pp": 6.036636136552873,
+        "relation_f1_diff_pp": 5.587921834958223,
+        "relation_precision_diff_ci95_pp": [
+          -0.09009298236804089,
+          4.714240434891713
+        ],
+        "relation_recall_diff_ci95_pp": [
+          4.486340082325163,
+          7.580224050144791
+        ],
+        "relation_f1_diff_ci95_pp": [
+          3.8962094169814594,
+          7.334049258730227
+        ]
+      }
+    }
+  },
+  "top_volume_false_pairs": {
+    "top_single_candidate_pairs": [
+      {
+        "structure_a": "lung_upper_lobe_right",
+        "structure_b": "superior_vena_cava",
+        "false_claims": 87
+      },
+      {
+        "structure_a": "esophagus",
+        "structure_b": "trachea",
+        "false_claims": 74
+      },
+      {
+        "structure_a": "aorta",
+        "structure_b": "lung_lower_lobe_left",
+        "false_claims": 53
+      },
+      {
+        "structure_a": "aorta",
+        "structure_b": "esophagus",
+        "false_claims": 46
+      },
+      {
+        "structure_a": "aorta",
+        "structure_b": "lung_upper_lobe_left",
+        "false_claims": 46
+      },
+      {
+        "structure_a": "brachiocephalic_vein_left",
+        "structure_b": "superior_vena_cava",
+        "false_claims": 40
+      },
+      {
+        "structure_a": "lung_upper_lobe_right",
+        "structure_b": "sternum",
+        "false_claims": 39
+      },
+      {
+        "structure_a": "lung_lower_lobe_right",
+        "structure_b": "lung_upper_lobe_right",
+        "false_claims": 27
+      },
+      {
+        "structure_a": "aorta",
+        "structure_b": "brachiocephalic_vein_left",
+        "false_claims": 27
+      },
+      {
+        "structure_a": "lung_upper_lobe_left",
+        "structure_b": "sternum",
+        "false_claims": 26
+      },
+      {
+        "structure_a": "aorta",
+        "structure_b": "superior_vena_cava",
+        "false_claims": 22
+      },
+      {
+        "structure_a": "lung_lower_lobe_left",
+        "structure_b": "lung_upper_lobe_left",
+        "false_claims": 20
+      },
+      {
+        "structure_a": "heart",
+        "structure_b": "sternum",
+        "false_claims": 19
+      },
+      {
+        "structure_a": "aorta",
+        "structure_b": "heart",
+        "false_claims": 19
+      },
+      {
+        "structure_a": "esophagus",
+        "structure_b": "lung_upper_lobe_right",
+        "false_claims": 16
+      },
+      {
+        "structure_a": "heart",
+        "structure_b": "lung_middle_lobe_right",
+        "false_claims": 15
+      },
+      {
+        "structure_a": "aorta",
+        "structure_b": "trachea",
+        "false_claims": 15
+      },
+      {
+        "structure_a": "heart",
+        "structure_b": "lung_upper_lobe_left",
+        "false_claims": 13
+      },
+      {
+        "structure_a": "lung_upper_lobe_right",
+        "structure_b": "subclavian_artery_right",
+        "false_claims": 12
+      },
+      {
+        "structure_a": "esophagus",
+        "structure_b": "lung_lower_lobe_right",
+        "false_claims": 11
+      }
+    ],
+    "multi_candidate_false_claims_not_attributed": 0
+  },
+  "per_patient_counts_all_33": {
+    "volume": {
+      "valid_1286_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 51,
+        "covered_structures": 46,
+        "target_pairs": 51,
+        "predicted_pairs": 30,
+        "true_positive_claims": 17,
+        "covered_target_pairs": 17,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_1290_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 51,
+        "covered_structures": 48,
+        "target_pairs": 40,
+        "predicted_pairs": 26,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_1303_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 47,
+        "covered_structures": 43,
+        "target_pairs": 46,
+        "predicted_pairs": 33,
+        "true_positive_claims": 15,
+        "covered_target_pairs": 15,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_132_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 52,
+        "covered_structures": 48,
+        "target_pairs": 45,
+        "predicted_pairs": 33,
+        "true_positive_claims": 19,
+        "covered_target_pairs": 19,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_138_a_1": {
+        "target_structures": 72,
+        "predicted_structures": 51,
+        "covered_structures": 50,
+        "target_pairs": 53,
+        "predicted_pairs": 32,
+        "true_positive_claims": 22,
+        "covered_target_pairs": 22,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_17_a_1": {
+        "target_structures": 66,
+        "predicted_structures": 50,
+        "covered_structures": 47,
+        "target_pairs": 48,
+        "predicted_pairs": 29,
+        "true_positive_claims": 17,
+        "covered_target_pairs": 17,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_207_a_1": {
+        "target_structures": 75,
+        "predicted_structures": 53,
+        "covered_structures": 45,
+        "target_pairs": 38,
+        "predicted_pairs": 34,
+        "true_positive_claims": 9,
+        "covered_target_pairs": 9,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_22_a_1": {
+        "target_structures": 72,
+        "predicted_structures": 55,
+        "covered_structures": 51,
+        "target_pairs": 41,
+        "predicted_pairs": 31,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_235_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 53,
+        "covered_structures": 50,
+        "target_pairs": 57,
+        "predicted_pairs": 39,
+        "true_positive_claims": 23,
+        "covered_target_pairs": 23,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_263_b_1": {
+        "target_structures": 63,
+        "predicted_structures": 52,
+        "covered_structures": 37,
+        "target_pairs": 39,
+        "predicted_pairs": 26,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 7,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_310_a_1": {
+        "target_structures": 69,
+        "predicted_structures": 52,
+        "covered_structures": 43,
+        "target_pairs": 36,
+        "predicted_pairs": 25,
+        "true_positive_claims": 10,
+        "covered_target_pairs": 10,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_386_a_1": {
+        "target_structures": 72,
+        "predicted_structures": 52,
+        "covered_structures": 50,
+        "target_pairs": 62,
+        "predicted_pairs": 32,
+        "true_positive_claims": 22,
+        "covered_target_pairs": 22,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_394_a_1": {
+        "target_structures": 55,
+        "predicted_structures": 52,
+        "covered_structures": 33,
+        "target_pairs": 38,
+        "predicted_pairs": 34,
+        "true_positive_claims": 8,
+        "covered_target_pairs": 8,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_424_a_1": {
+        "target_structures": 64,
+        "predicted_structures": 50,
+        "covered_structures": 47,
+        "target_pairs": 46,
+        "predicted_pairs": 37,
+        "true_positive_claims": 18,
+        "covered_target_pairs": 18,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_444_a_1": {
+        "target_structures": 73,
+        "predicted_structures": 53,
+        "covered_structures": 48,
+        "target_pairs": 61,
+        "predicted_pairs": 38,
+        "true_positive_claims": 20,
+        "covered_target_pairs": 20,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_45_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 51,
+        "covered_structures": 44,
+        "target_pairs": 43,
+        "predicted_pairs": 40,
+        "true_positive_claims": 16,
+        "covered_target_pairs": 16,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_464_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 50,
+        "covered_structures": 47,
+        "target_pairs": 62,
+        "predicted_pairs": 44,
+        "true_positive_claims": 23,
+        "covered_target_pairs": 23,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_466_a_1": {
+        "target_structures": 68,
+        "predicted_structures": 55,
+        "covered_structures": 49,
+        "target_pairs": 61,
+        "predicted_pairs": 40,
+        "true_positive_claims": 22,
+        "covered_target_pairs": 22,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_470_a_1": {
+        "target_structures": 57,
+        "predicted_structures": 49,
+        "covered_structures": 41,
+        "target_pairs": 37,
+        "predicted_pairs": 33,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_473_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 51,
+        "covered_structures": 42,
+        "target_pairs": 50,
+        "predicted_pairs": 31,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_512_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 51,
+        "covered_structures": 44,
+        "target_pairs": 41,
+        "predicted_pairs": 34,
+        "true_positive_claims": 12,
+        "covered_target_pairs": 12,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_522_a_1": {
+        "target_structures": 69,
+        "predicted_structures": 49,
+        "covered_structures": 46,
+        "target_pairs": 48,
+        "predicted_pairs": 32,
+        "true_positive_claims": 19,
+        "covered_target_pairs": 19,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_531_b_1": {
+        "target_structures": 68,
+        "predicted_structures": 51,
+        "covered_structures": 49,
+        "target_pairs": 42,
+        "predicted_pairs": 28,
+        "true_positive_claims": 14,
+        "covered_target_pairs": 14,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_558_a_1": {
+        "target_structures": 65,
+        "predicted_structures": 49,
+        "covered_structures": 46,
+        "target_pairs": 49,
+        "predicted_pairs": 30,
+        "true_positive_claims": 22,
+        "covered_target_pairs": 22,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_569_a_1": {
+        "target_structures": 59,
+        "predicted_structures": 45,
+        "covered_structures": 41,
+        "target_pairs": 36,
+        "predicted_pairs": 22,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_644_a_1": {
+        "target_structures": 37,
+        "predicted_structures": 41,
+        "covered_structures": 22,
+        "target_pairs": 20,
+        "predicted_pairs": 29,
+        "true_positive_claims": 6,
+        "covered_target_pairs": 6,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 8,
+        "unmatched_anchor_resolved_claims": 8,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_648_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 53,
+        "covered_structures": 52,
+        "target_pairs": 55,
+        "predicted_pairs": 34,
+        "true_positive_claims": 20,
+        "covered_target_pairs": 20,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_686_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 48,
+        "covered_structures": 47,
+        "target_pairs": 53,
+        "predicted_pairs": 31,
+        "true_positive_claims": 19,
+        "covered_target_pairs": 19,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_693_a_1": {
+        "target_structures": 72,
+        "predicted_structures": 50,
+        "covered_structures": 41,
+        "target_pairs": 44,
+        "predicted_pairs": 32,
+        "true_positive_claims": 9,
+        "covered_target_pairs": 9,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_708_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 52,
+        "covered_structures": 46,
+        "target_pairs": 45,
+        "predicted_pairs": 26,
+        "true_positive_claims": 14,
+        "covered_target_pairs": 14,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_710_a_1": {
+        "target_structures": 66,
+        "predicted_structures": 51,
+        "covered_structures": 48,
+        "target_pairs": 54,
+        "predicted_pairs": 40,
+        "true_positive_claims": 19,
+        "covered_target_pairs": 19,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_724_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 53,
+        "covered_structures": 49,
+        "target_pairs": 52,
+        "predicted_pairs": 30,
+        "true_positive_claims": 17,
+        "covered_target_pairs": 17,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_748_a_1": {
+        "target_structures": 66,
+        "predicted_structures": 51,
+        "covered_structures": 47,
+        "target_pairs": 45,
+        "predicted_pairs": 29,
+        "true_positive_claims": 20,
+        "covered_target_pairs": 20,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_751_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 50,
+        "covered_structures": 48,
+        "target_pairs": 55,
+        "predicted_pairs": 32,
+        "true_positive_claims": 23,
+        "covered_target_pairs": 23,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_764_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 51,
+        "covered_structures": 46,
+        "target_pairs": 60,
+        "predicted_pairs": 32,
+        "true_positive_claims": 17,
+        "covered_target_pairs": 17,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_772_a_1": {
+        "target_structures": 62,
+        "predicted_structures": 51,
+        "covered_structures": 47,
+        "target_pairs": 39,
+        "predicted_pairs": 33,
+        "true_positive_claims": 21,
+        "covered_target_pairs": 21,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_774_b_1": {
+        "target_structures": 61,
+        "predicted_structures": 49,
+        "covered_structures": 45,
+        "target_pairs": 39,
+        "predicted_pairs": 27,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_79_a_1": {
+        "target_structures": 69,
+        "predicted_structures": 54,
+        "covered_structures": 47,
+        "target_pairs": 54,
+        "predicted_pairs": 34,
+        "true_positive_claims": 16,
+        "covered_target_pairs": 16,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_814_a_1": {
+        "target_structures": 75,
+        "predicted_structures": 52,
+        "covered_structures": 49,
+        "target_pairs": 66,
+        "predicted_pairs": 37,
+        "true_positive_claims": 25,
+        "covered_target_pairs": 25,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_823_a_1": {
+        "target_structures": 73,
+        "predicted_structures": 53,
+        "covered_structures": 50,
+        "target_pairs": 60,
+        "predicted_pairs": 33,
+        "true_positive_claims": 20,
+        "covered_target_pairs": 20,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_826_a_1": {
+        "target_structures": 64,
+        "predicted_structures": 55,
+        "covered_structures": 45,
+        "target_pairs": 39,
+        "predicted_pairs": 34,
+        "true_positive_claims": 14,
+        "covered_target_pairs": 14,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_830_c_1": {
+        "target_structures": 68,
+        "predicted_structures": 51,
+        "covered_structures": 48,
+        "target_pairs": 49,
+        "predicted_pairs": 37,
+        "true_positive_claims": 18,
+        "covered_target_pairs": 18,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_854_a_1": {
+        "target_structures": 69,
+        "predicted_structures": 47,
+        "covered_structures": 46,
+        "target_pairs": 56,
+        "predicted_pairs": 38,
+        "true_positive_claims": 22,
+        "covered_target_pairs": 22,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_880_a_1": {
+        "target_structures": 63,
+        "predicted_structures": 51,
+        "covered_structures": 37,
+        "target_pairs": 38,
+        "predicted_pairs": 31,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 7,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_896_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 54,
+        "covered_structures": 50,
+        "target_pairs": 64,
+        "predicted_pairs": 36,
+        "true_positive_claims": 26,
+        "covered_target_pairs": 26,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_907_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 54,
+        "covered_structures": 51,
+        "target_pairs": 59,
+        "predicted_pairs": 34,
+        "true_positive_claims": 23,
+        "covered_target_pairs": 23,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_942_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 56,
+        "covered_structures": 50,
+        "target_pairs": 50,
+        "predicted_pairs": 35,
+        "true_positive_claims": 21,
+        "covered_target_pairs": 21,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_968_d_1": {
+        "target_structures": 62,
+        "predicted_structures": 50,
+        "covered_structures": 37,
+        "target_pairs": 46,
+        "predicted_pairs": 32,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_983_a_1": {
+        "target_structures": 61,
+        "predicted_structures": 49,
+        "covered_structures": 43,
+        "target_pairs": 43,
+        "predicted_pairs": 29,
+        "true_positive_claims": 15,
+        "covered_target_pairs": 15,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_99_a_1": {
+        "target_structures": 64,
+        "predicted_structures": 50,
+        "covered_structures": 48,
+        "target_pairs": 47,
+        "predicted_pairs": 38,
+        "true_positive_claims": 18,
+        "covered_target_pairs": 18,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      }
+    },
+    "e5": {
+      "valid_1286_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 46,
+        "covered_structures": 39,
+        "target_pairs": 51,
+        "predicted_pairs": 30,
+        "true_positive_claims": 8,
+        "covered_target_pairs": 9,
+        "unresolved_claims": 19,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_1290_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 35,
+        "covered_structures": 32,
+        "target_pairs": 40,
+        "predicted_pairs": 38,
+        "true_positive_claims": 10,
+        "covered_target_pairs": 9,
+        "unresolved_claims": 2,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_1303_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 44,
+        "covered_structures": 39,
+        "target_pairs": 46,
+        "predicted_pairs": 53,
+        "true_positive_claims": 14,
+        "covered_target_pairs": 14,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_132_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 34,
+        "covered_structures": 32,
+        "target_pairs": 45,
+        "predicted_pairs": 39,
+        "true_positive_claims": 11,
+        "covered_target_pairs": 11,
+        "unresolved_claims": 6,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_138_a_1": {
+        "target_structures": 72,
+        "predicted_structures": 36,
+        "covered_structures": 32,
+        "target_pairs": 53,
+        "predicted_pairs": 22,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 8,
+        "unresolved_claims": 22,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_17_a_1": {
+        "target_structures": 66,
+        "predicted_structures": 39,
+        "covered_structures": 36,
+        "target_pairs": 48,
+        "predicted_pairs": 40,
+        "true_positive_claims": 9,
+        "covered_target_pairs": 9,
+        "unresolved_claims": 6,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_207_a_1": {
+        "target_structures": 75,
+        "predicted_structures": 38,
+        "covered_structures": 32,
+        "target_pairs": 38,
+        "predicted_pairs": 26,
+        "true_positive_claims": 6,
+        "covered_target_pairs": 6,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_22_a_1": {
+        "target_structures": 72,
+        "predicted_structures": 42,
+        "covered_structures": 36,
+        "target_pairs": 41,
+        "predicted_pairs": 34,
+        "true_positive_claims": 2,
+        "covered_target_pairs": 2,
+        "unresolved_claims": 9,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_235_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 50,
+        "covered_structures": 39,
+        "target_pairs": 57,
+        "predicted_pairs": 40,
+        "true_positive_claims": 12,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 9,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_263_b_1": {
+        "target_structures": 63,
+        "predicted_structures": 36,
+        "covered_structures": 26,
+        "target_pairs": 39,
+        "predicted_pairs": 24,
+        "true_positive_claims": 1,
+        "covered_target_pairs": 1,
+        "unresolved_claims": 9,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_310_a_1": {
+        "target_structures": 69,
+        "predicted_structures": 37,
+        "covered_structures": 31,
+        "target_pairs": 36,
+        "predicted_pairs": 23,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 5,
+        "unresolved_claims": 13,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_386_a_1": {
+        "target_structures": 72,
+        "predicted_structures": 41,
+        "covered_structures": 35,
+        "target_pairs": 62,
+        "predicted_pairs": 29,
+        "true_positive_claims": 9,
+        "covered_target_pairs": 10,
+        "unresolved_claims": 7,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_394_a_1": {
+        "target_structures": 55,
+        "predicted_structures": 39,
+        "covered_structures": 36,
+        "target_pairs": 38,
+        "predicted_pairs": 30,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 14,
+        "unresolved_claims": 10,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_424_a_1": {
+        "target_structures": 64,
+        "predicted_structures": 44,
+        "covered_structures": 36,
+        "target_pairs": 46,
+        "predicted_pairs": 28,
+        "true_positive_claims": 3,
+        "covered_target_pairs": 3,
+        "unresolved_claims": 6,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_444_a_1": {
+        "target_structures": 73,
+        "predicted_structures": 40,
+        "covered_structures": 38,
+        "target_pairs": 61,
+        "predicted_pairs": 39,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 14,
+        "unresolved_claims": 4,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_45_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 46,
+        "covered_structures": 34,
+        "target_pairs": 43,
+        "predicted_pairs": 34,
+        "true_positive_claims": 10,
+        "covered_target_pairs": 11,
+        "unresolved_claims": 21,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_464_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 43,
+        "covered_structures": 34,
+        "target_pairs": 62,
+        "predicted_pairs": 31,
+        "true_positive_claims": 10,
+        "covered_target_pairs": 11,
+        "unresolved_claims": 9,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_466_a_1": {
+        "target_structures": 68,
+        "predicted_structures": 39,
+        "covered_structures": 33,
+        "target_pairs": 61,
+        "predicted_pairs": 33,
+        "true_positive_claims": 9,
+        "covered_target_pairs": 9,
+        "unresolved_claims": 2,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_470_a_1": {
+        "target_structures": 57,
+        "predicted_structures": 43,
+        "covered_structures": 39,
+        "target_pairs": 37,
+        "predicted_pairs": 36,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 7,
+        "unresolved_claims": 7,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_473_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 50,
+        "covered_structures": 40,
+        "target_pairs": 50,
+        "predicted_pairs": 43,
+        "true_positive_claims": 12,
+        "covered_target_pairs": 12,
+        "unresolved_claims": 6,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_512_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 44,
+        "covered_structures": 39,
+        "target_pairs": 41,
+        "predicted_pairs": 45,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 7,
+        "unresolved_claims": 4,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_522_a_1": {
+        "target_structures": 69,
+        "predicted_structures": 39,
+        "covered_structures": 35,
+        "target_pairs": 48,
+        "predicted_pairs": 36,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 7,
+        "unresolved_claims": 13,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_531_b_1": {
+        "target_structures": 68,
+        "predicted_structures": 45,
+        "covered_structures": 40,
+        "target_pairs": 42,
+        "predicted_pairs": 38,
+        "true_positive_claims": 5,
+        "covered_target_pairs": 5,
+        "unresolved_claims": 16,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_558_a_1": {
+        "target_structures": 65,
+        "predicted_structures": 47,
+        "covered_structures": 38,
+        "target_pairs": 49,
+        "predicted_pairs": 42,
+        "true_positive_claims": 14,
+        "covered_target_pairs": 15,
+        "unresolved_claims": 8,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_569_a_1": {
+        "target_structures": 59,
+        "predicted_structures": 40,
+        "covered_structures": 36,
+        "target_pairs": 36,
+        "predicted_pairs": 40,
+        "true_positive_claims": 6,
+        "covered_target_pairs": 6,
+        "unresolved_claims": 7,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_644_a_1": {
+        "target_structures": 37,
+        "predicted_structures": 31,
+        "covered_structures": 27,
+        "target_pairs": 20,
+        "predicted_pairs": 26,
+        "true_positive_claims": 8,
+        "covered_target_pairs": 9,
+        "unresolved_claims": 6,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_648_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 40,
+        "covered_structures": 35,
+        "target_pairs": 55,
+        "predicted_pairs": 39,
+        "true_positive_claims": 9,
+        "covered_target_pairs": 10,
+        "unresolved_claims": 5,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_686_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 44,
+        "covered_structures": 37,
+        "target_pairs": 53,
+        "predicted_pairs": 38,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 7,
+        "unresolved_claims": 3,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_693_a_1": {
+        "target_structures": 72,
+        "predicted_structures": 25,
+        "covered_structures": 22,
+        "target_pairs": 44,
+        "predicted_pairs": 25,
+        "true_positive_claims": 1,
+        "covered_target_pairs": 1,
+        "unresolved_claims": 3,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_708_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 41,
+        "covered_structures": 33,
+        "target_pairs": 45,
+        "predicted_pairs": 32,
+        "true_positive_claims": 6,
+        "covered_target_pairs": 6,
+        "unresolved_claims": 5,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_710_a_1": {
+        "target_structures": 66,
+        "predicted_structures": 47,
+        "covered_structures": 40,
+        "target_pairs": 54,
+        "predicted_pairs": 51,
+        "true_positive_claims": 16,
+        "covered_target_pairs": 15,
+        "unresolved_claims": 6,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_724_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 42,
+        "covered_structures": 37,
+        "target_pairs": 52,
+        "predicted_pairs": 45,
+        "true_positive_claims": 14,
+        "covered_target_pairs": 12,
+        "unresolved_claims": 3,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_748_a_1": {
+        "target_structures": 66,
+        "predicted_structures": 37,
+        "covered_structures": 30,
+        "target_pairs": 45,
+        "predicted_pairs": 30,
+        "true_positive_claims": 6,
+        "covered_target_pairs": 6,
+        "unresolved_claims": 12,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_751_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 39,
+        "covered_structures": 35,
+        "target_pairs": 55,
+        "predicted_pairs": 39,
+        "true_positive_claims": 11,
+        "covered_target_pairs": 11,
+        "unresolved_claims": 4,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_764_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 38,
+        "covered_structures": 36,
+        "target_pairs": 60,
+        "predicted_pairs": 40,
+        "true_positive_claims": 11,
+        "covered_target_pairs": 12,
+        "unresolved_claims": 10,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_772_a_1": {
+        "target_structures": 62,
+        "predicted_structures": 41,
+        "covered_structures": 30,
+        "target_pairs": 39,
+        "predicted_pairs": 33,
+        "true_positive_claims": 6,
+        "covered_target_pairs": 6,
+        "unresolved_claims": 1,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_774_b_1": {
+        "target_structures": 61,
+        "predicted_structures": 45,
+        "covered_structures": 42,
+        "target_pairs": 39,
+        "predicted_pairs": 43,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 7,
+        "unresolved_claims": 6,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_79_a_1": {
+        "target_structures": 69,
+        "predicted_structures": 38,
+        "covered_structures": 34,
+        "target_pairs": 54,
+        "predicted_pairs": 38,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 7,
+        "unresolved_claims": 2,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_814_a_1": {
+        "target_structures": 75,
+        "predicted_structures": 42,
+        "covered_structures": 34,
+        "target_pairs": 66,
+        "predicted_pairs": 37,
+        "true_positive_claims": 8,
+        "covered_target_pairs": 8,
+        "unresolved_claims": 6,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_823_a_1": {
+        "target_structures": 73,
+        "predicted_structures": 45,
+        "covered_structures": 38,
+        "target_pairs": 60,
+        "predicted_pairs": 35,
+        "true_positive_claims": 10,
+        "covered_target_pairs": 10,
+        "unresolved_claims": 4,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_826_a_1": {
+        "target_structures": 64,
+        "predicted_structures": 44,
+        "covered_structures": 33,
+        "target_pairs": 39,
+        "predicted_pairs": 33,
+        "true_positive_claims": 10,
+        "covered_target_pairs": 10,
+        "unresolved_claims": 5,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_830_c_1": {
+        "target_structures": 68,
+        "predicted_structures": 43,
+        "covered_structures": 36,
+        "target_pairs": 49,
+        "predicted_pairs": 36,
+        "true_positive_claims": 12,
+        "covered_target_pairs": 12,
+        "unresolved_claims": 6,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_854_a_1": {
+        "target_structures": 69,
+        "predicted_structures": 35,
+        "covered_structures": 33,
+        "target_pairs": 56,
+        "predicted_pairs": 37,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 10,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_880_a_1": {
+        "target_structures": 63,
+        "predicted_structures": 38,
+        "covered_structures": 26,
+        "target_pairs": 38,
+        "predicted_pairs": 25,
+        "true_positive_claims": 4,
+        "covered_target_pairs": 4,
+        "unresolved_claims": 5,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_896_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 44,
+        "covered_structures": 39,
+        "target_pairs": 64,
+        "predicted_pairs": 43,
+        "true_positive_claims": 16,
+        "covered_target_pairs": 17,
+        "unresolved_claims": 8,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_907_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 50,
+        "covered_structures": 43,
+        "target_pairs": 59,
+        "predicted_pairs": 45,
+        "true_positive_claims": 17,
+        "covered_target_pairs": 15,
+        "unresolved_claims": 10,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_942_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 46,
+        "covered_structures": 36,
+        "target_pairs": 50,
+        "predicted_pairs": 35,
+        "true_positive_claims": 14,
+        "covered_target_pairs": 15,
+        "unresolved_claims": 9,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_968_d_1": {
+        "target_structures": 62,
+        "predicted_structures": 42,
+        "covered_structures": 33,
+        "target_pairs": 46,
+        "predicted_pairs": 28,
+        "true_positive_claims": 9,
+        "covered_target_pairs": 10,
+        "unresolved_claims": 14,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_983_a_1": {
+        "target_structures": 61,
+        "predicted_structures": 36,
+        "covered_structures": 31,
+        "target_pairs": 43,
+        "predicted_pairs": 25,
+        "true_positive_claims": 6,
+        "covered_target_pairs": 7,
+        "unresolved_claims": 10,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_99_a_1": {
+        "target_structures": 64,
+        "predicted_structures": 39,
+        "covered_structures": 34,
+        "target_pairs": 47,
+        "predicted_pairs": 32,
+        "true_positive_claims": 5,
+        "covered_target_pairs": 5,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      }
+    },
+    "template": {
+      "valid_1286_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 51,
+        "covered_structures": 46,
+        "target_pairs": 51,
+        "predicted_pairs": 25,
+        "true_positive_claims": 15,
+        "covered_target_pairs": 15,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_1290_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 51,
+        "covered_structures": 48,
+        "target_pairs": 40,
+        "predicted_pairs": 25,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_1303_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 47,
+        "covered_structures": 43,
+        "target_pairs": 46,
+        "predicted_pairs": 28,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_132_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 52,
+        "covered_structures": 48,
+        "target_pairs": 45,
+        "predicted_pairs": 32,
+        "true_positive_claims": 19,
+        "covered_target_pairs": 19,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_138_a_1": {
+        "target_structures": 72,
+        "predicted_structures": 51,
+        "covered_structures": 50,
+        "target_pairs": 53,
+        "predicted_pairs": 28,
+        "true_positive_claims": 21,
+        "covered_target_pairs": 21,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_17_a_1": {
+        "target_structures": 66,
+        "predicted_structures": 50,
+        "covered_structures": 47,
+        "target_pairs": 48,
+        "predicted_pairs": 26,
+        "true_positive_claims": 17,
+        "covered_target_pairs": 17,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_207_a_1": {
+        "target_structures": 75,
+        "predicted_structures": 53,
+        "covered_structures": 45,
+        "target_pairs": 38,
+        "predicted_pairs": 27,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 7,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_22_a_1": {
+        "target_structures": 72,
+        "predicted_structures": 55,
+        "covered_structures": 51,
+        "target_pairs": 41,
+        "predicted_pairs": 26,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_235_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 53,
+        "covered_structures": 50,
+        "target_pairs": 57,
+        "predicted_pairs": 34,
+        "true_positive_claims": 22,
+        "covered_target_pairs": 22,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_263_b_1": {
+        "target_structures": 63,
+        "predicted_structures": 52,
+        "covered_structures": 37,
+        "target_pairs": 39,
+        "predicted_pairs": 19,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 7,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_310_a_1": {
+        "target_structures": 69,
+        "predicted_structures": 52,
+        "covered_structures": 43,
+        "target_pairs": 36,
+        "predicted_pairs": 23,
+        "true_positive_claims": 10,
+        "covered_target_pairs": 10,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_386_a_1": {
+        "target_structures": 72,
+        "predicted_structures": 52,
+        "covered_structures": 50,
+        "target_pairs": 62,
+        "predicted_pairs": 30,
+        "true_positive_claims": 21,
+        "covered_target_pairs": 21,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_394_a_1": {
+        "target_structures": 55,
+        "predicted_structures": 52,
+        "covered_structures": 33,
+        "target_pairs": 38,
+        "predicted_pairs": 31,
+        "true_positive_claims": 8,
+        "covered_target_pairs": 8,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_424_a_1": {
+        "target_structures": 64,
+        "predicted_structures": 50,
+        "covered_structures": 47,
+        "target_pairs": 46,
+        "predicted_pairs": 34,
+        "true_positive_claims": 17,
+        "covered_target_pairs": 17,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_444_a_1": {
+        "target_structures": 73,
+        "predicted_structures": 53,
+        "covered_structures": 48,
+        "target_pairs": 61,
+        "predicted_pairs": 35,
+        "true_positive_claims": 19,
+        "covered_target_pairs": 19,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_45_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 51,
+        "covered_structures": 44,
+        "target_pairs": 43,
+        "predicted_pairs": 34,
+        "true_positive_claims": 15,
+        "covered_target_pairs": 15,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_464_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 50,
+        "covered_structures": 47,
+        "target_pairs": 62,
+        "predicted_pairs": 41,
+        "true_positive_claims": 21,
+        "covered_target_pairs": 21,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_466_a_1": {
+        "target_structures": 68,
+        "predicted_structures": 55,
+        "covered_structures": 49,
+        "target_pairs": 61,
+        "predicted_pairs": 37,
+        "true_positive_claims": 22,
+        "covered_target_pairs": 22,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_470_a_1": {
+        "target_structures": 57,
+        "predicted_structures": 49,
+        "covered_structures": 41,
+        "target_pairs": 37,
+        "predicted_pairs": 29,
+        "true_positive_claims": 11,
+        "covered_target_pairs": 11,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_473_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 51,
+        "covered_structures": 42,
+        "target_pairs": 50,
+        "predicted_pairs": 26,
+        "true_positive_claims": 12,
+        "covered_target_pairs": 12,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_512_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 51,
+        "covered_structures": 44,
+        "target_pairs": 41,
+        "predicted_pairs": 31,
+        "true_positive_claims": 12,
+        "covered_target_pairs": 12,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_522_a_1": {
+        "target_structures": 69,
+        "predicted_structures": 49,
+        "covered_structures": 46,
+        "target_pairs": 48,
+        "predicted_pairs": 27,
+        "true_positive_claims": 19,
+        "covered_target_pairs": 19,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_531_b_1": {
+        "target_structures": 68,
+        "predicted_structures": 51,
+        "covered_structures": 49,
+        "target_pairs": 42,
+        "predicted_pairs": 22,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_558_a_1": {
+        "target_structures": 65,
+        "predicted_structures": 49,
+        "covered_structures": 46,
+        "target_pairs": 49,
+        "predicted_pairs": 28,
+        "true_positive_claims": 21,
+        "covered_target_pairs": 21,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_569_a_1": {
+        "target_structures": 59,
+        "predicted_structures": 45,
+        "covered_structures": 41,
+        "target_pairs": 36,
+        "predicted_pairs": 14,
+        "true_positive_claims": 11,
+        "covered_target_pairs": 11,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_644_a_1": {
+        "target_structures": 37,
+        "predicted_structures": 41,
+        "covered_structures": 22,
+        "target_pairs": 20,
+        "predicted_pairs": 20,
+        "true_positive_claims": 4,
+        "covered_target_pairs": 4,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 7,
+        "unmatched_anchor_resolved_claims": 7,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_648_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 53,
+        "covered_structures": 52,
+        "target_pairs": 55,
+        "predicted_pairs": 31,
+        "true_positive_claims": 21,
+        "covered_target_pairs": 21,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_686_a_1": {
+        "target_structures": 67,
+        "predicted_structures": 48,
+        "covered_structures": 47,
+        "target_pairs": 53,
+        "predicted_pairs": 28,
+        "true_positive_claims": 17,
+        "covered_target_pairs": 17,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_693_a_1": {
+        "target_structures": 72,
+        "predicted_structures": 50,
+        "covered_structures": 41,
+        "target_pairs": 44,
+        "predicted_pairs": 27,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 7,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_708_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 52,
+        "covered_structures": 46,
+        "target_pairs": 45,
+        "predicted_pairs": 23,
+        "true_positive_claims": 13,
+        "covered_target_pairs": 13,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_710_a_1": {
+        "target_structures": 66,
+        "predicted_structures": 51,
+        "covered_structures": 48,
+        "target_pairs": 54,
+        "predicted_pairs": 36,
+        "true_positive_claims": 19,
+        "covered_target_pairs": 19,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_724_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 53,
+        "covered_structures": 49,
+        "target_pairs": 52,
+        "predicted_pairs": 26,
+        "true_positive_claims": 15,
+        "covered_target_pairs": 15,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_748_a_1": {
+        "target_structures": 66,
+        "predicted_structures": 51,
+        "covered_structures": 47,
+        "target_pairs": 45,
+        "predicted_pairs": 26,
+        "true_positive_claims": 19,
+        "covered_target_pairs": 19,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_751_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 50,
+        "covered_structures": 48,
+        "target_pairs": 55,
+        "predicted_pairs": 30,
+        "true_positive_claims": 22,
+        "covered_target_pairs": 22,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_764_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 51,
+        "covered_structures": 46,
+        "target_pairs": 60,
+        "predicted_pairs": 28,
+        "true_positive_claims": 17,
+        "covered_target_pairs": 17,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_772_a_1": {
+        "target_structures": 62,
+        "predicted_structures": 51,
+        "covered_structures": 47,
+        "target_pairs": 39,
+        "predicted_pairs": 31,
+        "true_positive_claims": 20,
+        "covered_target_pairs": 20,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_774_b_1": {
+        "target_structures": 61,
+        "predicted_structures": 49,
+        "covered_structures": 45,
+        "target_pairs": 39,
+        "predicted_pairs": 22,
+        "true_positive_claims": 11,
+        "covered_target_pairs": 11,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_79_a_1": {
+        "target_structures": 69,
+        "predicted_structures": 54,
+        "covered_structures": 47,
+        "target_pairs": 54,
+        "predicted_pairs": 26,
+        "true_positive_claims": 15,
+        "covered_target_pairs": 15,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_814_a_1": {
+        "target_structures": 75,
+        "predicted_structures": 52,
+        "covered_structures": 49,
+        "target_pairs": 66,
+        "predicted_pairs": 34,
+        "true_positive_claims": 24,
+        "covered_target_pairs": 24,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_823_a_1": {
+        "target_structures": 73,
+        "predicted_structures": 53,
+        "covered_structures": 50,
+        "target_pairs": 60,
+        "predicted_pairs": 29,
+        "true_positive_claims": 20,
+        "covered_target_pairs": 20,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_826_a_1": {
+        "target_structures": 64,
+        "predicted_structures": 55,
+        "covered_structures": 45,
+        "target_pairs": 39,
+        "predicted_pairs": 28,
+        "true_positive_claims": 10,
+        "covered_target_pairs": 10,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_830_c_1": {
+        "target_structures": 68,
+        "predicted_structures": 51,
+        "covered_structures": 48,
+        "target_pairs": 49,
+        "predicted_pairs": 35,
+        "true_positive_claims": 18,
+        "covered_target_pairs": 18,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_854_a_1": {
+        "target_structures": 69,
+        "predicted_structures": 47,
+        "covered_structures": 46,
+        "target_pairs": 56,
+        "predicted_pairs": 34,
+        "true_positive_claims": 20,
+        "covered_target_pairs": 20,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_880_a_1": {
+        "target_structures": 63,
+        "predicted_structures": 51,
+        "covered_structures": 37,
+        "target_pairs": 38,
+        "predicted_pairs": 29,
+        "true_positive_claims": 7,
+        "covered_target_pairs": 7,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_896_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 54,
+        "covered_structures": 50,
+        "target_pairs": 64,
+        "predicted_pairs": 35,
+        "true_positive_claims": 25,
+        "covered_target_pairs": 25,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_907_a_1": {
+        "target_structures": 71,
+        "predicted_structures": 54,
+        "covered_structures": 51,
+        "target_pairs": 59,
+        "predicted_pairs": 29,
+        "true_positive_claims": 21,
+        "covered_target_pairs": 21,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_942_a_1": {
+        "target_structures": 70,
+        "predicted_structures": 56,
+        "covered_structures": 50,
+        "target_pairs": 50,
+        "predicted_pairs": 31,
+        "true_positive_claims": 22,
+        "covered_target_pairs": 22,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_968_d_1": {
+        "target_structures": 62,
+        "predicted_structures": 50,
+        "covered_structures": 37,
+        "target_pairs": 46,
+        "predicted_pairs": 28,
+        "true_positive_claims": 12,
+        "covered_target_pairs": 12,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_983_a_1": {
+        "target_structures": 61,
+        "predicted_structures": 49,
+        "covered_structures": 43,
+        "target_pairs": 43,
+        "predicted_pairs": 25,
+        "true_positive_claims": 15,
+        "covered_target_pairs": 15,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "valid_99_a_1": {
+        "target_structures": 64,
+        "predicted_structures": 50,
+        "covered_structures": 48,
+        "target_pairs": 47,
+        "predicted_pairs": 36,
+        "true_positive_claims": 18,
+        "covered_target_pairs": 18,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      }
+    }
+  }
+}

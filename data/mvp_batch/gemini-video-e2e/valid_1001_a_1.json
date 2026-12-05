@@ -1,0 +1,456 @@
+{
+ "case": "valid_1001_a_1",
+ "arm": "E6_video_mllm",
+ "llm": {
+  "meta": {
+   "model": "gemini-3.1-pro-preview",
+   "usage": {
+    "prompt_tokens": 7234,
+    "completion_tokens": 1415,
+    "total_tokens": 16683
+   },
+   "timestamp": "2026-09-21T22:55:57+0800",
+   "video_input": {
+    "path": "data/videos/valid_1001_a_1.mp4",
+    "fps": 20.0,
+    "upload_method": "files_api"
+   },
+   "structured_output_mode": "json_schema"
+  },
+  "result": {
+   "levels": [
+    {
+     "level": "thoracic_inlet",
+     "frame_index": 95,
+     "found": true,
+     "structures": [
+      {
+       "name": "气管",
+       "adjacent_to": [
+        "左肺尖",
+        "右肺尖"
+       ],
+       "spatial_note": "位于图像偏左侧（患者后方），居于双侧肺尖之间",
+       "teaching_note": "气管居中，是定位胸廓入口的重要解剖标志。"
+      },
+      {
+       "name": "左肺尖",
+       "adjacent_to": [
+        "气管"
+       ],
+       "spatial_note": "位于气管上方（患者左侧）",
+       "teaching_note": "肺尖部是结核和肿瘤的好发部位，需仔细观察肺实质。"
+      },
+      {
+       "name": "右肺尖",
+       "adjacent_to": [
+        "气管"
+       ],
+       "spatial_note": "位于气管下方（患者右侧）",
+       "teaching_note": "同左肺尖，需注意双侧对比观察。"
+      }
+     ],
+     "slice_summary": "该层面为胸廓入口层，主要展示气管及双侧肺尖的解剖关系。注意图像方位为顺时针旋转90度，上方为左侧，下方为右侧。"
+    },
+    {
+     "level": "aortic_arch",
+     "frame_index": 78,
+     "found": true,
+     "structures": [
+      {
+       "name": "主动脉弓",
+       "adjacent_to": [
+        "气管"
+       ],
+       "spatial_note": "位于气管的右侧及上方（患者前方及左侧），呈致密带状影",
+       "teaching_note": "肺窗上主动脉弓表现为纵隔旁的致密影，其轮廓有助于评估纵隔病变。"
+      },
+      {
+       "name": "气管",
+       "adjacent_to": [
+        "主动脉弓"
+       ],
+       "spatial_note": "位于主动脉弓的左下方（患者右后方）",
+       "teaching_note": "气管在此层面受主动脉弓轻微推挤，需注意管腔是否受压狭窄。"
+      }
+     ],
+     "slice_summary": "该层面为主动脉弓层，可见主动脉弓跨过纵隔，气管受压偏向右后方。肺窗上主要观察双上肺野及纵隔轮廓。"
+    },
+    {
+     "level": "ap_window",
+     "frame_index": 68,
+     "found": true,
+     "structures": [
+      {
+       "name": "气管",
+       "adjacent_to": [
+        "主肺动脉窗"
+       ],
+       "spatial_note": "位于图像中左侧（患者后方），形态略呈横椭圆形",
+       "teaching_note": "气管即将分叉，是寻找主肺动脉窗的重要参考。"
+      },
+      {
+       "name": "主肺动脉窗",
+       "adjacent_to": [
+        "气管"
+       ],
+       "spatial_note": "位于气管的右上方（患者左前方），升降主动脉之间的间隙",
+       "teaching_note": "此区域是淋巴结肿大的常见部位，需结合纵隔窗仔细观察。"
+      }
+     ],
+     "slice_summary": "该层面为主肺动脉窗层，位于主动脉弓下方、气管分叉上方，是观察纵隔淋巴结及双肺上叶的重要层面。"
+    },
+    {
+     "level": "carina",
+     "frame_index": 60,
+     "found": true,
+     "structures": [
+      {
+       "name": "气管隆突",
+       "adjacent_to": [
+        "右主支气管",
+        "左主支气管"
+       ],
+       "spatial_note": "位于图像中央偏左（患者后方），气管在此分叉",
+       "teaching_note": "气管分叉处是重要的解剖定位标志，隆突下淋巴结肿大常在此观察。"
+      },
+      {
+       "name": "右主支气管",
+       "adjacent_to": [
+        "气管隆突"
+       ],
+       "spatial_note": "位于隆突下方（患者右侧），走向较陡直",
+       "teaching_note": "右主支气管较粗短，异物易坠入，需注意管腔通畅情况。"
+      },
+      {
+       "name": "左主支气管",
+       "adjacent_to": [
+        "气管隆突"
+       ],
+       "spatial_note": "位于隆突上方（患者左侧），走向较平缓",
+       "teaching_note": "左主支气管夹角较大，下方毗邻左心房。"
+      }
+     ],
+     "slice_summary": "该层面为气管隆突层，气管在此分叉为左右主支气管，是胸部CT最重要的解剖定位标志之一。"
+    },
+    {
+     "level": "hilum",
+     "frame_index": 55,
+     "found": true,
+     "structures": [
+      {
+       "name": "右主支气管",
+       "adjacent_to": [
+        "右肺门"
+       ],
+       "spatial_note": "位于图像下方（患者右侧），向右肺门延伸",
+       "teaching_note": "观察支气管管腔是否通畅，管壁有无增厚。"
+      },
+      {
+       "name": "左主支气管",
+       "adjacent_to": [
+        "左肺门"
+       ],
+       "spatial_note": "位于图像上方（患者左侧），向左肺门延伸",
+       "teaching_note": "同右主支气管，注意追踪其分支走向。"
+      },
+      {
+       "name": "右肺门",
+       "adjacent_to": [
+        "右主支气管"
+       ],
+       "spatial_note": "位于右主支气管前方（图像右下方），包含血管及支气管分支",
+       "teaching_note": "肺窗上重点观察肺门区支气管与血管的解剖关系。"
+      },
+      {
+       "name": "左肺门",
+       "adjacent_to": [
+        "左主支气管"
+       ],
+       "spatial_note": "位于左主支气管前方（图像右上方），包含血管及支气管分支",
+       "teaching_note": "左肺门位置通常略高于右肺门，需注意双侧对比。"
+      }
+     ],
+     "slice_summary": "该层面为肺门层，展示左右主支气管进入肺门及肺血管分支的形态，重点观察支气管管腔及肺门结构。"
+    }
+   ],
+   "video_summary": "本视频为胸部CT轴位滚屏（肺窗），从足侧向头侧播放。需要特别注意的是，图像未旋转至标准阅片位，而是保持原始扫描阵列方位（顺时针旋转90度），即图像上方为患者左侧，下方为右侧，左侧为后方，右侧为前方。视频完整展示了从下肺底到胸廓入口的连续解剖结构，适合用于学习肺部支气管树、肺门及纵隔轮廓的连续空间变化。"
+  }
+ },
+ "levels": [
+  {
+   "level": "thoracic_inlet",
+   "anchor": "thoracic_inlet",
+   "found": true,
+   "frame_index": 95,
+   "z_ref": 97,
+   "frame_error": -2,
+   "slice_summary": "该层面为胸廓入口层，主要展示气管及双侧肺尖的解剖关系。注意图像方位为顺时针旋转90度，上方为左侧，下方为右侧。",
+   "n_structures": 3,
+   "adjacency_eval": [
+    {
+     "pair_raw": [
+      "气管",
+      "左肺尖"
+     ],
+     "resolved": [
+      "trachea",
+      "lung_upper_lobe_left"
+     ],
+     "n_combos_checked": 2,
+     "touching_3d": false,
+     "touching_2d_ref_slice": false
+    },
+    {
+     "pair_raw": [
+      "气管",
+      "右肺尖"
+     ],
+     "resolved": [
+      "trachea",
+      "lung_upper_lobe_right"
+     ],
+     "n_combos_checked": 3,
+     "touching_3d": true,
+     "touching_2d_ref_slice": false
+    },
+    {
+     "pair_raw": [
+      "左肺尖",
+      "气管"
+     ],
+     "resolved": [
+      "lung_upper_lobe_left",
+      "trachea"
+     ],
+     "n_combos_checked": 2,
+     "touching_3d": false,
+     "touching_2d_ref_slice": false
+    },
+    {
+     "pair_raw": [
+      "右肺尖",
+      "气管"
+     ],
+     "resolved": [
+      "lung_upper_lobe_right",
+      "trachea"
+     ],
+     "n_combos_checked": 3,
+     "touching_3d": true,
+     "touching_2d_ref_slice": false
+    }
+   ],
+   "adjacency_unverifiable": []
+  },
+  {
+   "level": "aortic_arch",
+   "anchor": "aortic_arch",
+   "found": true,
+   "frame_index": 78,
+   "z_ref": 91,
+   "frame_error": -13,
+   "slice_summary": "该层面为主动脉弓层，可见主动脉弓跨过纵隔，气管受压偏向右后方。肺窗上主要观察双上肺野及纵隔轮廓。",
+   "n_structures": 2,
+   "adjacency_eval": [
+    {
+     "pair_raw": [
+      "主动脉弓",
+      "气管"
+     ],
+     "resolved": [
+      "aorta",
+      "trachea"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false,
+     "touching_2d_ref_slice": null
+    },
+    {
+     "pair_raw": [
+      "气管",
+      "主动脉弓"
+     ],
+     "resolved": [
+      "trachea",
+      "aorta"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false,
+     "touching_2d_ref_slice": null
+    }
+   ],
+   "adjacency_unverifiable": []
+  },
+  {
+   "level": "ap_window",
+   "anchor": "ap_window",
+   "found": true,
+   "frame_index": 68,
+   "z_ref": 79,
+   "frame_error": -11,
+   "slice_summary": "该层面为主肺动脉窗层，位于主动脉弓下方、气管分叉上方，是观察纵隔淋巴结及双肺上叶的重要层面。",
+   "n_structures": 2,
+   "adjacency_eval": [
+    {
+     "pair_raw": [
+      "气管",
+      "主肺动脉窗"
+     ],
+     "resolved": [
+      "trachea",
+      "pulmonary_artery"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true,
+     "touching_2d_ref_slice": false
+    },
+    {
+     "pair_raw": [
+      "主肺动脉窗",
+      "气管"
+     ],
+     "resolved": [
+      "pulmonary_artery",
+      "trachea"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true,
+     "touching_2d_ref_slice": false
+    }
+   ],
+   "adjacency_unverifiable": []
+  },
+  {
+   "level": "carina",
+   "anchor": "carina",
+   "found": true,
+   "frame_index": 60,
+   "z_ref": 67,
+   "frame_error": -7,
+   "slice_summary": "该层面为气管隆突层，气管在此分叉为左右主支气管，是胸部CT最重要的解剖定位标志之一。",
+   "n_structures": 3,
+   "adjacency_eval": [
+    {
+     "pair_raw": [
+      "气管隆突",
+      "右主支气管"
+     ],
+     "resolved": [
+      "trachea",
+      "bronchi"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true,
+     "touching_2d_ref_slice": false
+    },
+    {
+     "pair_raw": [
+      "气管隆突",
+      "左主支气管"
+     ],
+     "resolved": [
+      "trachea",
+      "bronchi"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true,
+     "touching_2d_ref_slice": false
+    },
+    {
+     "pair_raw": [
+      "右主支气管",
+      "气管隆突"
+     ],
+     "resolved": [
+      "bronchi",
+      "trachea"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true,
+     "touching_2d_ref_slice": false
+    },
+    {
+     "pair_raw": [
+      "左主支气管",
+      "气管隆突"
+     ],
+     "resolved": [
+      "bronchi",
+      "trachea"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true,
+     "touching_2d_ref_slice": false
+    }
+   ],
+   "adjacency_unverifiable": []
+  },
+  {
+   "level": "hilum",
+   "anchor": "hilum_heart",
+   "found": true,
+   "frame_index": 55,
+   "z_ref": 43,
+   "frame_error": 12,
+   "slice_summary": "该层面为肺门层，展示左右主支气管进入肺门及肺血管分支的形态，重点观察支气管管腔及肺门结构。",
+   "n_structures": 4,
+   "adjacency_eval": [
+    {
+     "pair_raw": [
+      "右主支气管",
+      "右肺门"
+     ],
+     "resolved": [
+      "bronchi",
+      "lung_upper_lobe_right"
+     ],
+     "n_combos_checked": 3,
+     "touching_3d": true,
+     "touching_2d_ref_slice": null
+    },
+    {
+     "pair_raw": [
+      "左主支气管",
+      "左肺门"
+     ],
+     "resolved": [
+      "bronchi",
+      "lung_upper_lobe_left"
+     ],
+     "n_combos_checked": 2,
+     "touching_3d": true,
+     "touching_2d_ref_slice": null
+    },
+    {
+     "pair_raw": [
+      "右肺门",
+      "右主支气管"
+     ],
+     "resolved": [
+      "lung_upper_lobe_right",
+      "bronchi"
+     ],
+     "n_combos_checked": 3,
+     "touching_3d": true,
+     "touching_2d_ref_slice": null
+    },
+    {
+     "pair_raw": [
+      "左肺门",
+      "左主支气管"
+     ],
+     "resolved": [
+      "lung_upper_lobe_left",
+      "bronchi"
+     ],
+     "n_combos_checked": 2,
+     "touching_3d": true,
+     "touching_2d_ref_slice": null
+    }
+   ],
+   "adjacency_unverifiable": []
+  }
+ ],
+ "video_summary": "本视频为胸部CT轴位滚屏（肺窗），从足侧向头侧播放。需要特别注意的是，图像未旋转至标准阅片位，而是保持原始扫描阵列方位（顺时针旋转90度），即图像上方为患者左侧，下方为右侧，左侧为后方，右侧为前方。视频完整展示了从下肺底到胸廓入口的连续解剖结构，适合用于学习肺部支气管树、肺门及纵隔轮廓的连续空间变化。"
+}

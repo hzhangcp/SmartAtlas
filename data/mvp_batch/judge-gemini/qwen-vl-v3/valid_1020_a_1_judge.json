@@ -1,0 +1,134 @@
+{
+ "case": "valid_1020_a_1",
+ "slices": [
+  {
+   "slice": 100,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1524,
+      "completion_tokens": 222,
+      "total_tokens": 2951
+     },
+     "timestamp": "2026-10-02T16:06:27+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重解剖常识错误：左颈总动脉的teaching_note中称其'起自头臂干'，而右颈总动脉称其'直接起自主动脉弓'，完全颠倒了左右颈总动脉的正常解剖起源（正常为左颈总动脉起自主动脉弓，右颈总动脉起自头臂干）。",
+      "方位描述错误：vertebrae（脊柱/椎体）的spatial_note中称其'位于图像左侧中后部'，正常解剖中椎体应位于中线。",
+      "毗邻描述不准确：trachea（气管）的spatial_note中称其'紧邻食管左侧'，实际上气管应位于食管的正前方或右前方（食管常位于气管左后方）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 87,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3214,
+      "completion_tokens": 243,
+      "total_tokens": 5596
+     },
+     "timestamp": "2026-10-02T16:06:47+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "气管与食管的左右毗邻关系描述错误：气管应位于食管的前方偏右侧，而输出中描述气管“紧邻食管左侧”。",
+      "左肺上叶与左锁骨下动脉的内外关系描述错误：左锁骨下动脉应位于左肺上叶的内侧，而输出中描述为“外下方与左锁骨下动脉相邻”。",
+      "影像学模态术语混淆：在脊髓的教学提示中，将CT上的低密度脑脊液错误描述为MRI术语“高信号”。",
+      "左锁骨下动脉的前方毗邻描述不符合该层面解剖：在主动脉弓/纵隔层面，左锁骨下动脉前方应为左颈总动脉或左头臂静脉等结构，距离锁骨下肌较远，描述“前方为锁骨下肌区域”不妥。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 80,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2312,
+      "completion_tokens": 236,
+      "total_tokens": 3984
+     },
+     "timestamp": "2026-10-02T16:07:02+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "解剖学常识错误：在主动脉弓水平，右肺下叶显示的应为背段（上段），而非教学提示中提到的“基底段”（基底段位置更低）。",
+      "解剖学常识错误：左肺上叶在主动脉弓水平主要显示尖后段和前段，舌段位置较低（靠近心脏），不应在此层面作为主要识别标志。",
+      "影像学征象错误：主动脉教学提示中提到的“牛眼征”并非主动脉瘤的典型征象（常用于描述肝转移瘤等），主动脉瘤主要表现为管径异常扩张。",
+      "解剖描述不准确：在椎体（vertebrae）的空间描述中称其“构成椎管后壁”不准确，椎体主要构成椎管的前壁，椎弓（椎板等）才构成椎管的后壁。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 74,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2645,
+      "completion_tokens": 274,
+      "total_tokens": 4989
+     },
+     "timestamp": "2026-10-02T16:07:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：横断面不可能同时显示主动脉弓（问号形）、心脏（右心室流出道）和肺动脉干。主动脉弓位于上纵隔，而心脏和肺动脉干位于中下纵隔，跨越了多个解剖层面。",
+      "气管与支气管的层级矛盾：在主动脉弓水平仅有气管，气管分叉（隆突）位于主动脉弓下方，不可能在同一横断面同时观察到完整的气管和左肺门区的支气管。",
+      "结构命名与形态描述矛盾：将aorta描述为“主动脉弓起始部，典型问号形走行”，又将ascending_aorta描述为“升主动脉起始段...呈圆形高密度影”，在同一横断面中两者不可能同时呈现此种形态并紧密相邻。",
+      "空间位置描述错误：气管的spatial_note称“前方为升主动脉与肺动脉干”，实际上肺动脉干位于气管分叉（隆突）下方，不在气管前方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 51,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2817,
+      "completion_tokens": 257,
+      "total_tokens": 5564
+     },
+     "timestamp": "2026-10-02T16:07:45+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "严重解剖常识错误：描述椎骨（vertebrae）“位于图像最左侧”，实际上椎骨应位于人体中线偏后位置。",
+      "概念与逻辑错误：描述心脏（heart）“被左心房、左心室、右心房、右心室包围”，心房和心室是心脏的内部组成部分，而非在外部包围心脏。",
+      "解剖方位错误与前后矛盾：空间描述中称左心室（ventricle_left）“位于心脏左前部”，实际上左心室位于左后方，右心室位于前部；且其教学提示中又正确指出左心室“居后内侧”，导致同一结构的描述前后矛盾。",
+      "毗邻关系遗漏：下腔静脉（inferior_vena_cava）的 `adjacent_to` 列表中遗漏了给定的几何事实“右心房（atrium_right）”（尽管在文本描述中提到了）。"
+     ]
+    }
+   }
+  }
+ ]
+}

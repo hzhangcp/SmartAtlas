@@ -1,0 +1,127 @@
+{
+ "case": "valid_1002_a_1",
+ "slices": [
+  {
+   "slice": 114,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2324,
+      "completion_tokens": 255,
+      "total_tokens": 4639
+     },
+     "timestamp": "2026-10-02T15:19:41+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "解剖常识错误：左肺上叶的教学提示中称其“位于前上纵隔左侧”，肺属于胸腔结构，不属于纵隔。",
+      "解剖常识冲突与误导：正常情况下甲状腺不与升主动脉直接接触，右锁骨下动脉通常起自头臂干而不与主动脉直接接触。几何事实中出现这些接触可能是由于病变（如胸骨后甲状腺肿）、解剖变异（如迷走右锁骨下动脉）或算法分割错误。教学提示未对此进行辨析，而是将其作为常规解剖关系进行描述，容易误导住院医师。",
+      "教学提示不妥：脊髓的教学提示中提到“避免将椎管内结构误为椎间盘”，椎间盘位于椎体之间，虽然突出的椎间盘可突入椎管，但通常不会将正常的椎管内结构误认为椎间盘，该提示缺乏实际临床指导意义。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 101,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2839,
+      "completion_tokens": 293,
+      "total_tokens": 7401
+     },
+     "timestamp": "2026-10-02T15:20:19+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "头臂干（brachiocephalic_trunk）的空间描述存在解剖学常识错误：描述其“与升主动脉起始部直接相贴”严重违背解剖学常识，头臂干发自主动脉弓，而升主动脉起始部位于主动脉根部（主动脉瓣水平），两者在轴位上相差较远；此外，描述其位于“升主动脉前方”也不符合常规解剖关系。",
+      "升主动脉（ascending_aorta）的空间描述中称其与头臂干及左颈总动脉“均直接相贴”，实际上这两根血管是主动脉弓的分支，与升主动脉本身并不直接相邻（除非在主动脉弓移行处，但此处表述容易引起误解）。",
+      "右头臂静脉（brachiocephalic_vein_right）描述为位于上腔静脉“后上”，实际上右头臂静脉垂直下行与左头臂静脉汇合形成上腔静脉，通常位于前纵隔的同一冠状面上或略偏前外侧，称其位于上腔静脉“后方”不够准确。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 98,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2664,
+      "completion_tokens": 36,
+      "total_tokens": 4620
+     },
+     "timestamp": "2026-10-02T15:20:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2579,
+      "completion_tokens": 284,
+      "total_tokens": 5504
+     },
+     "timestamp": "2026-10-02T15:21:02+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的切面识别错误：将明显的横断面（轴位）CT错误地描述为“矢状位”。在同一个矢状面上不可能同时出现左肺、右肺、上腔静脉等跨越左右中线的结构。",
+      "教学要点严重错位：大量结构（如左肺上叶、气管、支气管、主动脉、胸椎等）的教学要点都在描述“矢状位”下的影像特征，与当前横断面数据完全脱节，会严重误导住院医师。",
+      "空间描述不当：直接输出未经解释的二维像素坐标（如“中心坐标(181.5, 99.0)”），且部分描述如气管“下方延续为支气管(211.5)”仅提供单个数值，缺乏可读性和实际临床意义。",
+      "方位描述无中生有：在仅有二维横断面坐标的情况下，强行得出“偏上”、“向下延伸”等垂直方向（Z轴）的结论，如主动脉“位于食管后方偏上”，属于脱离当前层面数据的臆测。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 61,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2314,
+      "completion_tokens": 231,
+      "total_tokens": 4937
+     },
+     "timestamp": "2026-10-02T15:21:25+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "严重的影像解剖常识错误：在CT轴位图像中，图像的二维坐标“上/下”代表患者的“前/后”（腹背侧），而非“头/足侧”。描述中将左肺上叶称为“最靠头侧”，完全违背了轴位图的阅片常识。",
+      "方位描述与解剖常识矛盾：右肺中叶本应位于前侧（图像上方），却被描述为位于“图像右下部”且“最靠下”；左肺下叶本应位于后侧，却被描述为“图像左上部”。",
+      "图像左右与解剖左右混淆：未考虑标准CT图像“图像左侧为患者右侧，图像右侧为患者左侧”的惯例，直接按图像直观的左右进行描述，导致整体空间关系解释混乱。"
+     ]
+    }
+   }
+  }
+ ]
+}

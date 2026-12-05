@@ -1,0 +1,127 @@
+{
+ "case": "valid_1011_a_1",
+ "slices": [
+  {
+   "slice": 58,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1157,
+      "completion_tokens": 223,
+      "total_tokens": 3110
+     },
+     "timestamp": "2026-10-02T15:27:19+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "层面定性严重错误：摘要中将其定义为“正中矢状面”，但本层却显示了“右侧颈总动脉”这一明显的偏侧结构，自相矛盾。",
+      "解剖方位描述错误且前后矛盾：在心脏的 spatial_note 中称心脏为纵隔内“最偏后的结构”（实际上心脏位于椎体前方），而在 teaching_note 中又称“心脏位于气管前下方”，存在明显的逻辑矛盾与解剖学常识错误。",
+      "空间坐标解读生硬：将二维像素坐标直接生硬地翻译为“下后方”等三维方位（如描述右颈总动脉在甲状腺下后方），在未明确切面方向（轴位、冠位或矢状位）的情况下，这种基于坐标的方位推断极易误导读者。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 49,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2509,
+      "completion_tokens": 144,
+      "total_tokens": 4285
+     },
+     "timestamp": "2026-10-02T15:27:34+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "左肺下叶的空间描述中称其较左上叶“略偏前（y较大）”，解剖学上肺下叶应位于上叶的后方，存在解剖常识错误。",
+      "升主动脉的教学提示中表述“升主动脉在主动脉弓平面发出头臂干、左颈总和左锁骨下动脉”，实际上这三大分支发自主动脉弓，而非升主动脉，属于明显的解剖学错误。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 46,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2446,
+      "completion_tokens": 238,
+      "total_tokens": 12113
+     },
+     "timestamp": "2026-10-02T15:28:48+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "像素坐标的相对方位描述存在明显的自相矛盾。在描述气管与食管、心脏与主动脉等结构时，系统默认 x 坐标变大为“右”、y 坐标变大为“下”（例如气管 x=207.3, y=182.8 被描述为位于食管 x=194.5, y=167.9 的“右下方”）；但在描述脊髓与椎体时，该规则被完全颠倒，脊髓（x=196.7, y=113.7）相对椎体（x=195.7, y=118.3）按同等逻辑本应为“右上方”，文本却错误描述为“左侧稍下方”，椎体相对脊髓的描述也同样反转。这属于对给定几何事实的解析与表述错误。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 44,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2408,
+      "completion_tokens": 226,
+      "total_tokens": 4750
+     },
+     "timestamp": "2026-10-02T15:29:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "上腔静脉的 spatial_note 描述其“在升主动脉右后方”，但根据坐标数据（上腔静脉 x=214.0，升主动脉 x=210.8，x 增大偏前），上腔静脉中心应在升主动脉的右前方，描述与坐标事实矛盾。",
+      "肺动脉干的 spatial_note 描述其相对升主动脉“更靠患者左前”，但根据坐标数据（肺动脉干 x=209.3，升主动脉 x=210.8），肺动脉干中心应更靠后，描述与坐标事实矛盾。",
+      "升主动脉的 spatial_note 描述其相对肺动脉干“更靠患者右后”，但根据坐标数据其 x 值更大，应更靠前，描述与坐标事实矛盾。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2613,
+      "completion_tokens": 221,
+      "total_tokens": 5129
+     },
+     "timestamp": "2026-10-02T15:29:30+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间方位描述（如“图像左下方”、“图像右侧”）是基于像素坐标的机械翻译，未转换为标准的解剖学方位（如前、后、左、右），不符合临床阅片习惯。",
+      "心脏（heart）与四个心腔（左/右心房、左/右心室）在解剖上是包含与被包含的关系，将其描述为“相邻”并强行描述相对方位（如“左室位于其上方”），不符合解剖学逻辑。",
+      "主动脉（aorta）与升主动脉（ascending_aorta）在四腔心层面通常不相邻（降主动脉在后，升主动脉在前）。描述两者相邻且中心极近，说明标签可能存在重叠或包含关系，但描述中未作澄清，容易引起误解。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "case": "valid_1006_b_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 43,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1721,
+      "completion_tokens": 306,
+      "total_tokens": 3053
+     },
+     "timestamp": "2026-09-21T23:03:47+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "解剖常识严重错误：脊髓位于椎管内，被椎骨包绕，而不是‘位于椎骨的前方’。",
+      "解剖常识严重错误：食管通常位于降主动脉的右前方或前方，而不是‘位于主动脉的后方’。",
+      "概念逻辑错误：心房和心室是心脏的组成部分，描述心脏‘位于左右心房之间，接触左右心室’违背了解剖学整体与部分的关系。",
+      "解剖方位不准确：右心室通常位于心脏的最前方（胸骨后方），而不是‘右下方’；肺静脉通常位于肺门及心房相连处，描述其位于右下肺叶‘后方’不准确。",
+      "表述生硬且不符合医学习惯：大量使用‘距离下叶接触’、‘距离约1个体素’等机器生成的生硬表达，缺乏临床影像学描述的专业性。",
+      "教学提示（teaching_note）毫无价值：所有结构的教学提示均为‘...对于...至关重要/是基础’等空泛的套话，完全没有提供有助于住院医师在CT上辨认该结构的影像学特征或具体解剖标志。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 68,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1752,
+      "completion_tokens": 255,
+      "total_tokens": 3020
+     },
+     "timestamp": "2026-09-21T23:03:32+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "脊髓的空间位置描述错误：描述为'位于椎骨的前方'违背解剖常识，脊髓应位于椎管内（即椎体后方，被椎骨包绕）。",
+      "教学提示（teaching_note）高度模板化且缺乏实质信息量，例如'XX的识别可通过其与YY的直接接触来确认'，未能提供形态、密度或关键解剖标志等对住院医师有用的辨认要点。",
+      "大血管命名与描述不够精确：同时出现'aorta'（主动脉）和'ascending_aorta'（升主动脉），未明确区分aorta具体指代降主动脉还是主动脉弓，且'主动脉位于心脏上方'的表述过于笼统。",
+      "上腔静脉的定位描述'位于右上肺叶的上方'不够准确且缺乏纵隔内参考，在该层面通常应描述其与升主动脉、气管等纵隔核心结构的毗邻关系。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 73,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1480,
+      "completion_tokens": 232,
+      "total_tokens": 2898
+     },
+     "timestamp": "2026-09-21T23:03:19+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 1,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "几乎所有结构的 spatial_note 存在“位于[自身]的[方位]”的严重逻辑错误（如“气管位于气管的前方”、“主动脉位于主动脉的下方”），文本生成存在严重缺陷。",
+      "teaching_note 均为“通过与某某的相对位置/直接接触来确认”的无效模板废话，缺乏形态、密度、具体解剖标志等实质性影像学特征。",
+      "距离描述使用“个体素”（如“约10.6个体素”），不符合临床和解剖学常规表述，应转换为实际物理距离（如毫米）或使用解剖学毗邻词汇。",
+      "连续结构（如主动脉与升主动脉）的毗邻被生硬地描述为“直接接触”，违背解剖学常识，应描述为延续关系或同一层面的相对位置。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 78,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1814,
+      "completion_tokens": 277,
+      "total_tokens": 3468
+     },
+     "timestamp": "2026-09-21T23:03:04+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "气管的空间描述存在逻辑错误：'位于气管的前方'，应为位于食管前方。",
+      "脊髓的空间描述存在严重解剖常识错误：'位于脊椎的前方'，脊髓实际上位于椎管内。",
+      "脊椎的空间描述不准确：'位于脊髓的后方'，椎骨实际上是包绕脊髓的。",
+      "解剖学术语不规范：'ascending_aorta'应翻译为'升主动脉'，而非'上升主动脉'。",
+      "升主动脉的空间描述错误：'位于主动脉的上方'，升主动脉应位于主动脉弓的近端（下方/右前方）。",
+      "空间描述中大量使用'距离约X.X体素'，不符合临床影像解剖学表达习惯，对医生毫无参考价值。",
+      "教学提示（teaching_note）过于模板化和笼统（如'通过其与XX的相对位置来确认'），缺乏具体的影像学特征（如形态、密度、具体方位等），教学价值极低。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 91,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1177,
+      "completion_tokens": 183,
+      "total_tokens": 2397
+     },
+     "timestamp": "2026-09-21T23:02:49+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：描述'升主动脉位于甲状腺的上方'且与甲状腺毗邻是完全错误的。升主动脉位于胸腔中纵隔，远在颈部甲状腺的下方。",
+      "教学提示过于笼统，缺乏实际的影像学辨认要点，例如多次使用'识别时注意其位置和走向'、'识别时注意其形态和排列'等无效表述。",
+      "结构遗漏：作为颈部及上胸部层面，提及了左侧颈总动脉，但遗漏了右侧颈总动脉以及双侧颈内静脉等重要结构。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,844 @@
+{
+  "experiment": "Independent-holdout displayed-slice versus whole-volume self-audit",
+  "no_api_calls": true,
+  "raw_outputs_modified": false,
+  "n_patients": 50,
+  "definition": "Each raw unordered adjacency claim counted once; 2D against the actual displayed TS-slice fact list, 3D against one-voxel whole-volume TS contact.",
+  "delivery_behavior": "Violations are flagged rather than removed; structured adjacency fields remain in the delivered JSON. Free-text spatial_note, teaching_note, and slice_summary are not automatically verified.",
+  "total_counts": {
+    "raw_claims": 1637,
+    "unresolved_claims": 0,
+    "touching_2d_displayed": 1424,
+    "decidable_3d": 1637,
+    "touching_3d": 1577,
+    "pass_3d_fail_2d": 153
+  },
+  "rates": {
+    "2d_pass_per_raw": 0.8698839340256567,
+    "3d_pass_per_raw": 0.9633475870494808,
+    "pass3d_fail2d_per_raw": 0.09346365302382406,
+    "pass3d_fail2d_per_3d_pass": 0.09701965757767914
+  },
+  "patient_cluster_ci95": {
+    "2d_pass_per_raw": [
+      0.853448275862069,
+      0.885226603884638
+    ],
+    "3d_pass_per_raw": [
+      0.9551680588630841,
+      0.971326547338054
+    ],
+    "pass3d_fail2d_per_raw": [
+      0.0811965811965812,
+      0.10665990736290008
+    ],
+    "pass3d_fail2d_per_3d_pass": [
+      0.08426270136307311,
+      0.11089631788260272
+    ]
+  },
+  "per_patient_counts": {
+    "valid_1286_a_1": {
+      "raw_claims": 30,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 25,
+      "decidable_3d": 30,
+      "touching_3d": 28,
+      "pass_3d_fail_2d": 3
+    },
+    "valid_1290_a_1": {
+      "raw_claims": 19,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 18,
+      "decidable_3d": 19,
+      "touching_3d": 18,
+      "pass_3d_fail_2d": 0
+    },
+    "valid_1303_a_1": {
+      "raw_claims": 33,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 27,
+      "decidable_3d": 33,
+      "touching_3d": 31,
+      "pass_3d_fail_2d": 4
+    },
+    "valid_132_a_1": {
+      "raw_claims": 33,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 32,
+      "decidable_3d": 33,
+      "touching_3d": 33,
+      "pass_3d_fail_2d": 1
+    },
+    "valid_138_a_1": {
+      "raw_claims": 32,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 28,
+      "decidable_3d": 32,
+      "touching_3d": 30,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_17_a_1": {
+      "raw_claims": 29,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 25,
+      "decidable_3d": 29,
+      "touching_3d": 28,
+      "pass_3d_fail_2d": 3
+    },
+    "valid_207_a_1": {
+      "raw_claims": 34,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 27,
+      "decidable_3d": 34,
+      "touching_3d": 32,
+      "pass_3d_fail_2d": 5
+    },
+    "valid_22_a_1": {
+      "raw_claims": 31,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 26,
+      "decidable_3d": 31,
+      "touching_3d": 28,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_235_a_1": {
+      "raw_claims": 39,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 34,
+      "decidable_3d": 39,
+      "touching_3d": 36,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_263_b_1": {
+      "raw_claims": 26,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 19,
+      "decidable_3d": 26,
+      "touching_3d": 25,
+      "pass_3d_fail_2d": 6
+    },
+    "valid_310_a_1": {
+      "raw_claims": 25,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 22,
+      "decidable_3d": 25,
+      "touching_3d": 23,
+      "pass_3d_fail_2d": 1
+    },
+    "valid_386_a_1": {
+      "raw_claims": 32,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 30,
+      "decidable_3d": 32,
+      "touching_3d": 32,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_394_a_1": {
+      "raw_claims": 34,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 31,
+      "decidable_3d": 34,
+      "touching_3d": 33,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_424_a_1": {
+      "raw_claims": 37,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 34,
+      "decidable_3d": 37,
+      "touching_3d": 36,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_444_a_1": {
+      "raw_claims": 38,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 35,
+      "decidable_3d": 38,
+      "touching_3d": 37,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_45_a_1": {
+      "raw_claims": 40,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 33,
+      "decidable_3d": 40,
+      "touching_3d": 38,
+      "pass_3d_fail_2d": 5
+    },
+    "valid_464_a_1": {
+      "raw_claims": 44,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 41,
+      "decidable_3d": 44,
+      "touching_3d": 44,
+      "pass_3d_fail_2d": 3
+    },
+    "valid_466_a_1": {
+      "raw_claims": 40,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 36,
+      "decidable_3d": 40,
+      "touching_3d": 39,
+      "pass_3d_fail_2d": 3
+    },
+    "valid_470_a_1": {
+      "raw_claims": 33,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 28,
+      "decidable_3d": 33,
+      "touching_3d": 32,
+      "pass_3d_fail_2d": 4
+    },
+    "valid_473_a_1": {
+      "raw_claims": 31,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 26,
+      "decidable_3d": 31,
+      "touching_3d": 29,
+      "pass_3d_fail_2d": 3
+    },
+    "valid_512_a_1": {
+      "raw_claims": 34,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 31,
+      "decidable_3d": 34,
+      "touching_3d": 34,
+      "pass_3d_fail_2d": 3
+    },
+    "valid_522_a_1": {
+      "raw_claims": 32,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 26,
+      "decidable_3d": 32,
+      "touching_3d": 29,
+      "pass_3d_fail_2d": 3
+    },
+    "valid_531_b_1": {
+      "raw_claims": 28,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 22,
+      "decidable_3d": 28,
+      "touching_3d": 27,
+      "pass_3d_fail_2d": 5
+    },
+    "valid_558_a_1": {
+      "raw_claims": 30,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 27,
+      "decidable_3d": 30,
+      "touching_3d": 29,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_569_a_1": {
+      "raw_claims": 22,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 14,
+      "decidable_3d": 22,
+      "touching_3d": 20,
+      "pass_3d_fail_2d": 6
+    },
+    "valid_644_a_1": {
+      "raw_claims": 37,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 27,
+      "decidable_3d": 37,
+      "touching_3d": 34,
+      "pass_3d_fail_2d": 7
+    },
+    "valid_648_a_1": {
+      "raw_claims": 34,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 30,
+      "decidable_3d": 34,
+      "touching_3d": 32,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_686_a_1": {
+      "raw_claims": 31,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 27,
+      "decidable_3d": 31,
+      "touching_3d": 29,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_693_a_1": {
+      "raw_claims": 32,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 27,
+      "decidable_3d": 32,
+      "touching_3d": 31,
+      "pass_3d_fail_2d": 4
+    },
+    "valid_708_a_1": {
+      "raw_claims": 26,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 23,
+      "decidable_3d": 26,
+      "touching_3d": 24,
+      "pass_3d_fail_2d": 1
+    },
+    "valid_710_a_1": {
+      "raw_claims": 40,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 36,
+      "decidable_3d": 40,
+      "touching_3d": 39,
+      "pass_3d_fail_2d": 3
+    },
+    "valid_724_a_1": {
+      "raw_claims": 30,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 26,
+      "decidable_3d": 30,
+      "touching_3d": 30,
+      "pass_3d_fail_2d": 4
+    },
+    "valid_748_a_1": {
+      "raw_claims": 29,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 26,
+      "decidable_3d": 29,
+      "touching_3d": 29,
+      "pass_3d_fail_2d": 3
+    },
+    "valid_751_a_1": {
+      "raw_claims": 32,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 30,
+      "decidable_3d": 32,
+      "touching_3d": 32,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_764_a_1": {
+      "raw_claims": 32,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 28,
+      "decidable_3d": 32,
+      "touching_3d": 30,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_772_a_1": {
+      "raw_claims": 33,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 31,
+      "decidable_3d": 33,
+      "touching_3d": 33,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_774_b_1": {
+      "raw_claims": 27,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 22,
+      "decidable_3d": 27,
+      "touching_3d": 27,
+      "pass_3d_fail_2d": 5
+    },
+    "valid_79_a_1": {
+      "raw_claims": 34,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 26,
+      "decidable_3d": 34,
+      "touching_3d": 32,
+      "pass_3d_fail_2d": 6
+    },
+    "valid_814_a_1": {
+      "raw_claims": 37,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 33,
+      "decidable_3d": 37,
+      "touching_3d": 36,
+      "pass_3d_fail_2d": 3
+    },
+    "valid_823_a_1": {
+      "raw_claims": 33,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 29,
+      "decidable_3d": 33,
+      "touching_3d": 32,
+      "pass_3d_fail_2d": 3
+    },
+    "valid_826_a_1": {
+      "raw_claims": 34,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 28,
+      "decidable_3d": 34,
+      "touching_3d": 32,
+      "pass_3d_fail_2d": 4
+    },
+    "valid_830_c_1": {
+      "raw_claims": 37,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 34,
+      "decidable_3d": 37,
+      "touching_3d": 36,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_854_a_1": {
+      "raw_claims": 38,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 34,
+      "decidable_3d": 38,
+      "touching_3d": 38,
+      "pass_3d_fail_2d": 4
+    },
+    "valid_880_a_1": {
+      "raw_claims": 31,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 29,
+      "decidable_3d": 31,
+      "touching_3d": 30,
+      "pass_3d_fail_2d": 1
+    },
+    "valid_896_a_1": {
+      "raw_claims": 36,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 33,
+      "decidable_3d": 36,
+      "touching_3d": 36,
+      "pass_3d_fail_2d": 3
+    },
+    "valid_907_a_1": {
+      "raw_claims": 34,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 29,
+      "decidable_3d": 34,
+      "touching_3d": 33,
+      "pass_3d_fail_2d": 4
+    },
+    "valid_942_a_1": {
+      "raw_claims": 35,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 30,
+      "decidable_3d": 35,
+      "touching_3d": 35,
+      "pass_3d_fail_2d": 5
+    },
+    "valid_968_d_1": {
+      "raw_claims": 32,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 28,
+      "decidable_3d": 32,
+      "touching_3d": 31,
+      "pass_3d_fail_2d": 3
+    },
+    "valid_983_a_1": {
+      "raw_claims": 29,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 25,
+      "decidable_3d": 29,
+      "touching_3d": 27,
+      "pass_3d_fail_2d": 2
+    },
+    "valid_99_a_1": {
+      "raw_claims": 38,
+      "unresolved_claims": 0,
+      "touching_2d_displayed": 36,
+      "decidable_3d": 38,
+      "touching_3d": 38,
+      "pass_3d_fail_2d": 2
+    }
+  },
+  "representative_pass3d_fail2d": [
+    {
+      "case": "valid_1286_a_1",
+      "anchor": "thoracic_inlet",
+      "slice": 103,
+      "raw_pair": [
+        "common_carotid_right",
+        "thyroid"
+      ],
+      "resolved_candidates": [
+        [
+          "common_carotid_right",
+          "thyroid"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_1286_a_1",
+      "anchor": "thoracic_inlet",
+      "slice": 103,
+      "raw_pair": [
+        "lung_upper_lobe_left",
+        "subclavian_artery_left"
+      ],
+      "resolved_candidates": [
+        [
+          "lung_upper_lobe_left",
+          "subclavian_artery_left"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_1286_a_1",
+      "anchor": "ap_window",
+      "slice": 82,
+      "raw_pair": [
+        "esophagus",
+        "trachea"
+      ],
+      "resolved_candidates": [
+        [
+          "esophagus",
+          "trachea"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_1303_a_1",
+      "anchor": "thoracic_inlet",
+      "slice": 98,
+      "raw_pair": [
+        "lung_upper_lobe_right",
+        "subclavian_artery_right"
+      ],
+      "resolved_candidates": [
+        [
+          "lung_upper_lobe_right",
+          "subclavian_artery_right"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_1303_a_1",
+      "anchor": "thoracic_inlet",
+      "slice": 98,
+      "raw_pair": [
+        "common_carotid_left",
+        "thyroid"
+      ],
+      "resolved_candidates": [
+        [
+          "common_carotid_left",
+          "thyroid"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_1303_a_1",
+      "anchor": "thoracic_inlet",
+      "slice": 98,
+      "raw_pair": [
+        "common_carotid_right",
+        "thyroid"
+      ],
+      "resolved_candidates": [
+        [
+          "common_carotid_right",
+          "thyroid"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_1303_a_1",
+      "anchor": "thoracic_inlet",
+      "slice": 98,
+      "raw_pair": [
+        "common_carotid_left",
+        "subclavian_artery_left"
+      ],
+      "resolved_candidates": [
+        [
+          "common_carotid_left",
+          "subclavian_artery_left"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_132_a_1",
+      "anchor": "aortic_arch",
+      "slice": 51,
+      "raw_pair": [
+        "lung_upper_lobe_right",
+        "sternum"
+      ],
+      "resolved_candidates": [
+        [
+          "lung_upper_lobe_right",
+          "sternum"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_138_a_1",
+      "anchor": "thoracic_inlet",
+      "slice": 80,
+      "raw_pair": [
+        "esophagus",
+        "trachea"
+      ],
+      "resolved_candidates": [
+        [
+          "esophagus",
+          "trachea"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_138_a_1",
+      "anchor": "carina",
+      "slice": 57,
+      "raw_pair": [
+        "aorta",
+        "heart"
+      ],
+      "resolved_candidates": [
+        [
+          "aorta",
+          "heart"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_17_a_1",
+      "anchor": "thoracic_inlet",
+      "slice": 103,
+      "raw_pair": [
+        "lung_upper_lobe_right",
+        "subclavian_artery_right"
+      ],
+      "resolved_candidates": [
+        [
+          "lung_upper_lobe_right",
+          "subclavian_artery_right"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_17_a_1",
+      "anchor": "thoracic_inlet",
+      "slice": 103,
+      "raw_pair": [
+        "common_carotid_left",
+        "thyroid"
+      ],
+      "resolved_candidates": [
+        [
+          "common_carotid_left",
+          "thyroid"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_17_a_1",
+      "anchor": "carina",
+      "slice": 72,
+      "raw_pair": [
+        "heart",
+        "lung_upper_lobe_left"
+      ],
+      "resolved_candidates": [
+        [
+          "heart",
+          "lung_upper_lobe_left"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_207_a_1",
+      "anchor": "thoracic_inlet",
+      "slice": 53,
+      "raw_pair": [
+        "common_carotid_left",
+        "thyroid"
+      ],
+      "resolved_candidates": [
+        [
+          "common_carotid_left",
+          "thyroid"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_207_a_1",
+      "anchor": "ap_window",
+      "slice": 43,
+      "raw_pair": [
+        "esophagus",
+        "heart"
+      ],
+      "resolved_candidates": [
+        [
+          "esophagus",
+          "heart"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_207_a_1",
+      "anchor": "ap_window",
+      "slice": 43,
+      "raw_pair": [
+        "esophagus",
+        "trachea"
+      ],
+      "resolved_candidates": [
+        [
+          "esophagus",
+          "trachea"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_207_a_1",
+      "anchor": "carina",
+      "slice": 40,
+      "raw_pair": [
+        "esophagus",
+        "trachea"
+      ],
+      "resolved_candidates": [
+        [
+          "esophagus",
+          "trachea"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_207_a_1",
+      "anchor": "carina",
+      "slice": 40,
+      "raw_pair": [
+        "aorta",
+        "heart"
+      ],
+      "resolved_candidates": [
+        [
+          "aorta",
+          "heart"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_22_a_1",
+      "anchor": "thoracic_inlet",
+      "slice": 55,
+      "raw_pair": [
+        "esophagus",
+        "trachea"
+      ],
+      "resolved_candidates": [
+        [
+          "esophagus",
+          "trachea"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    },
+    {
+      "case": "valid_22_a_1",
+      "anchor": "aortic_arch",
+      "slice": 48,
+      "raw_pair": [
+        "esophagus",
+        "trachea"
+      ],
+      "resolved_candidates": [
+        [
+          "esophagus",
+          "trachea"
+        ]
+      ],
+      "resolved": true,
+      "touching_2d_displayed": false,
+      "decidable_3d": true,
+      "touching_3d": true,
+      "pass_3d_fail_2d": true
+    }
+  ]
+}

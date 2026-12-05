@@ -1,0 +1,137 @@
+{
+ "case": "valid_1008_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 39,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2188,
+      "completion_tokens": 246,
+      "total_tokens": 3976
+     },
+     "timestamp": "2026-09-21T23:04:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "毗邻关系遗漏：给定几何事实中明确指出了左心房与右心房（atrium_left, atrium_right）、右心房与右心室（atrium_right, ventricle_right）的毗邻关系，但在输出的左心房和右心房的 adjacent_to 列表中未完整体现。",
+      "教学提示过于笼统（套话连篇）：几乎所有结构的 teaching_note 都采用了“...的解剖位置对于...至关重要”的模板化表述，缺乏针对该具体层面影像特征的实质性教学要点，对住院医师实际阅片辨认结构的帮助非常有限。",
+      "空间描述生硬且无意义：spatial_note 中直接输出了机器生成的中心坐标（如“中心坐标为(206.7, 97.2)”），这种绝对坐标对人类读者（尤其是医学教学）毫无参考价值，应转化为具体的解剖方位描述。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 61,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1823,
+      "completion_tokens": 242,
+      "total_tokens": 3347
+     },
+     "timestamp": "2026-09-21T23:03:52+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "空间描述存在严重的同义反复，如描述左肺上叶时称“位于左肺上叶”，描述气管时称“位于气管”，表述极不自然且缺乏专业性。",
+      "描述中直接暴露了底层算法的原始数据（如“距离约0体素”、“距离约1体素”），完全不符合医学影像解剖图谱的表达规范。",
+      "教学要点高度模板化、笼统且缺乏信息量（如反复使用“识别可通过其管状结构及相对位置”），对住院医师辨认结构毫无实质性帮助。",
+      "毗邻关系存在单向遗漏，未能完全反映给定的几何事实。例如事实中包含“主动脉与食管”相邻，但在食管的毗邻列表中未包含主动脉；支气管的毗邻列表中遗漏了右肺上叶；上腔静脉遗漏了右肺上叶。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2254,
+      "completion_tokens": 281,
+      "total_tokens": 3950
+     },
+     "timestamp": "2026-09-21T23:03:37+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "解剖方位错误：上腔静脉由左右头臂静脉汇合而成，应位于右侧头臂静脉的下方，而非上方。",
+      "解剖方位错误：升主动脉向上延续为主动脉弓，应位于主动脉弓（aorta）的下方，而非上方。",
+      "解剖方位错误：头臂干发自主动脉弓，主动脉弓应位于头臂干的下方，而非上方。",
+      "解剖方位错误：脊髓位于椎管内，被椎骨包绕，描述为“位于椎骨的前方”是错误的（实际上椎体在脊髓前方，椎弓在后方）。",
+      "教学提示（teaching_note）全部为“XX的识别可通过其在YY的解剖位置来确认”的无效模板废话，缺乏影像学特征（如形态、密度、强化等）的描述，毫无教学价值。",
+      "部分结构（如气管与食管）的毗邻关系在给定的几何事实中并未提供，属于模型自行生成的幻觉（尽管解剖上是正确的）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1742,
+      "completion_tokens": 243,
+      "total_tokens": 4004
+     },
+     "timestamp": "2026-09-21T23:03:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "空间描述中直接使用了“距离约1个体素”、“13.4个体素”等底层算法数据，不符合临床影像解剖学表达习惯，应转换为具体的解剖方位词（如前、后、内、外）。",
+      "存在普遍的语病与生硬表述，如“位于气管”、“位于上腔静脉”，应直接表述为“气管”、“上腔静脉”。",
+      "遗漏了给定几何事实中的重要毗邻关系：食管（esophagus）与左侧锁骨下动脉（subclavian_artery_left）的毗邻关系未在两者的描述中体现。",
+      "教学要点（teaching_note）高度模板化且表述笼统（如“X的识别可通过其与Y的接触/相邻关系”），缺乏实质性的影像解剖特征或相对方位描述，对住院医师实际阅片帮助极小。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 87,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1305,
+      "completion_tokens": 241,
+      "total_tokens": 2533
+     },
+     "timestamp": "2026-09-21T23:03:00+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管的空间描述存在明显语病：'位于气管前方'应为'位于食管前方'。",
+      "存在严重的解剖学常识错误：描述'升主动脉位于甲状腺上方'且与甲状腺接触。升主动脉位于胸腔中纵隔，甲状腺位于颈部，两者不可能相邻，升主动脉更不可能位于甲状腺上方（可能是上游分割或配准错误，但文本生成未作合理化处理）。",
+      "教学提示极其模板化且笼统（如'X的识别可通过其与Y的相对位置'），缺乏对CT影像特征（如形态、密度、强化方式）的具体描述，对住院医师的实际阅片帮助极小。",
+      "甲状腺的adjacent_to列表为空，但在spatial_note中却描述了与左右颈动脉的距离，存在数据结构与文本描述的内部逻辑不一致。"
+     ]
+    }
+   }
+  }
+ ]
+}

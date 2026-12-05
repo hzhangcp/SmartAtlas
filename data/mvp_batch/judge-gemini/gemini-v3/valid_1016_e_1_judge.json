@@ -1,0 +1,120 @@
+{
+ "case": "valid_1016_e_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2161,
+      "completion_tokens": 252,
+      "total_tokens": 4083
+     },
+     "timestamp": "2026-09-21T23:33:08+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "slice_summary中关于图像方向的描述（“图像显示方向已逆时针旋转90度，左侧为背侧，右侧为腹侧，上方为左侧，下方为右侧”）严重违背了标准医学影像（CT轴位）的显示习惯（上方为腹侧/前，下方为背侧/后，图像左侧为患者右侧，图像右侧为患者左侧），属于严重的影像学常识错误。",
+      "左心室（ventricle_left）的空间描述“位于心脏左前部”不够准确。在横断面上，右心室位于最前方，左心室主要构成心脏左缘，相对于右心室其位置偏左后。",
+      "右心房（atrium_right）的空间描述“位于心脏右侧偏后”不够准确。右心房主要构成心影右缘，位置偏右前（仅次于右心室，在左心房之前）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 55,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1935,
+      "completion_tokens": 123,
+      "total_tokens": 3334
+     },
+     "timestamp": "2026-09-21T23:32:47+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "严重错误（幻觉）：在右肺上叶的教学提示（teaching_note）和层面总结（slice_summary）中，无中生有地描述了“大片状高密度实变影”、“感染或不张”等具体病理改变。作为基于几何事实生成的解剖图谱，不应凭空捏造输入条件中不存在的病灶。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 62,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1425,
+      "completion_tokens": 36,
+      "total_tokens": 2561
+     },
+     "timestamp": "2026-09-21T23:32:30+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 69,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2167,
+      "completion_tokens": 36,
+      "total_tokens": 3755
+     },
+     "timestamp": "2026-09-21T23:32:18+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 85,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1484,
+      "completion_tokens": 107,
+      "total_tokens": 2795
+     },
+     "timestamp": "2026-09-21T23:32:04+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 4,
+     "teaching_quality": 5,
+     "issues": [
+      "未包含颈内静脉等重要静脉结构的描述，可能受限于系统识别的结构列表。",
+      "脊髓与椎体表面距离描述为0.0体素，实际上两者之间存在硬膜囊及硬膜外间隙，此为图像分割或几何计算的局限。"
+     ]
+    }
+   }
+  }
+ ]
+}

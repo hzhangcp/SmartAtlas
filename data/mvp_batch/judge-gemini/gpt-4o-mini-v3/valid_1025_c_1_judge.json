@@ -1,0 +1,142 @@
+{
+ "case": "valid_1025_c_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 46,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2750,
+      "completion_tokens": 334,
+      "total_tokens": 5133
+     },
+     "timestamp": "2026-09-21T23:11:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "支气管的教学提示称其“通常位于肺的下方”为严重解剖常识错误，支气管经肺门入肺，位于肺的内侧/中央。",
+      "肺动脉和肺静脉的教学提示称其分别位于“肺的上方”和“肺的后方”严重错误，两者均位于肺门区域。",
+      "食管的空间描述称其“位于主动脉后方”严重错误，胸段食管通常位于降主动脉的前方或右前方。",
+      "椎骨的空间描述称其“位于脊柱外”存在逻辑错误，椎骨本身即构成脊柱。",
+      "主动脉的空间描述称其“位于心脏上方”，但结合其毗邻食管和左肺下叶，该层面显示的应为降主动脉，位于心脏后方。",
+      "左心房的教学提示称其“位于心脏的左侧”不准确，左心房是心脏最靠后的结构。",
+      "毗邻关系遗漏：输出中左心房、右心房、左心室、右心室的 adjacent_to 仅列出了 heart，遗漏了几何事实中明确给出的心房与心房、心房与心室之间的具体毗邻关系（如 atrium_left 与 atrium_right、ventricle_left 的毗邻）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1725,
+      "completion_tokens": 272,
+      "total_tokens": 3162
+     },
+     "timestamp": "2026-09-21T23:11:00+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 1,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "存在严重的逻辑错误，如描述左肺上叶‘位于左肺上叶的上方’、气管‘位于气管的下方’。",
+      "存在严重的解剖学常识错误，如描述脊髓‘位于脊椎的前方’（应在椎管内），脊椎‘位于脊髓的后方’（应包绕脊髓）。",
+      "空间距离使用了‘1个体素’、‘2个体素’等图像底层单位，不符合临床影像解剖学的描述规范。",
+      "教学要点（teaching_note）表述极其笼统且模板化严重，如多次出现‘XX的识别可通过其与YY的直接接触’，缺乏实际的解剖标志和影像学辨认要点，毫无教学价值。",
+      "概念混淆：升主动脉本身就是主动脉的一部分，描述‘升主动脉位于主动脉的上方’不准确（通常主动脉弓在升主动脉上方）。",
+      "食管（esophagus）并未出现在系统确认的几何事实中，属于幻觉输出。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 74,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1399,
+      "completion_tokens": 248,
+      "total_tokens": 2714
+     },
+     "timestamp": "2026-09-21T23:10:47+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 1,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "空间描述存在严重的自指逻辑错误，几乎所有结构都出现了类似“气管位于气管的前方”、“主动脉位于主动脉的上方”、“脊髓位于脊髓的后方”的荒谬表述。",
+      "编造了未在几何事实中提供的毗邻关系，例如气管与食管、食管与主动脉的毗邻关系在给定的几何事实中并不存在。",
+      "教学提示（teaching_note）极其笼统，缺乏CT影像学特征（如密度、形态、具体解剖标志），例如“主动脉的识别可通过其在心脏的主要血管位置来确认”，对住院医师阅片无实际指导意义。",
+      "解剖概念表述混乱，将aorta（主动脉）与ascending_aorta（升主动脉）并列且描述为“距离升主动脉约0体素”，未明确区分主动脉弓、升主动脉或降主动脉的具体节段关系。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 80,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1949,
+      "completion_tokens": 288,
+      "total_tokens": 3464
+     },
+     "timestamp": "2026-09-21T23:10:34+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "严重解剖命名错误：将'subclavian_artery_left'错误翻译为'左侧肩胛下动脉'，正确应为'左侧锁骨下动脉'。",
+      "严重语法与逻辑错误：所有结构的spatial_note均以'位于[结构名]'开头（如在肺动脉的描述中写'位于左侧肺上叶，直接接触左侧肺动脉'），主语混乱，表述极不自然。",
+      "无意义的幻觉数据：多次出现'距离约X个体素'的表述，这属于底层数据泄露或幻觉，在临床影像解剖教学中毫无意义。",
+      "教学提示毫无价值：teaching_note全部套用'XXX的识别可通过其与YYY的接触关系'的空洞模板，缺乏具体的空间方位（如前、后、内、外）、形态或密度等真正有助于影像辨认的特征。",
+      "编造未提供的几何事实：输出了给定事实中不存在的sternum（胸骨）、trachea（气管）、esophagus（食管），并捏造了它们之间的体素距离。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1389,
+      "completion_tokens": 263,
+      "total_tokens": 2685
+     },
+     "timestamp": "2026-09-21T23:10:17+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重解剖常识错误：描述'脊髓位于椎骨的前方'、'椎骨位于脊髓的后方'。实际上脊髓位于椎骨的椎管内，被椎骨环绕（椎体在脊髓前方，椎弓在后方）。",
+      "教学提示过于笼统（废话）：所有结构的教学提示几乎都是'XX的识别可通过其与YY的相对位置/接触关系'，缺乏实际的影像学特征（如CT密度、形态、强化特征等），无实质教学价值。",
+      "幻觉输出：几何事实中未提供右侧锁骨下动脉与右上肺叶的毗邻关系，但输出中自行添加了相关描述及距离测算。",
+      "解剖逻辑存疑：同一层面同时出现甲状腺（颈部）和主动脉（胸部），在标准横断面CT中较为罕见，若为颈胸交界处或冠/矢状面重建，需在总结中明确说明，否则容易引起误解。"
+     ]
+    }
+   }
+  }
+ ]
+}

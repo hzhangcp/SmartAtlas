@@ -1,0 +1,946 @@
+{
+ "slices": [
+  {
+   "slice": 91,
+   "anchor": "thoracic_inlet",
+   "llm": {
+    "meta": {
+     "model": "qwen3-vl-8b-instruct",
+     "usage": {
+      "completion_tokens": 350,
+      "prompt_tokens": 286,
+      "total_tokens": 636,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": null,
+       "audio_tokens": null,
+       "reasoning_tokens": null,
+       "rejected_prediction_tokens": null,
+       "text_tokens": 350
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": null,
+       "cache_write_tokens": null,
+       "cached_tokens": null,
+       "image_tokens": 123,
+       "text_tokens": 163
+      }
+     },
+     "timestamp": "2026-09-16T20:20:12+0800"
+    },
+    "result": {
+     "orientation_note": "图像左上角为原点，标准轴位（横断面）切片，正对患者身体冠状面，显示胸腔中部结构。",
+     "structures": [
+      {
+       "name": "气管",
+       "point": [
+        348,
+        290
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "主动脉弓",
+       "point": [
+        356,
+        291
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "左侧锁骨下动脉",
+       "point": [
+        408,
+        274
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "右侧锁骨下动脉",
+       "point": [
+        510,
+        274
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "左侧肺动脉干",
+       "point": [
+        394,
+        274
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "右侧肺动脉干",
+       "point": [
+        500,
+        274
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "左侧肺门",
+       "point": [
+        382,
+        285
+       ],
+       "confidence": "low"
+      },
+      {
+       "name": "右侧肺门",
+       "point": [
+        510,
+        285
+       ],
+       "confidence": "low"
+      },
+      {
+       "name": "胸骨体",
+       "point": [
+        356,
+        300
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左侧第2肋骨",
+       "point": [
+        380,
+        300
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "右侧第2肋骨",
+       "point": [
+        500,
+        300
+       ],
+       "confidence": "medium"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "气管",
+     "matched": true,
+     "candidates": [
+      "trachea"
+     ],
+     "point": [
+      348,
+      290
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 205.5,
+     "nearest_structure": "trachea",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 184.0
+    },
+    {
+     "name": "主动脉弓",
+     "matched": true,
+     "candidates": [
+      "aorta"
+     ],
+     "point": [
+      356,
+      291
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "左侧锁骨下动脉",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "右侧锁骨下动脉",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "左侧肺动脉干",
+     "matched": true,
+     "candidates": [
+      "pulmonary_artery"
+     ],
+     "point": [
+      394,
+      274
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "右侧肺动脉干",
+     "matched": true,
+     "candidates": [
+      "pulmonary_artery"
+     ],
+     "point": [
+      500,
+      274
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "左侧肺门",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left",
+      "lung_upper_lobe_right",
+      "lung_middle_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "point": [
+      382,
+      285
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "右侧肺门",
+     "matched": true,
+     "candidates": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left",
+      "lung_upper_lobe_right",
+      "lung_middle_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "point": [
+      510,
+      285
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "胸骨体",
+     "matched": true,
+     "candidates": [
+      "sternum"
+     ],
+     "point": [
+      356,
+      300
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "左侧第2肋骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "右侧第2肋骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    }
+   ]
+  },
+  {
+   "slice": 75,
+   "anchor": "aortic_arch",
+   "llm": {
+    "meta": {
+     "model": "qwen3-vl-8b-instruct",
+     "usage": {
+      "completion_tokens": 236,
+      "prompt_tokens": 286,
+      "total_tokens": 522,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": null,
+       "audio_tokens": null,
+       "reasoning_tokens": null,
+       "rejected_prediction_tokens": null,
+       "text_tokens": 236
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": null,
+       "cache_write_tokens": null,
+       "cached_tokens": null,
+       "image_tokens": 123,
+       "text_tokens": 163
+      }
+     },
+     "timestamp": "2026-09-16T20:20:15+0800"
+    },
+    "result": {
+     "orientation_note": "图像左上角为原点，正中矢状面为 y 轴，正中冠状面为 x 轴，标准轴位横断面切片",
+     "structures": [
+      {
+       "name": "主动脉弓",
+       "point": [
+        304,
+        271
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "肺动脉干",
+       "point": [
+        305,
+        269
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "气管",
+       "point": [
+        308,
+        270
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "食管",
+       "point": [
+        310,
+        271
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "胸骨体",
+       "point": [
+        299,
+        271
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左侧肋骨",
+       "point": [
+        150,
+        271
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "右侧肋骨",
+       "point": [
+        450,
+        271
+       ],
+       "confidence": "medium"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "主动脉弓",
+     "matched": true,
+     "candidates": [
+      "aorta"
+     ],
+     "point": [
+      304,
+      271
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 103.5,
+     "nearest_structure": "aorta",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 130.9
+    },
+    {
+     "name": "肺动脉干",
+     "matched": true,
+     "candidates": [
+      "pulmonary_artery"
+     ],
+     "point": [
+      305,
+      269
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "气管",
+     "matched": true,
+     "candidates": [
+      "trachea"
+     ],
+     "point": [
+      308,
+      270
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 142.3,
+     "nearest_structure": "trachea",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 149.2
+    },
+    {
+     "name": "食管",
+     "matched": true,
+     "candidates": [
+      "esophagus"
+     ],
+     "point": [
+      310,
+      271
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 128.3,
+     "nearest_structure": "esophagus",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 161.3
+    },
+    {
+     "name": "胸骨体",
+     "matched": true,
+     "candidates": [
+      "sternum"
+     ],
+     "point": [
+      299,
+      271
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 186.9,
+     "nearest_structure": "sternum",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 106.7
+    },
+    {
+     "name": "左侧肋骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "右侧肋骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    }
+   ]
+  },
+  {
+   "slice": 68,
+   "anchor": "ap_window",
+   "llm": {
+    "meta": {
+     "model": "qwen3-vl-8b-instruct",
+     "usage": {
+      "completion_tokens": 204,
+      "prompt_tokens": 286,
+      "total_tokens": 490,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": null,
+       "audio_tokens": null,
+       "reasoning_tokens": null,
+       "rejected_prediction_tokens": null,
+       "text_tokens": 204
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": null,
+       "cache_write_tokens": null,
+       "cached_tokens": null,
+       "image_tokens": 123,
+       "text_tokens": 163
+      }
+     },
+     "timestamp": "2026-09-16T20:20:18+0800"
+    },
+    "result": {
+     "orientation_note": "图像左上角为原点，正中矢状面朝向屏幕中心。",
+     "structures": [
+      {
+       "name": "主动脉",
+       "point": [
+        270,
+        350
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "肺动脉干",
+       "point": [
+        310,
+        340
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "气管",
+       "point": [
+        320,
+        360
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左肺下叶",
+       "point": [
+        290,
+        400
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "右肺下叶",
+       "point": [
+        370,
+        400
+       ],
+       "confidence": "high"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "主动脉",
+     "matched": true,
+     "candidates": [
+      "aorta"
+     ],
+     "point": [
+      270,
+      350
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 132.4,
+     "nearest_structure": "aorta",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 160.1
+    },
+    {
+     "name": "肺动脉干",
+     "matched": true,
+     "candidates": [
+      "pulmonary_artery"
+     ],
+     "point": [
+      310,
+      340
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "气管",
+     "matched": true,
+     "candidates": [
+      "trachea"
+     ],
+     "point": [
+      320,
+      360
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "左肺下叶",
+     "matched": true,
+     "candidates": [
+      "lung_lower_lobe_left"
+     ],
+     "point": [
+      290,
+      400
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "右肺下叶",
+     "matched": true,
+     "candidates": [
+      "lung_lower_lobe_right"
+     ],
+     "point": [
+      370,
+      400
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    }
+   ]
+  },
+  {
+   "slice": 61,
+   "anchor": "carina",
+   "llm": {
+    "meta": {
+     "model": "qwen3-vl-8b-instruct",
+     "usage": {
+      "completion_tokens": 328,
+      "prompt_tokens": 286,
+      "total_tokens": 614,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": null,
+       "audio_tokens": null,
+       "reasoning_tokens": null,
+       "rejected_prediction_tokens": null,
+       "text_tokens": 328
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": null,
+       "cache_write_tokens": null,
+       "cached_tokens": null,
+       "image_tokens": 123,
+       "text_tokens": 163
+      }
+     },
+     "timestamp": "2026-09-16T20:20:23+0800"
+    },
+    "result": {
+     "orientation_note": "图像左上角为原点，正位轴位切面，横断面。",
+     "structures": [
+      {
+       "name": "主动脉弓",
+       "point": [
+        265,
+        240
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "肺动脉干",
+       "point": [
+        280,
+        235
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左肺下叶支气管",
+       "point": [
+        190,
+        300
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "右肺下叶支气管",
+       "point": [
+        370,
+        300
+       ],
+       "confidence": "medium"
+      },
+      {
+       "name": "胸骨体",
+       "point": [
+        265,
+        360
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "第5胸椎椎体",
+       "point": [
+        265,
+        380
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "左侧肋骨（第5肋）",
+       "point": [
+        150,
+        320
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "右侧肋骨（第5肋）",
+       "point": [
+        380,
+        320
+       ],
+       "confidence": "high"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "主动脉弓",
+     "matched": true,
+     "candidates": [
+      "aorta"
+     ],
+     "point": [
+      265,
+      240
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 46.6,
+     "nearest_structure": "aorta",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 80.1
+    },
+    {
+     "name": "肺动脉干",
+     "matched": true,
+     "candidates": [
+      "pulmonary_artery"
+     ],
+     "point": [
+      280,
+      235
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 62.6,
+     "nearest_structure": "pulmonary_artery",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 80.5
+    },
+    {
+     "name": "左肺下叶支气管",
+     "matched": true,
+     "candidates": [
+      "lung_lower_lobe_left"
+     ],
+     "point": [
+      190,
+      300
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 47.2,
+     "nearest_structure": "lung_lower_lobe_left",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 159.1
+    },
+    {
+     "name": "右肺下叶支气管",
+     "matched": true,
+     "candidates": [
+      "lung_lower_lobe_right"
+     ],
+     "point": [
+      370,
+      300
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "胸骨体",
+     "matched": true,
+     "candidates": [
+      "sternum"
+     ],
+     "point": [
+      265,
+      360
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "第5胸椎椎体",
+     "matched": true,
+     "candidates": [
+      "vertebrae"
+     ],
+     "point": [
+      265,
+      380
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "左侧肋骨（第5肋）",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "右侧肋骨（第5肋）",
+     "matched": false,
+     "reason": "name_unresolved"
+    }
+   ]
+  },
+  {
+   "slice": 39,
+   "anchor": "hilum_heart",
+   "llm": {
+    "meta": {
+     "model": "qwen3-vl-8b-instruct",
+     "usage": {
+      "completion_tokens": 201,
+      "prompt_tokens": 286,
+      "total_tokens": 487,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": null,
+       "audio_tokens": null,
+       "reasoning_tokens": null,
+       "rejected_prediction_tokens": null,
+       "text_tokens": 201
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": null,
+       "cache_write_tokens": null,
+       "cached_tokens": null,
+       "image_tokens": 123,
+       "text_tokens": 163
+      }
+     },
+     "timestamp": "2026-09-16T20:20:26+0800"
+    },
+    "result": {
+     "orientation_note": "图像左上角为原点，正中矢状面朝向屏幕中心。",
+     "structures": [
+      {
+       "name": "主动脉",
+       "point": [
+        270,
+        350
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "肺动脉",
+       "point": [
+        310,
+        350
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "脊柱椎体",
+       "point": [
+        380,
+        460
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "肋骨",
+       "point": [
+        150,
+        400
+       ],
+       "confidence": "high"
+      },
+      {
+       "name": "胸廓",
+       "point": [
+        300,
+        300
+       ],
+       "confidence": "high"
+      }
+     ]
+    }
+   },
+   "b1_eval": [
+    {
+     "name": "主动脉",
+     "matched": true,
+     "candidates": [
+      "aorta"
+     ],
+     "point": [
+      270,
+      350
+     ],
+     "point_in_mask": false,
+     "drift_voxels": 136.0,
+     "nearest_structure": "aorta",
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": 218.5
+    },
+    {
+     "name": "肺动脉",
+     "matched": true,
+     "candidates": [
+      "pulmonary_artery"
+     ],
+     "point": [
+      310,
+      350
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "脊柱椎体",
+     "matched": true,
+     "candidates": [
+      "vertebrae"
+     ],
+     "point": [
+      380,
+      460
+     ],
+     "point_in_mask": false,
+     "drift_voxels": Infinity,
+     "nearest_structure": null,
+     "point_in_mask_yflip": false,
+     "drift_voxels_yflip": Infinity
+    },
+    {
+     "name": "肋骨",
+     "matched": false,
+     "reason": "name_unresolved"
+    },
+    {
+     "name": "胸廓",
+     "matched": false,
+     "reason": "name_unresolved"
+    }
+   ]
+  }
+ ]
+}

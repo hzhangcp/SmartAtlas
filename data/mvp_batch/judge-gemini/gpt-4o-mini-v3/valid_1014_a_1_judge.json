@@ -1,0 +1,140 @@
+{
+ "case": "valid_1014_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 63,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2138,
+      "completion_tokens": 303,
+      "total_tokens": 3988
+     },
+     "timestamp": "2026-09-21T23:05:38+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "空间描述存在严重的自我指代语病，例如描述左上肺叶'位于左侧上肺叶上方'、左下肺叶'位于左侧下肺叶下方'。",
+      "解剖学常识严重错误：脊髓位于椎管内，而不是'脊椎的前方'；脊椎（椎体及附件）包绕脊髓，而不是单纯'位于脊髓的后方'。",
+      "概念层级逻辑混乱：左心房、右心房、左心室、右心室本身就是心脏的组成部分，描述其'与心脏直接接触'不符合医学常识。",
+      "空间描述中出现'距离约1.4个体素'等底层数据痕迹，不符合临床影像解剖学的表述规范。",
+      "左心房的空间位置描述为'心脏的左侧'不准确，左心房实际上是心脏最靠后的心腔。",
+      "教学要点（teaching_note）极为笼统且模式化（如'XX的识别要点是其与YY的接触'），缺乏实质性的影像学辨认特征（如形态、密度、特定层面的标志性毗邻），对住院医师毫无指导价值。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 87,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1661,
+      "completion_tokens": 297,
+      "total_tokens": 3785
+     },
+     "timestamp": "2026-09-21T23:05:19+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管位置描述存在严重的解剖学常识错误：气管位于纵隔内、两肺之间，而非教学要点中所述的‘位于两侧肺的前方’。",
+      "脊髓与椎骨的空间关系描述不准确：脊髓位于椎骨的椎管内，被椎骨包绕，不能简单表述为‘脊髓在椎骨后方’（仅椎体在脊髓前方）。",
+      "主动脉（aorta）与升主动脉（ascending_aorta）概念混淆：将两者作为独立结构并列，且描述为上下关系。在CT横断面上应明确区分升主动脉、主动脉弓或降主动脉，并描述其典型的前后或左右关系。",
+      "语言表达生硬且存在语病：大量使用‘位于气管’、‘位于主动脉’、‘位于左肺上叶’等句式，不符合医学影像报告或图谱的中文表达习惯。",
+      "部分教学要点过于笼统：例如支气管的识别要点‘通常在肺的上叶附近’，缺乏具体的影像学解剖标志，对住院医师辨认结构帮助有限。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1547,
+      "completion_tokens": 262,
+      "total_tokens": 3148
+     },
+     "timestamp": "2026-09-21T23:05:00+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "遗漏了给定的几何事实：lung_upper_lobe_right与superior_vena_cava的毗邻关系在两者的adjacent_to列表中均未体现。",
+      "解剖方位描述错误：在同一CT横断面上，升主动脉（ascending_aorta）通常位于降主动脉（aorta）的前方或右前方，而不是'上方'。",
+      "解剖关系描述含糊：将aorta与ascending_aorta作为两个独立结构并列时，aorta通常指代降主动脉或主动脉弓，此时描述aorta位于上腔静脉'后方'不够严谨（上腔静脉主要位于升主动脉右侧、气管右前方）。",
+      "教学提示（teaching_note）极其笼统，充斥着'是重要组成部分'、'对诊断至关重要'、'需定期检查'等废话，完全缺乏影像学上的形态、密度、关键毗邻等有助于住院医师实际辨认结构的要点。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 100,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2055,
+      "completion_tokens": 266,
+      "total_tokens": 3600
+     },
+     "timestamp": "2026-09-21T23:04:42+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "脊髓与脊椎的位置关系描述严重错误：脊髓位于椎管内，被脊椎包绕，而非'位于脊椎的前方'；脊椎也非'位于脊髓的后方'。",
+      "升主动脉位置描述错误：升主动脉在横断面上通常位于主动脉弓的前方或右前方，而非'主动脉的上方'。",
+      "静脉位置描述不准确：左头臂静脉通常横跨主动脉弓三大分支的前方，描述为'位于主动脉的左侧'不准确；右头臂静脉位于上腔静脉的上方（汇合处），描述为'右侧'不准确。",
+      "空间距离使用'约1个体素'、'5.4个体素'等表述，不符合临床习惯，对医生无参考价值。",
+      "教学要点（teaching_note）过于模板化和笼统（如'XX是重要组成部分，需注意肿瘤'），缺乏影像解剖辨认的实质性指导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 120,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1185,
+      "completion_tokens": 200,
+      "total_tokens": 2551
+     },
+     "timestamp": "2026-09-21T23:04:27+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "空间描述语言生硬，如'位于气管'、'位于主动脉'，不符合中文表达习惯。",
+      "距离使用'体素'作为单位，不符合临床影像学教学习惯，应转换为实际物理距离或直接描述毗邻关系。",
+      "教学要点（teaching_note）过于笼统，缺乏具体的影像学特征（如密度、形态）和明确的解剖标志，如'通过其在颈部的解剖位置来确认'属于无效教学信息。",
+      "左颈总动脉（common_carotid_left）的描述中提到'距离右侧甲状腺约3.2体素'，解剖关系描述牵强且未在给定的几何事实中提供。"
+     ]
+    }
+   }
+  }
+ ]
+}

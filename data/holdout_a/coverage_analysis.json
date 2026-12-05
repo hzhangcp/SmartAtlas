@@ -1,0 +1,572 @@
+{
+  "experiment": "Independent-holdout backend coverage and paired P/R/F1 analysis",
+  "no_api_calls": true,
+  "n_patients": 50,
+  "n_bootstrap": 10000,
+  "seed": 42,
+  "definitions": {
+    "all_33": "31 teaching structures plus two geometrically derived main-bronchus classes",
+    "direct_ts_22": "Canonical classes with a direct mask in the prespecified TS ROI subset",
+    "derived_bronchi_note": "Left/right main bronchi require a bronchi input mask, absent from TS inference; they are not direct-TS-coverable.",
+    "subset_scoring": "Reference targets and resolvable prediction candidates are both restricted to the scope; each raw claim counts at most once."
+  },
+  "direct_ts_coverable": [
+    "aorta",
+    "brachiocephalic_trunk",
+    "brachiocephalic_vein_left",
+    "brachiocephalic_vein_right",
+    "common_carotid_left",
+    "common_carotid_right",
+    "esophagus",
+    "heart",
+    "inferior_vena_cava",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "pulmonary_vein",
+    "spinal_cord",
+    "sternum",
+    "subclavian_artery_left",
+    "subclavian_artery_right",
+    "superior_vena_cava",
+    "thyroid",
+    "trachea"
+  ],
+  "not_direct_ts_coverable": [
+    "ascending_aorta",
+    "atrium_left",
+    "atrium_right",
+    "bronchi",
+    "main_bronchus_left",
+    "main_bronchus_right",
+    "pulmonary_artery",
+    "thymus",
+    "ventricle_left",
+    "ventricle_right",
+    "vertebrae"
+  ],
+  "coverage_ceiling": {
+    "target_structures": {
+      "all_33": 3286,
+      "direct_ts_22": 2534,
+      "backend_coverage_ceiling_fraction": 0.7711503347534997,
+      "outside_direct_ts_backend": 752
+    },
+    "target_pairs": {
+      "all_33": 2379,
+      "direct_ts_22": 1245,
+      "backend_coverage_ceiling_fraction": 0.5233291298865069,
+      "outside_direct_ts_backend": 1134
+    }
+  },
+  "scopes": {
+    "all_33": {
+      "arms": {
+        "volume": {
+          "micro": {
+            "structure_recall": 0.6634205721241632,
+            "relation_precision": 0.5240538806927517,
+            "relation_recall": 0.3434216057166877,
+            "relation_f1": 0.41493143727780596,
+            "target_structures": 3286,
+            "predicted_structures": 2430,
+            "covered_structures": 2180,
+            "target_pairs": 2379,
+            "predicted_pairs": 1559,
+            "true_positive_claims": 817,
+            "covered_target_pairs": 817,
+            "unresolved_claims": 0
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.6413660624097544,
+              0.6826693019352678
+            ],
+            "relation_precision": [
+              0.48988910632746246,
+              0.5571958701164258
+            ],
+            "relation_recall": [
+              0.3238305135012041,
+              0.3619383761108797
+            ],
+            "relation_f1": [
+              0.39162690412709183,
+              0.4370833053502962
+            ]
+          }
+        },
+        "e5": {
+          "micro": {
+            "structure_recall": 0.5222154595252587,
+            "relation_precision": 0.2531500572737686,
+            "relation_recall": 0.18915510718789408,
+            "relation_f1": 0.21652302557453715,
+            "target_structures": 3286,
+            "predicted_structures": 2018,
+            "covered_structures": 1716,
+            "target_pairs": 2379,
+            "predicted_pairs": 1746,
+            "true_positive_claims": 442,
+            "covered_target_pairs": 450,
+            "unresolved_claims": 366
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.5042258544235345,
+              0.5406745196565695
+            ],
+            "relation_precision": [
+              0.22940035167652748,
+              0.2757489136606123
+            ],
+            "relation_recall": [
+              0.170349162193935,
+              0.20806891650541254
+            ],
+            "relation_f1": [
+              0.1963716587763725,
+              0.23610767711463068
+            ]
+          }
+        },
+        "template": {
+          "micro": {
+            "structure_recall": 0.6634205721241632,
+            "relation_precision": 0.5646457268078889,
+            "relation_recall": 0.324926439680538,
+            "relation_f1": 0.41248665955176095,
+            "target_structures": 3286,
+            "predicted_structures": 2430,
+            "covered_structures": 2180,
+            "target_pairs": 2379,
+            "predicted_pairs": 1369,
+            "true_positive_claims": 773,
+            "covered_target_pairs": 773,
+            "unresolved_claims": 0
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.6413660624097544,
+              0.6826693019352678
+            ],
+            "relation_precision": [
+              0.528054548463968,
+              0.5997141573138218
+            ],
+            "relation_recall": [
+              0.3050040375212938,
+              0.344124777897889
+            ],
+            "relation_f1": [
+              0.3883378479803817,
+              0.4356139380008914
+            ]
+          }
+        }
+      },
+      "paired_volume_minus": {
+        "e5": {
+          "relation_precision_diff_pp": 27.090382341898312,
+          "relation_recall_diff_pp": 15.42664985287936,
+          "relation_f1_diff_pp": 19.840841170326883,
+          "relation_precision_diff_ci95_pp": [
+            23.567069153414945,
+            30.546144247029194
+          ],
+          "relation_recall_diff_ci95_pp": [
+            12.997456972354051,
+            17.784442929110185
+          ],
+          "relation_f1_diff_ci95_pp": [
+            17.139144963650065,
+            22.49596849228112
+          ]
+        },
+        "template": {
+          "relation_precision_diff_pp": -4.059184611513722,
+          "relation_recall_diff_pp": 1.8495166036149646,
+          "relation_f1_diff_pp": 0.2444777726045011,
+          "relation_precision_diff_ci95_pp": [
+            -5.155170062631678,
+            -3.03070880854505
+          ],
+          "relation_recall_diff_ci95_pp": [
+            1.2837524527478474,
+            2.438083748889061
+          ],
+          "relation_f1_diff_ci95_pp": [
+            -0.39808348056133935,
+            0.9035543330161253
+          ]
+        }
+      }
+    },
+    "direct_ts_22": {
+      "arms": {
+        "volume": {
+          "micro": {
+            "structure_recall": 0.8602999210734017,
+            "relation_precision": 0.5240538806927517,
+            "relation_recall": 0.6562248995983936,
+            "relation_f1": 0.5827389443651926,
+            "target_structures": 2534,
+            "predicted_structures": 2430,
+            "covered_structures": 2180,
+            "target_pairs": 1245,
+            "predicted_pairs": 1559,
+            "true_positive_claims": 817,
+            "covered_target_pairs": 817,
+            "unresolved_claims": 0
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.8287612744729975,
+              0.8880609380000581
+            ],
+            "relation_precision": [
+              0.48988910632746246,
+              0.5571958701164258
+            ],
+            "relation_recall": [
+              0.6186433697260771,
+              0.690986400160188
+            ],
+            "relation_f1": [
+              0.5508844073266406,
+              0.6120518933999487
+            ]
+          }
+        },
+        "e5": {
+          "micro": {
+            "structure_recall": 0.5339384372533543,
+            "relation_precision": 0.28969072164948456,
+            "relation_recall": 0.23132530120481928,
+            "relation_f1": 0.2572388967029824,
+            "target_structures": 2534,
+            "predicted_structures": 1578,
+            "covered_structures": 1353,
+            "target_pairs": 1245,
+            "predicted_pairs": 970,
+            "true_positive_claims": 281,
+            "covered_target_pairs": 288,
+            "unresolved_claims": 1142
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.5109486199817519,
+              0.5569423998094952
+            ],
+            "relation_precision": [
+              0.2566183001341215,
+              0.3225131421046483
+            ],
+            "relation_recall": [
+              0.206266318537859,
+              0.2562944026570618
+            ],
+            "relation_f1": [
+              0.23076881647503766,
+              0.28278962038289446
+            ]
+          }
+        },
+        "template": {
+          "micro": {
+            "structure_recall": 0.8602999210734017,
+            "relation_precision": 0.5646457268078889,
+            "relation_recall": 0.6208835341365462,
+            "relation_f1": 0.5914307574598316,
+            "target_structures": 2534,
+            "predicted_structures": 2430,
+            "covered_structures": 2180,
+            "target_pairs": 1245,
+            "predicted_pairs": 1369,
+            "true_positive_claims": 773,
+            "covered_target_pairs": 773,
+            "unresolved_claims": 0
+          },
+          "micro_ci95": {
+            "structure_recall": [
+              0.8287612744729975,
+              0.8880609380000581
+            ],
+            "relation_precision": [
+              0.528054548463968,
+              0.5997141573138218
+            ],
+            "relation_recall": [
+              0.5834606080765831,
+              0.6545757347318722
+            ],
+            "relation_f1": [
+              0.5584987315570492,
+              0.6215932327125367
+            ]
+          }
+        }
+      },
+      "paired_volume_minus": {
+        "e5": {
+          "relation_precision_diff_pp": 23.436315904326715,
+          "relation_recall_diff_pp": 42.489959839357425,
+          "relation_f1_diff_pp": 32.55000476622102,
+          "relation_precision_diff_ci95_pp": [
+            19.696188916325617,
+            27.030577876043893
+          ],
+          "relation_recall_diff_ci95_pp": [
+            38.4175696368573,
+            46.422960337272904
+          ],
+          "relation_f1_diff_ci95_pp": [
+            29.026094987536137,
+            35.97659007581175
+          ]
+        },
+        "template": {
+          "relation_precision_diff_pp": -4.059184611513722,
+          "relation_recall_diff_pp": 3.5341365461847407,
+          "relation_f1_diff_pp": -0.8691813094639067,
+          "relation_precision_diff_ci95_pp": [
+            -5.155170062631678,
+            -3.03070880854505
+          ],
+          "relation_recall_diff_ci95_pp": [
+            2.444978435917599,
+            4.694147065938338
+          ],
+          "relation_f1_diff_ci95_pp": [
+            -1.7965085997021912,
+            0.05401183840997072
+          ]
+        }
+      }
+    }
+  },
+  "per_level_all_33": {
+    "thoracic_inlet": {
+      "volume": {
+        "structure_recall": 0.8029045643153527,
+        "relation_precision": 0.5294117647058824,
+        "relation_recall": 0.44776119402985076,
+        "relation_f1": 0.4851752021563342,
+        "target_structures": 482,
+        "predicted_structures": 421,
+        "covered_structures": 387,
+        "target_pairs": 201,
+        "predicted_pairs": 170,
+        "true_positive_claims": 90,
+        "covered_target_pairs": 90,
+        "unresolved_claims": 0
+      },
+      "e5": {
+        "structure_recall": 0.6390041493775933,
+        "relation_precision": 0.5,
+        "relation_recall": 0.572139303482587,
+        "relation_f1": 0.5336426914153132,
+        "target_structures": 482,
+        "predicted_structures": 391,
+        "covered_structures": 308,
+        "target_pairs": 201,
+        "predicted_pairs": 216,
+        "true_positive_claims": 108,
+        "covered_target_pairs": 115,
+        "unresolved_claims": 127
+      },
+      "template": {
+        "structure_recall": 0.8029045643153527,
+        "relation_precision": 0.6741573033707865,
+        "relation_recall": 0.29850746268656714,
+        "relation_f1": 0.4137931034482758,
+        "target_structures": 482,
+        "predicted_structures": 421,
+        "covered_structures": 387,
+        "target_pairs": 201,
+        "predicted_pairs": 89,
+        "true_positive_claims": 60,
+        "covered_target_pairs": 60,
+        "unresolved_claims": 0
+      }
+    },
+    "aortic_arch": {
+      "volume": {
+        "structure_recall": 0.7044817927170869,
+        "relation_precision": 0.35014005602240894,
+        "relation_recall": 0.28735632183908044,
+        "relation_f1": 0.31565656565656564,
+        "target_structures": 714,
+        "predicted_structures": 564,
+        "covered_structures": 503,
+        "target_pairs": 435,
+        "predicted_pairs": 357,
+        "true_positive_claims": 125,
+        "covered_target_pairs": 125,
+        "unresolved_claims": 0
+      },
+      "e5": {
+        "structure_recall": 0.47478991596638653,
+        "relation_precision": 0.11356466876971609,
+        "relation_recall": 0.08275862068965517,
+        "relation_f1": 0.09574468085106382,
+        "target_structures": 714,
+        "predicted_structures": 397,
+        "covered_structures": 339,
+        "target_pairs": 435,
+        "predicted_pairs": 317,
+        "true_positive_claims": 36,
+        "covered_target_pairs": 36,
+        "unresolved_claims": 82
+      },
+      "template": {
+        "structure_recall": 0.7044817927170869,
+        "relation_precision": 0.38125,
+        "relation_recall": 0.28045977011494255,
+        "relation_f1": 0.32317880794701986,
+        "target_structures": 714,
+        "predicted_structures": 564,
+        "covered_structures": 503,
+        "target_pairs": 435,
+        "predicted_pairs": 320,
+        "true_positive_claims": 122,
+        "covered_target_pairs": 122,
+        "unresolved_claims": 0
+      }
+    },
+    "ap_window": {
+      "volume": {
+        "structure_recall": 0.6820428336079077,
+        "relation_precision": 0.4850498338870432,
+        "relation_recall": 0.41359773371104813,
+        "relation_f1": 0.4464831804281345,
+        "target_structures": 607,
+        "predicted_structures": 455,
+        "covered_structures": 414,
+        "target_pairs": 353,
+        "predicted_pairs": 301,
+        "true_positive_claims": 146,
+        "covered_target_pairs": 146,
+        "unresolved_claims": 0
+      },
+      "e5": {
+        "structure_recall": 0.5535420098846787,
+        "relation_precision": 0.2,
+        "relation_recall": 0.18696883852691218,
+        "relation_f1": 0.1932650073206442,
+        "target_structures": 607,
+        "predicted_structures": 373,
+        "covered_structures": 336,
+        "target_pairs": 353,
+        "predicted_pairs": 340,
+        "true_positive_claims": 68,
+        "covered_target_pairs": 66,
+        "unresolved_claims": 47
+      },
+      "template": {
+        "structure_recall": 0.6820428336079077,
+        "relation_precision": 0.516245487364621,
+        "relation_recall": 0.40509915014164305,
+        "relation_f1": 0.45396825396825397,
+        "target_structures": 607,
+        "predicted_structures": 455,
+        "covered_structures": 414,
+        "target_pairs": 353,
+        "predicted_pairs": 277,
+        "true_positive_claims": 143,
+        "covered_target_pairs": 143,
+        "unresolved_claims": 0
+      }
+    },
+    "carina": {
+      "volume": {
+        "structure_recall": 0.6716196136701337,
+        "relation_precision": 0.5681233933161953,
+        "relation_recall": 0.3911504424778761,
+        "relation_f1": 0.4633123689727463,
+        "target_structures": 673,
+        "predicted_structures": 516,
+        "covered_structures": 452,
+        "target_pairs": 565,
+        "predicted_pairs": 389,
+        "true_positive_claims": 221,
+        "covered_target_pairs": 221,
+        "unresolved_claims": 0
+      },
+      "e5": {
+        "structure_recall": 0.46656760772659733,
+        "relation_precision": 0.1952941176470588,
+        "relation_recall": 0.1504424778761062,
+        "relation_f1": 0.1699590460130089,
+        "target_structures": 673,
+        "predicted_structures": 412,
+        "covered_structures": 314,
+        "target_pairs": 565,
+        "predicted_pairs": 425,
+        "true_positive_claims": 83,
+        "covered_target_pairs": 85,
+        "unresolved_claims": 55
+      },
+      "template": {
+        "structure_recall": 0.6716196136701337,
+        "relation_precision": 0.5867768595041323,
+        "relation_recall": 0.3769911504424779,
+        "relation_f1": 0.45905172413793105,
+        "target_structures": 673,
+        "predicted_structures": 516,
+        "covered_structures": 452,
+        "target_pairs": 565,
+        "predicted_pairs": 363,
+        "true_positive_claims": 213,
+        "covered_target_pairs": 213,
+        "unresolved_claims": 0
+      }
+    },
+    "hilum_heart": {
+      "volume": {
+        "structure_recall": 0.5638297872340425,
+        "relation_precision": 0.6871345029239766,
+        "relation_recall": 0.29301745635910226,
+        "relation_f1": 0.41083916083916083,
+        "target_structures": 752,
+        "predicted_structures": 474,
+        "covered_structures": 424,
+        "target_pairs": 802,
+        "predicted_pairs": 342,
+        "true_positive_claims": 235,
+        "covered_target_pairs": 235,
+        "unresolved_claims": 0
+      },
+      "e5": {
+        "structure_recall": 0.523936170212766,
+        "relation_precision": 0.33410672853828305,
+        "relation_recall": 0.18079800498753118,
+        "relation_f1": 0.23462914997499762,
+        "target_structures": 752,
+        "predicted_structures": 414,
+        "covered_structures": 394,
+        "target_pairs": 802,
+        "predicted_pairs": 431,
+        "true_positive_claims": 144,
+        "covered_target_pairs": 145,
+        "unresolved_claims": 53
+      },
+      "template": {
+        "structure_recall": 0.5638297872340425,
+        "relation_precision": 0.734375,
+        "relation_recall": 0.29301745635910226,
+        "relation_f1": 0.41889483065953653,
+        "target_structures": 752,
+        "predicted_structures": 474,
+        "covered_structures": 424,
+        "target_pairs": 802,
+        "predicted_pairs": 320,
+        "true_positive_claims": 235,
+        "covered_target_pairs": 235,
+        "unresolved_claims": 0
+      }
+    }
+  }
+}

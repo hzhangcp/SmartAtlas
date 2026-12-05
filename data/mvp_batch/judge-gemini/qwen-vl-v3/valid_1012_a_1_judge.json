@@ -1,0 +1,137 @@
+{
+ "case": "valid_1012_a_1",
+ "slices": [
+  {
+   "slice": 93,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1919,
+      "completion_tokens": 313,
+      "total_tokens": 5853
+     },
+     "timestamp": "2026-10-02T15:58:23+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "严重解剖常识错误：CT图像中脑脊液（CSF）为低密度，脊髓描述为“呈圆形高密度影（因CSF对比）”严重违背CT影像常识，且与后文“等密度结构”自相矛盾。",
+      "严重解剖常识错误：层面定位为胸廓入口水平（约T1椎体平面），但左肺上叶教学提示中称“包绕主动脉弓起始部”，主动脉弓实际位于T4水平，不可能在此层面出现。",
+      "严重解剖常识错误：升主动脉不可能在T1/胸廓入口水平出现并与甲状腺毗邻。尽管输入事实中包含此关系（疑为头臂干或右颈总动脉误标），但教学提示中强行解释其与甲状腺紧密毗邻违背基本解剖常识。",
+      "空间方位描述错误：左、右肺上叶的中心坐标在第一维度（150.9与151.7）几乎处于同一水平，但文本却将其分别描述为“左上方”和“右下方”，属于对坐标的错误解读；且未遵循标准放射学图像惯例（图像左侧应为患者右侧）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 75,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2642,
+      "completion_tokens": 278,
+      "total_tokens": 4582
+     },
+     "timestamp": "2026-10-02T15:58:41+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "slice_summary中描述'脊柱后方为脊髓'属于解剖常识错误，脊髓应位于脊柱的椎管内，而非脊柱后方。",
+      "aorta和esophagus的空间描述存在严重的左右方位错误：主动脉弓通常位于气管和食管的左侧，因此主动脉的右侧（内侧）邻近食管，食管位于主动脉的右侧。文中'主动脉左侧紧邻食管'及'食管紧贴主动脉左侧'与解剖事实完全相反。",
+      "lung_upper_lobe_left的spatial_note中称'后方邻近椎体与脊髓'不妥，肺叶与脊髓之间隔着骨性椎体和椎弓，不可能直接邻近脊髓。",
+      "common_carotid_left的spatial_note中称'位于主动脉弓左侧，紧贴主动脉外侧'不准确，左颈总动脉作为分支向上走行，通常位于气管左侧、主动脉弓的上方偏内侧，而非外侧。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2345,
+      "completion_tokens": 305,
+      "total_tokens": 4719
+     },
+     "timestamp": "2026-10-02T15:59:02+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重解剖常识错误：右下肺叶的教学笔记中提到“该层面常被心脏和下腔静脉部分覆盖”，但该层面为主动脉弓水平，远高于心脏和下腔静脉。",
+      "空间方位错误：主动脉(aorta)和食管(esophagus)的空间描述中称“食管紧贴主动脉左侧”、“主动脉左侧邻食管”。实际上在主动脉弓及降主动脉水平，食管位于主动脉的右侧或右前方，主动脉位于食管左侧。",
+      "生造影像征象：右上肺叶教学笔记中提到与上腔静脉形成“双环征”，此为生造概念，临床无此标准影像学征象。",
+      "空间方位错误：左头臂静脉的空间描述称“上方邻右头臂静脉”，实际上右头臂静脉位于其右侧，两者在右侧汇合形成上腔静脉。",
+      "影像表述不准确：脊髓教学笔记称“脊髓在胸段CT中呈圆形低密度影”，实际上脊髓为等密度软组织影，在平扫CT中其周围的脑脊液才是低密度。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 66,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2542,
+      "completion_tokens": 394,
+      "total_tokens": 5338
+     },
+     "timestamp": "2026-10-02T15:59:26+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "气管与食管的空间关系描述自相矛盾且违背解剖常识：气管描述中称'紧贴食管左侧'，而食管描述中又称'紧邻气管左侧'，实际上食管通常位于气管的左后方，气管位于食管的右前方。",
+      "层面定位与结构存在解剖学矛盾：概述定位于'主动脉弓水平'，但支气管（bronchi）描述中出现了'左主支气管起始段'，正常左主支气管位于隆突下方，明显低于主动脉弓水平。",
+      "肺动脉干位置描述错误：称其'稍前于主动脉弓'，实际上肺动脉干位于主动脉弓下方、升主动脉的左后方，不可能在主动脉弓前方。",
+      "主动脉（aorta）与升主动脉（ascending_aorta）的描述混乱：在主动脉弓层面，通常表现为单一的弓部结构（呈C形），若同时独立出现升主动脉和降主动脉，则应为主动脉弓下方层面。",
+      "脊髓位置表述不准确：称其'完全包埋于椎体后方'，虽椎管在椎体后方，但规范的解剖学表述应为'位于椎管内'。",
+      "上腔静脉CT表现描述不当：教学提示中称其为'低密度管腔'，在CT纵隔窗中血管平扫为软组织密度，增强为高密度，通常不描述为低密度（除非指代气道或脂肪）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 40,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3039,
+      "completion_tokens": 273,
+      "total_tokens": 5753
+     },
+     "timestamp": "2026-10-02T15:59:49+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "心脏腔室空间方位描述存在多处严重解剖学错误：`heart`的spatial_note中称“左心室位于前下方，右心室位于前上方”（正常左心室位于左后方，右心室位于最前方）；`ventricle_right`称“位于心脏右下部”（右心室应位于心脏前部，右心房才位于右侧）；`atrium_left`称“位于心脏左上部”（左心房应位于心脏最靠后的位置）。",
+      "脊髓与椎体的空间关系描述错误：`vertebrae`的spatial_note中称“脊髓位于其前方1体素处”，实际上脊髓位于椎管内，在椎体（vertebral body）的后方。",
+      "与给定几何事实冲突：`lung_middle_lobe_right`的spatial_note称其“夹于右上、下叶之间”，但给定的几何事实中右肺中叶并未与右肺上叶（lung_upper_lobe_right）存在毗邻关系。"
+     ]
+    }
+   }
+  }
+ ]
+}

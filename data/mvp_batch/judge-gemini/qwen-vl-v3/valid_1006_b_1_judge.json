@@ -1,0 +1,134 @@
+{
+ "case": "valid_1006_b_1",
+ "slices": [
+  {
+   "slice": 91,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1586,
+      "completion_tokens": 215,
+      "total_tokens": 3328
+     },
+     "timestamp": "2026-10-02T15:54:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "严重解剖学常识错误：描述'升主动脉紧邻甲状腺右叶'完全违背正常解剖。升主动脉位于胸腔中纵隔（主动脉弓下方），甲状腺位于颈部，两者不可能在同一层面紧邻。此处极可能是将头臂干或右颈总动脉误认为升主动脉。",
+      "左锁骨下动脉位置描述错误：描述其位于'左颈总动脉下方偏内侧'，实际上在颈胸交界区横断面上，左锁骨下动脉通常位于左颈总动脉的左后方（偏外侧）。",
+      "气管前方毗邻描述错误：受升主动脉识别错误影响，称气管前方为'甲状腺与升主动脉'，存在严重误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 78,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2698,
+      "completion_tokens": 306,
+      "total_tokens": 5258
+     },
+     "timestamp": "2026-10-02T15:55:01+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "右肺上叶 (lung_upper_lobe_right) 的空间描述中称“右侧紧贴右头臂静脉”，存在严重的解剖学方位错误。纵隔血管（右头臂静脉）应位于右肺的内侧（左侧），而非右侧。",
+      "右头臂静脉 (brachiocephalic_vein_right) 的空间描述中称“上方汇入上腔静脉”，违背解剖学常识。头臂静脉应是向下走行并汇入上腔静脉，上腔静脉位于其下方。",
+      "左肺上叶 (lung_upper_lobe_left) 的空间描述中称与右上叶“相邻但无直接接触”，这与系统给定的毗邻事实（lung_upper_lobe_left 与 lung_upper_lobe_right 毗邻）相矛盾，此处双肺上叶通常在胸骨后方接触形成前交界线。",
+      "主动脉 (aorta) 的空间描述中称“左侧紧邻左头臂静脉”，实际上左头臂静脉通常是自左向右斜行跨越主动脉弓或其分支的前方，而非单纯位于其左侧。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 73,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2377,
+      "completion_tokens": 277,
+      "total_tokens": 4915
+     },
+     "timestamp": "2026-10-02T15:55:25+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "升主动脉与主动脉弓的解剖关系描述错误：'升主动脉'的spatial_note中称'下方延续为主动脉弓'，实际上升主动脉是向上延续为主动脉弓。",
+      "层面内结构存在严重的解剖学矛盾：slice_summary称位于'主动脉弓水平'，但同时描述了通常位于主动脉弓上方的'左头臂静脉'和位于主动脉弓下方的'肺动脉'。在标准横断面上，这三者极难在同一层面同时出现。",
+      "气管与肺动脉的相对位置矛盾：pulmonary_artery的spatial_note称'位于气管分叉稍下方'，但该层面同时存在'气管（trachea）'而非左右主支气管，自相矛盾。",
+      "左头臂静脉的毗邻描述错误：teaching_note称'左头臂静脉在主动脉弓层面常被主动脉遮挡部分'，实际上左头臂静脉位于主动脉弓的前上方，不会被主动脉弓遮挡。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 68,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2352,
+      "completion_tokens": 315,
+      "total_tokens": 4434
+     },
+     "timestamp": "2026-10-02T15:55:44+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "层面定位严重自相矛盾：Slice summary称该层面“位于主动脉弓水平”，但具体结构中却包含了“心脏（右心室流出道）”、“升主动脉”、“肺动脉干”，这些结构位于主动脉弓下方（心底部层面），不可能在主动脉弓水平同时出现。",
+      "解剖常识错误（奇静脉弓位置）：左下叶的teaching_note中称“其后方常可见奇静脉弓”，奇静脉弓位于右侧纵隔，跨过右主支气管汇入上腔静脉，不可能在左肺下叶后方。",
+      "CT密度描述错误：上腔静脉被描述为“低密度管腔”，脊髓被描述为“低密度影”。在CT上，血管和脊髓均为软组织密度，平扫时高于水（脑脊液），增强时血管为高密度，不应统称为“低密度”。",
+      "空间毗邻描述矛盾：aorta被描述为“降主动脉起始段”，却又与heart（心脏）紧密接触。降主动脉起始段（约T4水平）与心脏（约T5-T8水平）在轴位上不处于同一高度，不可能在同一层面紧密接触。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 43,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2591,
+      "completion_tokens": 220,
+      "total_tokens": 5038
+     },
+     "timestamp": "2026-10-02T15:56:03+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "主动脉（aorta）描述混淆：空间定位提示为降主动脉（紧邻左肺下叶），但教学要点却讲解为‘升主动脉’。",
+      "食管（esophagus）位置描述错误：描述为‘位于主动脉后方偏右’，实际上食管应位于降主动脉的前方偏右。",
+      "右心房（atrium_right）毗邻描述错误：称其‘内侧邻右肺中叶’，实际上右肺中叶位于右心房的外侧（即右心房应在右肺中叶的内侧）。",
+      "右心室（ventricle_right）方位描述严重错误：称其‘位于心脏右后下方’，实际上右心室是心脏最靠前的房室腔，应位于前部。"
+     ]
+    }
+   }
+  }
+ ]
+}

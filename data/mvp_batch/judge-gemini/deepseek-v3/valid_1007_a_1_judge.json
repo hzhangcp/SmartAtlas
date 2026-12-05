@@ -1,0 +1,125 @@
+{
+ "case": "valid_1007_a_1",
+ "slices": [
+  {
+   "slice": 93,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1966,
+      "completion_tokens": 114,
+      "total_tokens": 4785
+     },
+     "timestamp": "2026-10-02T15:24:17+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "摘要中将轴位图像的第一坐标（实际代表解剖上的前后方向）称为‘纵向’。在医学影像解剖学语境下，‘纵向’通常指头足方向（Z轴），此处直接使用图像矩阵的‘纵向’来描述前后关系容易引起混淆，建议改为‘前后向’。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 89,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2514,
+      "completion_tokens": 236,
+      "total_tokens": 6055
+     },
+     "timestamp": "2026-10-02T15:24:47+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "存在严重的解剖学常识错误：在同一轴位层面同时出现了甲状腺、左右头臂静脉、上腔静脉以及右颈总动脉和右锁骨下动脉。正常解剖中，左右头臂静脉汇合形成上腔静脉，在Z轴上为上下关系，不可能在同一轴位层面同时存在；且甲状腺所在的颈部层面远高于上腔静脉起点（纵隔内）。此处极可能是将右颈内静脉或右头臂静脉的某一部分误标为了上腔静脉。",
+      "教学要点未对上述不合理的解剖现象（如上腔静脉与右颈总动脉、右锁骨下动脉在甲状腺层面紧密并列）提出质疑或变异说明，反而强行进行常规解剖学解释，可能会对住院医师的阅片认知产生误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 80,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2419,
+      "completion_tokens": 203,
+      "total_tokens": 4492
+     },
+     "timestamp": "2026-10-02T15:25:05+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "解剖学常识错误：在升主动脉的teaching_note中表述'头臂干起自其上部'，实际上头臂干起自主动脉弓而非升主动脉。",
+      "解剖学表述瑕疵：左头臂静脉的teaching_note中称'汇入右头臂静脉/上腔静脉'，准确的解剖学表述应为左、右头臂静脉汇合形成上腔静脉。",
+      "层面特征不符：在主动脉弓/上纵隔水平，右肺下叶显示的通常是背段（S6），右肺下叶的teaching_note中强调'基底段病变'不符合当前层面的解剖高度。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2904,
+      "completion_tokens": 163,
+      "total_tokens": 7937
+     },
+     "timestamp": "2026-10-02T15:25:48+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "结构命名中同时出现了 'aorta'（主动脉）和 'ascending_aorta'（升主动脉），但未明确 'aorta' 在此处的具体节段（如降主动脉或主动脉弓），可能导致初学者混淆。",
+      "空间方位描述中使用了屏幕/图像方位（如“图像右侧及略偏上方”），虽然与像素坐标的映射关系正确，但在医学影像教学中，建议直接转换为标准的解剖学方位（如“左前方”、“前外侧”），以提高专业性和直观性。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 46,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3089,
+      "completion_tokens": 202,
+      "total_tokens": 7402
+     },
+     "timestamp": "2026-10-02T15:26:21+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "左心室（ventricle_left）的空间描述中称其为“心脏最前上部”不够准确。根据坐标及解剖常识，右心室（x=214）比左心室（x=190）更靠前，右心室才是心脏最靠前的结构。",
+      "肺静脉（pulmonary_vein）的空间描述中称其位于“食管外下方”，但根据坐标，该肺静脉（x=146, y=212）应位于食管（x=139, y=187）的右前方（即图像的右下方），“外下方”的表述略显模糊且未指出其偏前的关系。"
+     ]
+    }
+   }
+  }
+ ]
+}

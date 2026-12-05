@@ -1,0 +1,139 @@
+{
+ "case": "valid_1005_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 62,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2020,
+      "completion_tokens": 267,
+      "total_tokens": 3842
+     },
+     "timestamp": "2026-09-21T23:02:46+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖常识错误：描述'脊髓位于椎骨的前方'、'椎骨位于脊髓的后方'，实际上脊髓位于椎管内，在椎体后方。",
+      "解剖方位错误：描述'食管位于主动脉的后方'，在心脏层面，食管通常位于降主动脉的右前方；描述'左心房位于心脏的左侧'，实际上左心房是心脏最靠后的心腔；描述'右心房位于右肺中叶的前方'，实际上右心房位于其内侧或后方。",
+      "机器生成痕迹明显：多处出现'距离约0体素'、'距离约1.4体素'等表述，毫无教学意义且严重影响阅读体验。",
+      "教学要点脱离当前层面：如描述主动脉'通常在CT图像中呈现为弓形结构'，但在同时显示四个心腔的层面，主动脉（降主动脉）应呈现为圆形截面，而非弓形。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 83,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2129,
+      "completion_tokens": 346,
+      "total_tokens": 3367
+     },
+     "timestamp": "2026-09-21T23:02:28+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "结构名称未翻译为中文，直接使用了英文标签（如lung_upper_lobe_left），不符合中文图谱的阅读习惯。",
+      "空间描述（spatial_note）非常机械且存在语病，例如“位于左肺上叶，靠近左肺下叶”，属于无效的同义反复，且直接暴露了坐标值，缺乏解剖学方位的自然语言描述。",
+      "毗邻关系提取不完整，遗漏了给定的几何事实。例如：食管（esophagus）遗漏了与气管（trachea）的毗邻；上腔静脉（superior_vena_cava）遗漏了与主动脉（aorta）的毗邻；升主动脉（ascending_aorta）遗漏了与主动脉和肺动脉的毗邻。",
+      "教学要点（teaching_note）过于基础、笼统，缺乏CT横断面上的影像学特征（如密度、典型形态、强化特征等），对住院医师实际阅片辨认结构几乎没有帮助。",
+      "部分解剖描述存在误导或不准确，例如称“左/右肺上叶通常在气管分叉的上方”，实际上肺上叶的体积很大，在气管分叉下方依然占据很大区域；称主动脉“通常位于心脏的上方”也过于片面（未区分升、降主动脉及主动脉根部）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 90,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1413,
+      "completion_tokens": 249,
+      "total_tokens": 2755
+     },
+     "timestamp": "2026-09-21T23:02:15+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "脊髓与椎骨的空间关系描述严重违背解剖常识：脊髓位于椎管内，被椎骨包绕，而非'位于椎骨的前方'。",
+      "椎骨与脊髓的空间关系描述错误：椎体位于脊髓前方，椎弓在后方，不能简单描述为'位于脊髓的后方'。",
+      "升主动脉与主动脉的空间关系描述不准确：在横断面CT上，升主动脉通常位于降主动脉的前方，而非'上方'。",
+      "教学提示过于笼统，缺乏具体的影像学特征（如密度、形态）和明确的解剖标志，如'注意其与周围血管的关系'、'注意其与下叶的接触关系'等表述无实质性指导意义。",
+      "空间距离使用'体素'作为单位不符合临床阅片习惯，应转换为毫米(mm)或直接使用解剖学毗邻词汇描述。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 96,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2117,
+      "completion_tokens": 311,
+      "total_tokens": 3641
+     },
+     "timestamp": "2026-09-21T23:02:00+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "严重的解剖学常识错误：描述'脊髓位于脊椎的前方'、'脊椎位于脊髓的后方'。实际上脊髓位于椎管内，被脊椎（椎体在前方，附件在后方）包绕。",
+      "解剖方位描述不准确：描述'升主动脉位于主动脉的上方'，实际上主动脉弓通常位于升主动脉的上方。",
+      "遗漏给定的几何事实：几何事实中明确指出 common_carotid_left 与 ascending_aorta 毗邻，但在 common_carotid_left 的 adjacent_to 列表中遗漏了 ascending_aorta。",
+      "机器语言暴露：大量使用'中心坐标(x, y)'、'相距1.4个体素'等底层数据表述，完全不符合医学影像解剖学的描述规范，对临床医生毫无意义。",
+      "教学提示空洞无物：所有的 teaching_note 均采用'XX的识别可通过其与YY的相对位置/直接接触来确认'的模板化废话，缺乏对结构形态、密度、走行的实质性教学指导。",
+      "表述语病：如'位于气管的中心坐标'，语义重复且不通顺。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 114,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 956,
+      "completion_tokens": 170,
+      "total_tokens": 2669
+     },
+     "timestamp": "2026-09-21T23:01:42+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：升主动脉位于中纵隔，甲状腺位于颈部，两者不可能处于同一层面并相互接触（可能是将胸腺误认为甲状腺，或将其他血管误认为升主动脉）。",
+      "空间位置描述错误：脊髓位于椎管内，被椎骨包绕（椎体在前方，椎弓在后方），描述'脊髓位于椎骨的前方'和'椎骨位于脊髓的后方'严重违背解剖常识。",
+      "教学要点不当：左侧颈动脉的教学要点中提到'脉搏感知'，这属于临床查体特征，完全不适用于CT影像解剖的识别。"
+     ]
+    }
+   }
+  }
+ ]
+}

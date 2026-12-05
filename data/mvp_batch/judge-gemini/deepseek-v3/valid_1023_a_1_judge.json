@@ -1,0 +1,126 @@
+{
+ "case": "valid_1023_a_1",
+ "slices": [
+  {
+   "slice": 100,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1870,
+      "completion_tokens": 175,
+      "total_tokens": 5015
+     },
+     "timestamp": "2026-10-02T15:41:21+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "左肺上叶和左锁骨下动脉的空间描述中提及‘位于图像左上方’。根据坐标数据，x值较大代表前方（如甲状腺x=184.2，脊髓x=131.1），左肺上叶x=145.9相对偏后。在标准轴位CT图像（上方为前）中，偏后的结构应位于图像偏下方。此处将较小的x值映射为‘上方’可能与标准阅片习惯（前上后下）相反，但属于轻微瑕疵，不影响整体解剖毗邻关系的正确表达。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 95,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3047,
+      "completion_tokens": 266,
+      "total_tokens": 8712
+     },
+     "timestamp": "2026-10-02T15:42:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "距离数值严重幻觉：文本中大量出现的结构间距离（如胸骨与椎体'距离约2体素'、左头臂静脉与左颈总动脉'约4.1体素'等）与提供的中心坐标计算结果（如胸骨与椎体实际坐标距离约85体素）完全矛盾。",
+      "解剖常识错误与生硬迎合：胸骨（前胸壁）与椎体（后背）在正常解剖中不可能相邻。虽然输入事实中包含了这一错误毗邻，但模型不仅未作合理化解释或提示，反而编造了'距离约2体素'的虚假数据来迎合错误事实。",
+      "解剖部位定性存在轻微矛盾：主动脉的坐标（row 164.0）位于气管（row 170.6）后方，符合降主动脉的空间位置，但教学提示中将其描述为'主动脉弓'，主动脉弓通常应位于气管的前外侧。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 83,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1975,
+      "completion_tokens": 253,
+      "total_tokens": 5430
+     },
+     "timestamp": "2026-10-02T15:42:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间方位描述存在大量与标准轴位CT图像惯例相悖的错误。例如胸骨位于前胸壁，在轴位图像上应为'图像最上方'，却被错误描述为'图像最右侧'。",
+      "左肺下叶实际位于患者左侧后方（图像下方偏右），却被错误描述为'图像上方偏左'、'图像中偏左侧'。",
+      "右肺上叶被错误描述为'图像下部'，实际应在图像偏左侧（患者右侧）。",
+      "上腔静脉被描述为'图像右侧偏下（患者右侧）'，在标准CT中图像右侧为患者左侧，表述自相矛盾。",
+      "升主动脉被描述为'主动脉前方偏下'，但在二维轴位坐标中x值更大代表前方（图像上方），'偏下'的表述与坐标系及解剖实际不符。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 71,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2697,
+      "completion_tokens": 335,
+      "total_tokens": 7937
+     },
+     "timestamp": "2026-10-02T15:43:24+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "图像方位描述违背放射学常规：摘要中称“图像右侧为前胸、上方为患者左侧”，虽然这可能是对底层异常坐标系（x轴代表后-前，y轴代表左-右）的忠实反映，但在临床教学中直接这样表述会严重误导住院医师。应以标准解剖方位进行描述，或明确指出图像显示的非标准性。",
+      "解剖学常识错误与强行解释：在同一层面上同时出现心脏（右室流出道）、肺动脉、升主动脉时，`aorta`通常应为降主动脉（应位于气管左后方）。但数据中`aorta`的x坐标(179)位于气管(161)前方，这属于数据标签或坐标的异常。生成器未能指出此异常，反而将其生硬地解释为“主动脉（弓部/主动脉根部移行处）”，在解剖学上主动脉弓与根部在高度上相差甚远，此表述存在严重常识错误。",
+      "空间关系描述的临床适用性差：由于未将坐标系转换为标准轴位视角，导致各结构（如肺叶）的方位描述（如“位于图像上方（患者左肺）”）在实际标准阅片中缺乏指导意义，降低了教学价值。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 50,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2529,
+      "completion_tokens": 36,
+      "total_tokens": 4495
+     },
+     "timestamp": "2026-10-02T15:43:42+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "case": "valid_1006_b_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 43,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2258,
+      "completion_tokens": 288,
+      "total_tokens": 4395
+     },
+     "timestamp": "2026-09-21T23:29:14+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面总结中出现‘图像呈逆时针旋转90度显示，左侧为背侧，右侧为腹侧’的表述。这属于底层数据预处理时的坐标系状态，不应直接暴露在面向临床的解剖图谱中，且违背了标准的放射学阅片习惯（通常图像上方为腹侧，下方为背侧）。",
+      "在主动脉（aorta）、食管（esophagus）和脊髓（spinal_cord）的方位描述中，使用了‘距离约1.4体素’、‘表面距离1.0体素’等底层算法度量单位。临床教学图谱应使用实际物理距离（如毫米）或定性的解剖学词汇（如‘极近’、‘存在脂肪间隙’），直接输出‘体素’显得不够专业。",
+      "心脏（heart）与各心腔在解剖上是整体与部分的关系。虽然文本中指出了‘内部包含四个房室结构’，但后半句‘最近邻为左心房’仍受底层几何图谱的局限，表述略显生硬。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 68,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1794,
+      "completion_tokens": 253,
+      "total_tokens": 3460
+     },
+     "timestamp": "2026-09-21T23:28:52+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "空间描述中多次出现“相距约1.4个体素”（如气管、上腔静脉、食管），直接暴露了底层算法的体素计算单位，不符合医学影像解剖学的规范表述，应改为“紧邻”或“相距极近”等自然语言。",
+      "层面定位存在偏差：Slice summary中将该层面定位于“主动脉弓下/主肺动脉窗水平”，但结构列表中已出现“心脏(heart)”且与升主动脉、肺动脉干紧密相连，说明实际层面更低，应属于心底部/大血管根部水平。",
+      "结构命名与描述不够精确：列表中同时存在“aorta”和“ascending_aorta”，根据“aorta”毗邻左肺下叶的空间描述，此处的“aorta”实际指的是“降主动脉”，但在命名和教学提示中仅笼统称为主动脉，未作明确区分，容易引起住院医师混淆。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 73,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1846,
+      "completion_tokens": 124,
+      "total_tokens": 3768
+     },
+     "timestamp": "2026-09-21T23:28:34+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面总结中无端编造了‘本图像显示方位为非标准体位（图像左侧为背侧，右侧为腹侧）’的声明。这与常规横断面CT图像的显示习惯（上方为腹侧，下方为背侧）严重相悖，且没有任何几何事实支持，属于明显的模型幻觉，容易对初学者造成严重误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 78,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2019,
+      "completion_tokens": 36,
+      "total_tokens": 3135
+     },
+     "timestamp": "2026-09-21T23:28:15+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 91,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1190,
+      "completion_tokens": 236,
+      "total_tokens": 3262
+     },
+     "timestamp": "2026-09-21T23:28:03+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "升主动脉（ascending_aorta）与甲状腺出现在同一层面且距离极近（1.4个体素）违背正常解剖常识。正常情况下甲状腺位于颈部，升主动脉位于中纵隔，两者垂直距离较远。此处极可能是将主动脉弓、头臂干或左颈总动脉误识别为升主动脉。",
+      "升主动脉的空间方位描述为'位于气管的图像上方（即左侧）'不准确，正常的升主动脉应位于气管的腹侧。",
+      "图像采用了非标准的显示方位（背侧在左、腹侧在右、上方为左侧、下方为右侧），虽然文本中的空间描述内部自洽，但严重违背临床CT标准阅片习惯（通常腹侧在上、背侧在下），容易给住院医师带来认知困难，降低了教学适切性。"
+     ]
+    }
+   }
+  }
+ ]
+}

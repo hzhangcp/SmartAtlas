@@ -1,0 +1,139 @@
+{
+ "case": "valid_1019_a_1",
+ "slices": [
+  {
+   "slice": 116,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2276,
+      "completion_tokens": 357,
+      "total_tokens": 4658
+     },
+     "timestamp": "2026-10-02T16:03:54+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "严重的解剖学常识错误：定位指出该层面为胸廓入口（T1-T2水平），但却详细描述了“心脏（升主动脉根部及右心房顶部）”。心脏位于中纵隔，不可能在胸廓入口层面显示。",
+      "空间方位描述自相矛盾：在左锁骨下动脉（subclavian_artery_left）的描述中，前半句称“位于左肺上叶内下方”，后半句又称“位于其外侧”。",
+      "解剖位置描述错误：脊柱（vertebrae）正常应位于图像中线后方，但空间描述中称其“位于图像左侧后方”。",
+      "解剖毗邻解释不合理：主动脉（aorta）与右锁骨下动脉（subclavian_artery_right）紧邻（0体素），正常情况下右锁骨下动脉发自头臂干，不与主动脉弓直接接触（除非为迷走右锁骨下动脉变异）。教学提示中称“右锁骨下动脉为头臂干分支，在此层面与主动脉...形成典型毗邻关系”在正常解剖学上难以成立。",
+      "肺尖与血管相对位置不准确：左右肺上叶均被描述为位于同侧锁骨下动脉的“内下方”，实际上胸膜顶（肺尖）通常位于锁骨下动脉的后外侧及下方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 103,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2793,
+      "completion_tokens": 382,
+      "total_tokens": 5001
+     },
+     "timestamp": "2026-10-02T16:04:12+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "slice_summary中将左颈总动脉、左锁骨下动脉描述为头臂干的分支，这是严重的解剖学常识错误。正常情况下两者直接发自主动脉弓，即使在牛角弓变异中，左锁骨下动脉也不发自头臂干。",
+      "左下肺叶的teaching_note提到“前内侧缘常被心包遮盖，识别时需注意与左心房/心耳的密度差异”，但在主动脉弓/头臂静脉层面，根本无法看到心包、左心房和左心耳，这些结构位于更下方的层面，属于严重的层面解剖错乱。",
+      "胸骨的spatial_note中提到“后方为纵隔大血管及心包前缘”，同样，主动脉弓层面不存在心包前缘。",
+      "左头臂静脉的teaching_note称“其走行跨越主动脉弓前方”，实际上左头臂静脉跨越的是主动脉弓三大分支（头臂干、左颈总动脉、左锁骨下动脉）的前方，而非主动脉弓本身的前方。",
+      "气管的spatial_note称“前方为无名静脉汇合区”，实际上气管前方紧邻的应为主动脉弓或其分支，无名静脉位于更前方。",
+      "上腔静脉的teaching_note称其为“低密度管腔”，在CT纵隔窗中血管通常为软组织密度（平扫）或明显高密度（增强），称低密度易引起误解。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 96,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2024,
+      "completion_tokens": 186,
+      "total_tokens": 5448
+     },
+     "timestamp": "2026-10-02T16:04:41+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "slice_summary中描述'脊柱后方为脊髓'存在解剖常识错误，脊髓应位于脊柱（椎管）内，即椎体后方。",
+      "esophagus的spatial_note中称食管'位于降主动脉左后方'，以及aorta的spatial_note中称食管位于其'左后'，违背解剖常识。正常情况下，降主动脉位于食管的左后方，食管应位于降主动脉的右前方或右侧。",
+      "部分结构的左右方位描述与解剖常识及坐标推导存在矛盾，未能准确反映标准的毗邻关系。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 90,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2439,
+      "completion_tokens": 287,
+      "total_tokens": 5726
+     },
+     "timestamp": "2026-10-02T16:05:09+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "层面定位严重错误：Slice summary及多处Teaching note中称该层面位于“主动脉弓水平”，但当前层面同时出现了心脏、肺动脉干、升主动脉和支气管，这在解剖上属于主动脉弓下方的隆突或肺动脉干水平，不可能在主动脉弓水平看到这些结构。",
+      "解剖常识错误（脊柱与脊髓）：在`vertebrae`的空间描述中称“前方紧邻脊髓”，实际上脊髓位于椎体后方的椎管内，表述完全颠倒了前后关系。",
+      "解剖常识错误（大血管毗邻）：`superior_vena_cava`的空间描述称“前方为升主动脉”，实际上上腔静脉位于升主动脉的右侧，升主动脉应在其左侧或左前方。",
+      "放射学方位表述不当：描述左肺上叶“位于图像左上象限”，右肺上叶“位于图像右上象限”。在标准CT影像阅片惯例中，患者左侧应位于图像右侧，此表述容易对住院医师造成误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3127,
+      "completion_tokens": 374,
+      "total_tokens": 6115
+     },
+     "timestamp": "2026-10-02T16:05:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的影像解剖常识错误：肺静脉教学笔记中称其在CT上‘因含氧血呈低密度管腔’。CT密度取决于组织的X线衰减系数（物理密度和原子序数），与含氧量无关；且血管在肺窗中呈相对高密度，非低密度。",
+      "解剖常识错误：右心房空间笔记中称其‘是唯一与肺组织直接毗邻的心腔’，实际上左心室、左心耳等也与左肺（如舌段）直接毗邻。",
+      "方位描述错误：椎骨（vertebrae）被描述为‘位于图像最左侧后方’，实际上脊柱位于横断面的中线后方。",
+      "方位描述错误：主动脉（aorta）被指认为降主动脉，却描述为‘位于左前中线稍左’。降主动脉应位于后纵隔、脊柱的左前方，而非前部。",
+      "概念混淆：脊髓（spinal_cord）空间笔记称‘在CT上呈圆形低密度影（因脑脊液）’。脊髓实质为软组织密度，其周围的脑脊液才是低密度，不能混为一谈。",
+      "图像方位描述误导：多处使用‘图像左上象限’描述左肺、‘右上象限’描述右肺。在标准CT阅片中，图像左侧代表患者右侧，此类表述完全反转了左右关系，极易误导。"
+     ]
+    }
+   }
+  }
+ ]
+}

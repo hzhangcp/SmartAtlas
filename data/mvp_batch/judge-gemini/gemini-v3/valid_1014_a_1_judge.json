@@ -1,0 +1,126 @@
+{
+ "case": "valid_1014_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 63,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2534,
+      "completion_tokens": 219,
+      "total_tokens": 6626
+     },
+     "timestamp": "2026-09-21T23:31:49+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "脊髓（spinal_cord）的空间描述中称其位于“椎骨的后方”表述不准确。脊髓位于椎管内，应为“椎体的后方”或“被椎骨包绕”。",
+      "层面总结部分提及“图像显示方位与常规轴位不同：右侧为前，左侧为后...”，这属于对底层图像数组坐标系的过度解释，在临床解剖图谱中显得多余且容易对读者造成困扰。",
+      "几何事实中明确为毗邻关系的结构对（如食管与心脏、脊髓与椎骨），在空间描述中被表述为“相距1.0体素”，未能像其他毗邻结构一样统一表述为“表面距离0.0体素”，存在轻微的逻辑不一致。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 87,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1772,
+      "completion_tokens": 202,
+      "total_tokens": 3484
+     },
+     "timestamp": "2026-09-21T23:31:15+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 4,
+     "issues": [
+      "层面总结中将该层定位为'气管分叉上方'，但结构列表中却出现了支气管（bronchi）和肺动脉（pulmonary_artery），存在明显的解剖学上下层级矛盾。包含支气管和肺动脉的层面应位于气管分叉处或其下方。",
+      "aorta（主动脉）与ascending_aorta（升主动脉）同时出现，且描述aorta'前方与升主动脉相连'。若该层为主动脉弓层面，则不应出现支气管和肺动脉；若为肺动脉/主肺动脉窗层面，则应明确区分升主动脉和降主动脉，此处aorta的指代和空间描述存在混淆。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1662,
+      "completion_tokens": 135,
+      "total_tokens": 2987
+     },
+     "timestamp": "2026-09-21T23:30:57+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "层面总结中关于'图像显示方向已顺时针旋转90度，左侧为背侧，右侧为腹侧，上方为左侧，下方为右侧'的描述严重违背了标准轴位CT的常规显示习惯（通常上方为腹侧，下方为背侧，左侧为右侧，右侧为左侧），属于严重的方位描述错误或模型幻觉，会误导初学者。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 100,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2529,
+      "completion_tokens": 140,
+      "total_tokens": 4219
+     },
+     "timestamp": "2026-09-21T23:30:44+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "slice_summary中声称图像为'非标准体位（逆时针旋转90度）'，属于严重的影像学常识错误和AI幻觉，完全违背了常规CT阅片习惯，极易误导住院医师。",
+      "头臂干的空间描述'位于气管前方偏左'不够准确，头臂干通常起自主动脉弓，位于气管正前方或偏右侧，并向右上方走行。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 120,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1406,
+      "completion_tokens": 187,
+      "total_tokens": 3610
+     },
+     "timestamp": "2026-09-21T23:30:28+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "正常解剖中，甲状腺（颈部结构）与主动脉弓（纵隔结构）通常不在同一标准横断面上。若两者同时出现，可能提示存在胸骨后甲状腺肿或主动脉弓位置偏高等变异/病理情况，教学要点中未对此特殊现象进行探讨。",
+      "图像顺时针旋转90度的非标准方位展示（左侧为后方，上方为患者左侧等）虽然在摘要中作了说明，但严重偏离临床常规轴位阅片习惯（上为前、下为后、左为右、右为左），可能对住院医师的空间定位训练造成干扰。"
+     ]
+    }
+   }
+  }
+ ]
+}

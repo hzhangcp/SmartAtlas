@@ -1,0 +1,123 @@
+{
+ "case": "valid_1011_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2148,
+      "completion_tokens": 36,
+      "total_tokens": 6113
+     },
+     "timestamp": "2026-09-21T23:31:21+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 44,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1937,
+      "completion_tokens": 256,
+      "total_tokens": 5365
+     },
+     "timestamp": "2026-09-21T23:30:45+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "解剖常识错误：教学提示中称“右肺上叶支气管较短且陡直”，实际上短、粗且陡直的是“右主支气管”，此处发生了概念混淆。",
+      "层面定位矛盾：Slice summary 中称“本层面为主动脉根部及肺动脉分叉水平”，但主动脉根部（位置较低）与肺动脉分叉（位置较高）通常不在同一轴位层面上。结合几何事实中主动脉与升主动脉、上腔静脉直接毗邻，该层面应更靠近主动脉弓下或肺动脉分叉水平。",
+      "结构指代与描述割裂：“主动脉”的空间描述（向前与升主动脉毗邻，右侧与上腔静脉相邻）符合主动脉弓的解剖特征，但其教学提示却侧重于描述“降主动脉紧贴脊柱左前方下行”，前后描述的解剖部位不一致，容易对住院医师造成误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 46,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2058,
+      "completion_tokens": 205,
+      "total_tokens": 3942
+     },
+     "timestamp": "2026-09-21T23:30:17+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "层面定位严重矛盾：总结中称该层面为'气管分叉上方'，但结构中却包含了'心脏 (heart)'。在标准横断面上，气管分叉上方不可能出现心脏。",
+      "解剖学常识错误：在包含心脏和升主动脉的层面，aorta（此处通常指代降主动脉）的教学说明提及'主动脉弓及其分支'，主动脉弓位于心脏上方，不可能与心脏在同一横断面出现。",
+      "结构共存不合理：气管 (trachea) 与心脏 (heart) 在标准横断面上通常不会同时出现，因为气管在主动脉弓水平（隆突）已分叉为左右主支气管，而心脏位于其下方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 49,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2163,
+      "completion_tokens": 36,
+      "total_tokens": 4829
+     },
+     "timestamp": "2026-09-21T23:29:59+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 58,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 911,
+      "completion_tokens": 112,
+      "total_tokens": 2631
+     },
+     "timestamp": "2026-09-21T23:29:37+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 3,
+     "teaching_quality": 4,
+     "issues": [
+      "缺失左颈总动脉、食管、颈内静脉等该层面重要的解剖结构，完整性不足。",
+      "气管与甲状腺在真实解剖中紧密贴合，描述中'未与其他结构直接接触'虽符合几何事实，但易对初学者造成误导。",
+      "心脏距离当前层面较远（80.4体素），作为该层面的核心结构进行讲解略显牵强。"
+     ]
+    }
+   }
+  }
+ ]
+}

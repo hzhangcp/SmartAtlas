@@ -1,0 +1,570 @@
+{
+  "case": "valid_394_a_1",
+  "model": "gpt-4o-mini",
+  "design": "Post-freeze shared-reference-slice arm; actual TS facts at every reference z",
+  "post_freeze_sensitivity": true,
+  "slices": [
+    {
+      "slice": 98,
+      "anchor": "carina",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 352,
+            "prompt_tokens": 9287,
+            "total_tokens": 9639,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "slice_summary": "该层面展示了颈部及其周围结构的横截面，包括脊髓和颈动脉。",
+          "structures": [
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [],
+              "spatial_note": "位于图像中心，距离左侧颈动脉约30个体素。",
+              "teaching_note": "脊髓是中枢神经系统的重要组成部分，损伤可能导致严重的神经功能障碍。"
+            },
+            {
+              "name": "common_carotid_left",
+              "adjacent_to": [
+                "thyroid"
+              ],
+              "spatial_note": "位于图像左侧，距离甲状腺约2个体素。",
+              "teaching_note": "左侧颈动脉是重要的血管，负责向头部和颈部供血。"
+            },
+            {
+              "name": "common_carotid_right",
+              "adjacent_to": [
+                "thyroid"
+              ],
+              "spatial_note": "位于图像右侧，距离甲状腺约1.4个体素。",
+              "teaching_note": "右侧颈动脉与左侧颈动脉相似，临床上需注意其动脉硬化或狭窄。"
+            },
+            {
+              "name": "thyroid",
+              "adjacent_to": [
+                "common_carotid_left",
+                "common_carotid_right"
+              ],
+              "spatial_note": "位于图像上方，距离右侧颈动脉约1.4个体素，左侧颈动脉约2个体素。",
+              "teaching_note": "甲状腺分泌激素，对代谢和生长发育至关重要，需定期检查其功能。"
+            }
+          ]
+        }
+      },
+      "geometry_touching_pairs": [],
+      "geometry_nearest": {
+        "spinal_cord": {
+          "nearest": "common_carotid_left",
+          "distance_voxels": 30.0
+        },
+        "common_carotid_left": {
+          "nearest": "thyroid",
+          "distance_voxels": 2.0
+        },
+        "common_carotid_right": {
+          "nearest": "thyroid",
+          "distance_voxels": 1.4
+        },
+        "thyroid": {
+          "nearest": "common_carotid_right",
+          "distance_voxels": 1.4
+        }
+      }
+    },
+    {
+      "slice": 95,
+      "anchor": "thoracic_inlet+ap_window",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 708,
+            "prompt_tokens": 9523,
+            "total_tokens": 10231,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "slice_summary": "该层面展示了胸部解剖结构，包括肺、气管、食管及颈部大血管等重要结构。",
+          "structures": [
+            {
+              "name": "lung_upper_lobe_right",
+              "adjacent_to": [
+                "subclavian_artery_right"
+              ],
+              "spatial_note": "位于右侧上肺叶，距离右侧锁骨下动脉约6.7个体素，稍偏下方。",
+              "teaching_note": "右侧上肺叶的识别可通过其与锁骨下动脉的相对位置来确认。"
+            },
+            {
+              "name": "trachea",
+              "adjacent_to": [
+                "esophagus"
+              ],
+              "spatial_note": "气管位于食管的前方，距离约2.0个体素。",
+              "teaching_note": "气管通常位于食管前方，识别时注意其环状软骨结构。"
+            },
+            {
+              "name": "esophagus",
+              "adjacent_to": [
+                "trachea",
+                "spinal_cord"
+              ],
+              "spatial_note": "食管位于气管的后方，距离约2.0个体素，且距离脊髓约23.0个体素。",
+              "teaching_note": "食管的识别可通过其与气管的相对位置及其后方的脊髓来确认。"
+            },
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [],
+              "spatial_note": "脊髓位于食管的后方，距离约23.0个体素。",
+              "teaching_note": "脊髓的识别可通过其在纵向切面中的位置及与食管的关系来确认。"
+            },
+            {
+              "name": "common_carotid_left",
+              "adjacent_to": [
+                "thyroid"
+              ],
+              "spatial_note": "左侧颈总动脉位于甲状腺的左侧，距离约2.2个体素。",
+              "teaching_note": "左侧颈总动脉的识别可通过其与甲状腺的相对位置来确认。"
+            },
+            {
+              "name": "common_carotid_right",
+              "adjacent_to": [
+                "thyroid"
+              ],
+              "spatial_note": "右侧颈总动脉位于甲状腺的右侧，距离约1.4个体素。",
+              "teaching_note": "右侧颈总动脉的识别可通过其与甲状腺的相对位置来确认。"
+            },
+            {
+              "name": "subclavian_artery_right",
+              "adjacent_to": [
+                "common_carotid_right"
+              ],
+              "spatial_note": "右侧锁骨下动脉位于右侧颈总动脉的下方，距离约6.4个体素。",
+              "teaching_note": "右侧锁骨下动脉的识别可通过其与右侧颈总动脉的相对位置来确认。"
+            },
+            {
+              "name": "thyroid",
+              "adjacent_to": [
+                "common_carotid_left",
+                "common_carotid_right"
+              ],
+              "spatial_note": "甲状腺位于左右颈总动脉之间，距离右侧颈总动脉约1.4个体素，左侧颈总动脉约2.2个体素。",
+              "teaching_note": "甲状腺的识别可通过其在颈部的中线位置及与颈总动脉的关系来确认。"
+            }
+          ]
+        }
+      },
+      "geometry_touching_pairs": [],
+      "geometry_nearest": {
+        "lung_upper_lobe_right": {
+          "nearest": "subclavian_artery_right",
+          "distance_voxels": 6.7
+        },
+        "trachea": {
+          "nearest": "esophagus",
+          "distance_voxels": 2.0
+        },
+        "esophagus": {
+          "nearest": "trachea",
+          "distance_voxels": 2.0
+        },
+        "spinal_cord": {
+          "nearest": "esophagus",
+          "distance_voxels": 23.0
+        },
+        "common_carotid_left": {
+          "nearest": "thyroid",
+          "distance_voxels": 2.2
+        },
+        "common_carotid_right": {
+          "nearest": "thyroid",
+          "distance_voxels": 1.4
+        },
+        "subclavian_artery_right": {
+          "nearest": "common_carotid_right",
+          "distance_voxels": 6.4
+        },
+        "thyroid": {
+          "nearest": "common_carotid_right",
+          "distance_voxels": 1.4
+        }
+      }
+    },
+    {
+      "slice": 89,
+      "anchor": "aortic_arch",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 675,
+            "prompt_tokens": 9668,
+            "total_tokens": 10343,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "slice_summary": "该层面展示了胸部解剖结构，包括肺叶、气管、食管及颈部大血管的相对位置。",
+          "structures": [
+            {
+              "name": "lung_upper_lobe_left",
+              "adjacent_to": [
+                "subclavian_artery_left"
+              ],
+              "spatial_note": "位于左侧，靠近左侧锁骨下动脉，距离约1个体素。",
+              "teaching_note": "左上肺叶的识别对于评估肺部病变至关重要。"
+            },
+            {
+              "name": "lung_upper_lobe_right",
+              "adjacent_to": [
+                "subclavian_artery_right"
+              ],
+              "spatial_note": "位于右侧，靠近右侧锁骨下动脉，距离约1个体素。",
+              "teaching_note": "右上肺叶的解剖位置常用于肺部影像学检查。"
+            },
+            {
+              "name": "trachea",
+              "adjacent_to": [
+                "esophagus"
+              ],
+              "spatial_note": "位于气管前方，靠近食管，距离约1个体素。",
+              "teaching_note": "气管的识别对于气道管理和插管技术至关重要。"
+            },
+            {
+              "name": "esophagus",
+              "adjacent_to": [
+                "trachea"
+              ],
+              "spatial_note": "位于气管后方，靠近气管，距离约1个体素。",
+              "teaching_note": "食管的解剖位置对于消化道疾病的评估非常重要。"
+            },
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [],
+              "spatial_note": "位于中线，距离右上肺叶约15.8个体素。",
+              "teaching_note": "脊髓的保护和评估在神经外科和创伤医学中至关重要。"
+            },
+            {
+              "name": "common_carotid_left",
+              "adjacent_to": [
+                "subclavian_artery_left"
+              ],
+              "spatial_note": "位于左侧，靠近左侧锁骨下动脉，距离约2.2个体素。",
+              "teaching_note": "左侧颈总动脉的识别对于颈部血管疾病的评估非常重要。"
+            },
+            {
+              "name": "common_carotid_right",
+              "adjacent_to": [
+                "subclavian_artery_right"
+              ],
+              "spatial_note": "位于右侧，靠近右侧锁骨下动脉，距离约1个体素。",
+              "teaching_note": "右侧颈总动脉的解剖位置对于心血管疾病的评估至关重要。"
+            },
+            {
+              "name": "subclavian_artery_left",
+              "adjacent_to": [
+                "lung_upper_lobe_left"
+              ],
+              "spatial_note": "位于左侧，靠近左上肺叶，距离约1个体素。",
+              "teaching_note": "左侧锁骨下动脉的识别对于外科手术和介入治疗非常重要。"
+            },
+            {
+              "name": "subclavian_artery_right",
+              "adjacent_to": [
+                "lung_upper_lobe_right"
+              ],
+              "spatial_note": "位于右侧，靠近右上肺叶，距离约1个体素。",
+              "teaching_note": "右侧锁骨下动脉的解剖位置在心血管手术中具有重要意义。"
+            }
+          ]
+        }
+      },
+      "geometry_touching_pairs": [
+        [
+          "lung_upper_lobe_left",
+          "subclavian_artery_left"
+        ],
+        [
+          "lung_upper_lobe_right",
+          "subclavian_artery_right"
+        ],
+        [
+          "trachea",
+          "esophagus"
+        ],
+        [
+          "common_carotid_right",
+          "subclavian_artery_right"
+        ]
+      ],
+      "geometry_nearest": {
+        "lung_upper_lobe_left": {
+          "nearest": "subclavian_artery_left",
+          "distance_voxels": 1.0
+        },
+        "lung_upper_lobe_right": {
+          "nearest": "subclavian_artery_right",
+          "distance_voxels": 1.0
+        },
+        "trachea": {
+          "nearest": "esophagus",
+          "distance_voxels": 1.0
+        },
+        "esophagus": {
+          "nearest": "trachea",
+          "distance_voxels": 1.0
+        },
+        "spinal_cord": {
+          "nearest": "lung_upper_lobe_right",
+          "distance_voxels": 15.8
+        },
+        "common_carotid_left": {
+          "nearest": "subclavian_artery_left",
+          "distance_voxels": 2.2
+        },
+        "common_carotid_right": {
+          "nearest": "subclavian_artery_right",
+          "distance_voxels": 1.0
+        },
+        "subclavian_artery_left": {
+          "nearest": "lung_upper_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "subclavian_artery_right": {
+          "nearest": "lung_upper_lobe_right",
+          "distance_voxels": 1.0
+        }
+      }
+    },
+    {
+      "slice": 46,
+      "anchor": "hilum_heart",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 821,
+            "prompt_tokens": 9732,
+            "total_tokens": 10553,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "slice_summary": "该层面展示了胸腔内主要解剖结构，包括肺叶、心脏、主动脉及食管等，适合进行胸部解剖学习。",
+          "structures": [
+            {
+              "name": "lung_upper_lobe_left",
+              "adjacent_to": [
+                "lung_lower_lobe_left"
+              ],
+              "spatial_note": "位于左肺下叶的上方，距离约1个体素。",
+              "teaching_note": "左上肺叶是肺部解剖的重要组成部分，通常在影像学中呈现为上方的肺组织。"
+            },
+            {
+              "name": "lung_lower_lobe_left",
+              "adjacent_to": [
+                "lung_upper_lobe_left",
+                "aorta",
+                "pulmonary_vein"
+              ],
+              "spatial_note": "位于左上肺叶的下方，距离主动脉约1个体素，距离肺静脉约1个体素。",
+              "teaching_note": "左下肺叶在影像中通常较为明显，注意其与心脏及主动脉的相对位置。"
+            },
+            {
+              "name": "lung_middle_lobe_right",
+              "adjacent_to": [
+                "lung_lower_lobe_right"
+              ],
+              "spatial_note": "位于右下肺叶的上方，距离约1个体素。",
+              "teaching_note": "右中肺叶在影像中通常位于右肺的中间部分，识别时注意其与右下肺叶的关系。"
+            },
+            {
+              "name": "lung_lower_lobe_right",
+              "adjacent_to": [
+                "lung_middle_lobe_right",
+                "pulmonary_vein",
+                "esophagus"
+              ],
+              "spatial_note": "位于右中肺叶的下方，距离肺静脉约1个体素，距离食管约1个体素。",
+              "teaching_note": "右下肺叶是右肺的重要组成部分，临床上常需评估其病变情况。"
+            },
+            {
+              "name": "heart",
+              "adjacent_to": [
+                "lung_lower_lobe_right"
+              ],
+              "spatial_note": "位于右下肺叶的前方，距离约1.4个体素。",
+              "teaching_note": "心脏在影像中通常位于胸腔中央，注意其与肺组织的相对位置。"
+            },
+            {
+              "name": "aorta",
+              "adjacent_to": [
+                "lung_lower_lobe_left",
+                "esophagus"
+              ],
+              "spatial_note": "位于左下肺叶的前方，距离约1个体素。",
+              "teaching_note": "主动脉是重要的血管结构，影像学中需注意其与肺及食管的关系。"
+            },
+            {
+              "name": "pulmonary_vein",
+              "adjacent_to": [
+                "lung_lower_lobe_left",
+                "lung_lower_lobe_right"
+              ],
+              "spatial_note": "位于左下肺叶的前方，距离约1个体素。",
+              "teaching_note": "肺静脉在影像中通常呈现为较大的血管，注意其与肺叶的相对位置。"
+            },
+            {
+              "name": "esophagus",
+              "adjacent_to": [
+                "lung_lower_lobe_right",
+                "aorta"
+              ],
+              "spatial_note": "位于右下肺叶的后方，距离约1个体素。",
+              "teaching_note": "食管在影像中通常位于气管后方，识别时需注意其与肺及主动脉的关系。"
+            },
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [],
+              "spatial_note": "位于左下肺叶的后方，距离约15.7个体素。",
+              "teaching_note": "脊髓在影像中通常位于脊柱内，识别时需注意其与胸腔结构的相对位置。"
+            },
+            {
+              "name": "sternum",
+              "adjacent_to": [],
+              "spatial_note": "位于右中肺叶的前方，距离约2个体素。",
+              "teaching_note": "胸骨在影像中通常位于前胸部，识别时需注意其与心脏及肺的关系。"
+            }
+          ]
+        }
+      },
+      "geometry_touching_pairs": [
+        [
+          "lung_upper_lobe_left",
+          "lung_lower_lobe_left"
+        ],
+        [
+          "lung_lower_lobe_left",
+          "aorta"
+        ],
+        [
+          "lung_lower_lobe_left",
+          "pulmonary_vein"
+        ],
+        [
+          "lung_middle_lobe_right",
+          "lung_lower_lobe_right"
+        ],
+        [
+          "lung_lower_lobe_right",
+          "pulmonary_vein"
+        ],
+        [
+          "lung_lower_lobe_right",
+          "esophagus"
+        ],
+        [
+          "aorta",
+          "esophagus"
+        ]
+      ],
+      "geometry_nearest": {
+        "lung_upper_lobe_left": {
+          "nearest": "lung_lower_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "lung_lower_lobe_left": {
+          "nearest": "lung_upper_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "lung_middle_lobe_right": {
+          "nearest": "lung_lower_lobe_right",
+          "distance_voxels": 1.0
+        },
+        "lung_lower_lobe_right": {
+          "nearest": "lung_middle_lobe_right",
+          "distance_voxels": 1.0
+        },
+        "heart": {
+          "nearest": "lung_lower_lobe_right",
+          "distance_voxels": 1.4
+        },
+        "aorta": {
+          "nearest": "lung_lower_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "pulmonary_vein": {
+          "nearest": "lung_lower_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "esophagus": {
+          "nearest": "lung_lower_lobe_right",
+          "distance_voxels": 1.0
+        },
+        "spinal_cord": {
+          "nearest": "lung_lower_lobe_left",
+          "distance_voxels": 15.7
+        },
+        "sternum": {
+          "nearest": "lung_middle_lobe_right",
+          "distance_voxels": 2.0
+        }
+      }
+    }
+  ]
+}

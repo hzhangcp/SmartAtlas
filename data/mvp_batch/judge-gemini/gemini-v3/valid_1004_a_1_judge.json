@@ -1,0 +1,129 @@
+{
+ "case": "valid_1004_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 48,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2214,
+      "completion_tokens": 190,
+      "total_tokens": 4232
+     },
+     "timestamp": "2026-09-21T23:27:56+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "slice_summary中描述'图像呈顺时针旋转90度显示（脊柱位于左侧，胸骨位于右侧）'存在严重的影像学常识错误。标准轴位CT图像中，脊柱应位于图像下方（后方），胸骨位于上方（前方）。",
+      "bronchi（支气管）的空间描述'位于食管右后方'存在解剖学错误。正常解剖中食管位于气管/支气管的后方，因此支气管应位于食管的右前方。该描述也与esophagus（食管）教学说明中的'食管位于气管或支气管后方'自相矛盾。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 66,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2137,
+      "completion_tokens": 211,
+      "total_tokens": 3923
+     },
+     "timestamp": "2026-09-21T23:27:37+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "严重的图像方位幻觉：在没有任何几何事实或视觉输入支持的情况下，模型自行捏造了图像的异常旋转（如总结中称‘图像逆时针旋转90度’），并在多个结构的方位描述中加入了错误的图像坐标（如‘图像左上方’、‘图像最右下方’、‘图像最左侧’）。",
+      "解剖毗邻描述存疑：将 aorta（注中指代降主动脉）与 ascending_aorta（升主动脉）描述为表面距离0体素（紧贴）。在主动脉弓下方的纵隔层面，升、降主动脉之间通常有气管、支气管或肺动脉等结构相隔，不会直接紧贴；若在主动脉弓层面，则通常直接称为主动脉弓。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 74,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1681,
+      "completion_tokens": 195,
+      "total_tokens": 3749
+     },
+     "timestamp": "2026-09-21T23:27:19+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面总结定位为'主动脉弓水平'不够准确。由于同时出现了升主动脉（ascending_aorta）和肺动脉（pulmonary_artery），该层面更可能是主动脉弓下缘或主肺动脉窗水平。",
+      "将'pulmonary_artery'（肺动脉）描述为'位于纵隔右侧'不够严谨。主肺动脉实际偏左，此处若特指右肺动脉或其分支，应在描述和教学提示中予以明确，以免误导初学者。",
+      "aorta与ascending_aorta同时出现时，aorta在此处具体指代主动脉弓还是降主动脉未明确区分，表述略显笼统。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 82,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2501,
+      "completion_tokens": 283,
+      "total_tokens": 5479
+     },
+     "timestamp": "2026-09-21T23:26:58+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面解剖特征存在上下混淆：总结定位于'主动脉弓上缘及大血管层面'，但主动脉弓的教学要点却称'在此层面跨越左主支气管'（左主支气管位于更下方的隆突下层面，不可能在主动脉弓上缘层面出现）。",
+      "肺动脉（pulmonary_artery）空间描述存在解剖常识错误：描述其'位于纵隔右侧'。主肺动脉应位于纵隔左侧，即使是右肺动脉干也位于更下方的层面；此处若为右肺上叶动脉分支，直接表述为'肺动脉位于纵隔右侧'过于笼统且严重违背解剖学常识，易造成误导。",
+      "头臂干（brachiocephalic_trunk）毗邻描述不妥：描述其'最靠近升主动脉'。在头臂干走行的主动脉弓上层面，升主动脉通常不显示，两者在垂直方向上存在延续关系，在同一水平面描述其紧邻升主动脉易引起空间认知混乱。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 97,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1056,
+      "completion_tokens": 217,
+      "total_tokens": 2727
+     },
+     "timestamp": "2026-09-21T23:26:30+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "层面总结中描述'图像呈旋转90度显示，左侧为背侧，右侧为腹侧'严重违背了标准的放射学显示约定（上方为腹侧，下方为背侧），会严重误导住院医师的临床阅片习惯。",
+      "空间描述（spatial_note）中大量使用'体素'作为距离单位（如'4.0体素'），不符合临床医学影像教学习惯，建议转换为实际物理距离（毫米）或仅使用解剖学定性描述。",
+      "右颈总动脉的教学提示中提到'与甲状腺右叶关系密切'，但空间描述中又称'距最近邻甲状腺约5.0体素'，且未被系统确认为毗邻对，表述上存在轻微矛盾。"
+     ]
+    }
+   }
+  }
+ ]
+}

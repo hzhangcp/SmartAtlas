@@ -1,0 +1,131 @@
+{
+ "case": "valid_1006_b_1",
+ "slices": [
+  {
+   "slice": 91,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1514,
+      "completion_tokens": 250,
+      "total_tokens": 3500
+     },
+     "timestamp": "2026-10-02T15:23:36+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "存在严重的解剖学常识错误：描述中称“升主动脉与甲状腺几乎相贴”。正常解剖中，升主动脉位于中纵隔，最高仅延续为主动脉弓，不可能到达颈胸交界处与甲状腺相贴。此处极可能是将头臂干或右颈总动脉误认为升主动脉。",
+      "空间方位描述存在误导：描述气管“在图像上位于食管右侧、略偏下”，但在标准轴位CT图像中，气管应位于食管的正前方（即图像的上方），此处的图像坐标方位描述与常规阅片习惯相悖。",
+      "教学提示缺乏针对性：在颈胸交界层面同时出现甲状腺和升主动脉是不符合正常解剖的。如果这是基于特定病理病例（如胸骨后甲状腺肿或巨大主动脉瘤），教学提示中必须明确指出，否则会严重误导初学者。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 78,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3144,
+      "completion_tokens": 160,
+      "total_tokens": 5868
+     },
+     "timestamp": "2026-10-02T15:23:59+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "左头臂静脉的走行方向描述为“自后向前跨过主动脉弓与升主动脉”存在解剖学常识错误。实际上，左头臂静脉应为“自左向右”横行跨过主动脉弓（或其三大分支）的前方。",
+      "气管食管沟的描述略欠严谨：气管食管沟位于气管与食管的侧方（左、右）交界处，而非单纯由“气管后壁与食管紧贴”形成。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 73,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2467,
+      "completion_tokens": 180,
+      "total_tokens": 5211
+     },
+     "timestamp": "2026-10-02T15:24:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "肺动脉（pulmonary_artery）的空间描述中称其“在气管前方约45像素”，但根据其坐标（x相近，y更小）及解剖常识，应为气管左侧，而非前方。",
+      "升主动脉（ascending_aorta）的空间描述中称“右后方为上腔静脉”，但根据坐标（升主动脉x=192, y=182；上腔静脉x=204, y=218，x更大为前方，y更大为右侧），上腔静脉应位于升主动脉的右前方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 68,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2533,
+      "completion_tokens": 342,
+      "total_tokens": 4984
+     },
+     "timestamp": "2026-10-02T15:24:42+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "左右关系与标准CT图像相反：右肺结构（如右肺上叶x=202.8）的x坐标大于左肺结构（左肺上叶x=180.5），在x向右的坐标系中意味着右肺在图像右侧，不符合标准轴位CT的显示习惯（患者右侧应在图像左侧）。",
+      "前后关系与解剖常识严重矛盾：食管的y坐标(193.6)小于气管(206.1)，在y向下的坐标系中被描述为在气管“上方”（即前方），但教学笔记又正确指出其在气管后方，存在严重的自相矛盾。",
+      "上腔静脉位置错误：上腔静脉y坐标(217.2)大于气管(206.1)，意味着在气管后方，实际上腔静脉应位于气管右前方。",
+      "中线结构偏离：脊髓(x=122.0)与气管(x=167.6)的x坐标相差甚远，两者本应同处于中线附近，坐标数据存在明显异常。",
+      "描述存在语病：气管的空间描述中称“在图像中位于气管的右下方”，主语混乱，应为“位于食管的右下方”。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 43,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2308,
+      "completion_tokens": 249,
+      "total_tokens": 4631
+     },
+     "timestamp": "2026-10-02T15:25:05+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "放射学方位常识错误：将左肺结构（如左上叶、左下叶）描述为位于“图像左侧”，右肺结构描述为“图像右侧”，严重违背了临床CT阅片“图像左侧为患者右侧”的惯例。",
+      "层面解剖常识错误：在明确显示“心脏四腔”的层面，左肺上叶的教学提示中称其“位于主动脉弓上方”，实际上主动脉弓位于四腔心层面明显上方，不应在此层面如此定位。",
+      "脊柱与脊髓方位描述不准确：脊髓和椎体通常位于图像的中下部（后正中），但空间描述中将其定位为“图像左下部”。",
+      "肺静脉方位描述存在矛盾：肺静脉被描述为“位于图像左下部”，但又指出其“与右下叶相邻”，方位与毗邻关系在表述上存在冲突。"
+     ]
+    }
+   }
+  }
+ ]
+}

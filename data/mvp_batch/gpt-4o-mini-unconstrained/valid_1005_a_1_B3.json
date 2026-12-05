@@ -1,0 +1,1952 @@
+{
+ "case": "valid_1005_a_1",
+ "arm": "B3_unconstrained_rerun",
+ "prompt_note": "narrate_prompts(touching_pairs=None, nearest=None) 现存分支；原臂 prompt 未留存（见脚本头注释）",
+ "reference_slices": "data/mvp_batch/gpt-4o-mini-v3",
+ "slices": [
+  {
+   "slice": 114,
+   "anchor": "thoracic_inlet",
+   "llm": {
+    "meta": {
+     "model": "gpt-4o-mini-2024-07-18",
+     "usage": {
+      "completion_tokens": 611,
+      "prompt_tokens": 9208,
+      "total_tokens": 9819,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     }
+    },
+    "result": {
+     "slice_summary": "该层面展示了胸部的解剖结构，包括肺、气管、食管、脊髓、椎骨、颈动脉、升主动脉和甲状腺。",
+     "structures": [
+      {
+       "name": "lung_upper_lobe_left",
+       "adjacent_to": [
+        "trachea",
+        "esophagus",
+        "spinal_cord"
+       ],
+       "spatial_note": "位于气管的左侧，食管的左侧，脊髓的前方。",
+       "teaching_note": "左上肺叶是肺的主要功能单位，负责气体交换。"
+      },
+      {
+       "name": "trachea",
+       "adjacent_to": [
+        "esophagus",
+        "common_carotid_left",
+        "thyroid"
+       ],
+       "spatial_note": "位于食管的前方，左侧颈动脉的右侧，甲状腺的下方。",
+       "teaching_note": "气管是空气通道，连接喉部与支气管。"
+      },
+      {
+       "name": "esophagus",
+       "adjacent_to": [
+        "trachea",
+        "spinal_cord"
+       ],
+       "spatial_note": "位于气管的后方，脊髓的前方。",
+       "teaching_note": "食管是消化道的一部分，负责将食物从咽部输送到胃。"
+      },
+      {
+       "name": "spinal_cord",
+       "adjacent_to": [
+        "vertebrae",
+        "lung_upper_lobe_left",
+        "esophagus"
+       ],
+       "spatial_note": "位于椎骨的中央，左上肺叶的后方，食管的后方。",
+       "teaching_note": "脊髓是中枢神经系统的一部分，负责传递神经信号。"
+      },
+      {
+       "name": "vertebrae",
+       "adjacent_to": [
+        "spinal_cord"
+       ],
+       "spatial_note": "位于脊髓的外侧。",
+       "teaching_note": "椎骨保护脊髓，并为身体提供结构支持。"
+      },
+      {
+       "name": "common_carotid_left",
+       "adjacent_to": [
+        "trachea",
+        "thyroid"
+       ],
+       "spatial_note": "位于气管的左侧，甲状腺的下方。",
+       "teaching_note": "左颈动脉负责向头部和颈部供血。"
+      },
+      {
+       "name": "ascending_aorta",
+       "adjacent_to": [
+        "trachea",
+        "thyroid"
+       ],
+       "spatial_note": "位于气管的前方，甲状腺的上方。",
+       "teaching_note": "升主动脉是心脏主要的动脉，负责将氧合血液输送到全身。"
+      },
+      {
+       "name": "thyroid",
+       "adjacent_to": [
+        "trachea",
+        "common_carotid_left",
+        "ascending_aorta"
+       ],
+       "spatial_note": "位于气管的前方，左颈动脉的外侧，升主动脉的前方。",
+       "teaching_note": "甲状腺分泌激素，调节新陈代谢。"
+      }
+     ]
+    }
+   },
+   "n_claimed_adjacent": 19,
+   "n_unverifiable": 0,
+   "adjacency_eval_silver": [
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "trachea"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "esophagus"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "spinal_cord"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "trachea",
+      "esophagus"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "trachea",
+      "common_carotid_left"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "trachea",
+      "thyroid"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "esophagus",
+      "trachea"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "esophagus",
+      "spinal_cord"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "spinal_cord",
+      "vertebrae"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "spinal_cord",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "spinal_cord",
+      "esophagus"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "vertebrae",
+      "spinal_cord"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "common_carotid_left",
+      "trachea"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "common_carotid_left",
+      "thyroid"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ascending_aorta",
+      "trachea"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "ascending_aorta",
+      "thyroid"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "thyroid",
+      "trachea"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "thyroid",
+      "common_carotid_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "thyroid",
+      "ascending_aorta"
+     ],
+     "touching_3d": true
+    }
+   ]
+  },
+  {
+   "slice": 96,
+   "anchor": "aortic_arch",
+   "llm": {
+    "meta": {
+     "model": "gpt-4o-mini-2024-07-18",
+     "usage": {
+      "completion_tokens": 1393,
+      "prompt_tokens": 9490,
+      "total_tokens": 10883,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     }
+    },
+    "result": {
+     "slice_summary": "该层面展示了胸部的解剖结构，包括肺叶、气管、主动脉及其相关血管，适合于理解胸腔内器官的空间关系。",
+     "structures": [
+      {
+       "name": "lung_upper_lobe_left",
+       "adjacent_to": [
+        "lung_lower_lobe_left",
+        "trachea",
+        "esophagus"
+       ],
+       "spatial_note": "位于左肺下叶的上方，气管的左侧，食管的前方。",
+       "teaching_note": "左上肺叶是肺的主要呼吸功能区域，了解其位置有助于肺部疾病的诊断与治疗。"
+      },
+      {
+       "name": "lung_lower_lobe_left",
+       "adjacent_to": [
+        "lung_upper_lobe_left",
+        "trachea",
+        "esophagus"
+       ],
+       "spatial_note": "位于左上肺叶的下方，气管的左侧，食管的前方。",
+       "teaching_note": "左下肺叶与左上肺叶相连，了解其解剖关系对肺部感染的评估至关重要。"
+      },
+      {
+       "name": "lung_upper_lobe_right",
+       "adjacent_to": [
+        "trachea",
+        "esophagus",
+        "lung_lower_lobe_right"
+       ],
+       "spatial_note": "位于右肺下叶的上方，气管的右侧，食管的前方。",
+       "teaching_note": "右上肺叶是右肺的主要呼吸区域，了解其位置有助于右肺疾病的诊断。"
+      },
+      {
+       "name": "trachea",
+       "adjacent_to": [
+        "esophagus",
+        "lung_upper_lobe_left",
+        "lung_upper_lobe_right"
+       ],
+       "spatial_note": "位于食管的前方，左右肺上叶的中间。",
+       "teaching_note": "气管是呼吸道的主要通道，了解其位置对气道管理至关重要。"
+      },
+      {
+       "name": "aorta",
+       "adjacent_to": [
+        "trachea",
+        "superior_vena_cava",
+        "brachiocephalic_trunk"
+       ],
+       "spatial_note": "位于气管的后方，右侧的上腔静脉的前方。",
+       "teaching_note": "主动脉是体循环的主要动脉，了解其位置有助于心血管疾病的评估。"
+      },
+      {
+       "name": "superior_vena_cava",
+       "adjacent_to": [
+        "aorta",
+        "brachiocephalic_vein_left",
+        "brachiocephalic_vein_right"
+       ],
+       "spatial_note": "位于主动脉的前方，左右头臂静脉的汇合处。",
+       "teaching_note": "上腔静脉负责上半身静脉血的回流，了解其位置对心脏手术至关重要。"
+      },
+      {
+       "name": "esophagus",
+       "adjacent_to": [
+        "trachea",
+        "lung_upper_lobe_left",
+        "lung_upper_lobe_right"
+       ],
+       "spatial_note": "位于气管的后方，左右肺上叶的后方。",
+       "teaching_note": "食管是消化道的一部分，了解其位置对胸部手术的规划至关重要。"
+      },
+      {
+       "name": "spinal_cord",
+       "adjacent_to": [
+        "vertebrae"
+       ],
+       "spatial_note": "位于脊椎的中央，后方。",
+       "teaching_note": "脊髓是中枢神经系统的一部分，了解其位置对神经外科手术至关重要。"
+      },
+      {
+       "name": "sternum",
+       "adjacent_to": [
+        "lung_upper_lobe_right",
+        "lung_upper_lobe_left"
+       ],
+       "spatial_note": "位于左右肺上叶的前方，胸腔的前壁。",
+       "teaching_note": "胸骨是胸腔的主要结构，了解其位置对胸部手术的规划至关重要。"
+      },
+      {
+       "name": "vertebrae",
+       "adjacent_to": [
+        "spinal_cord"
+       ],
+       "spatial_note": "位于脊髓的后方，脊柱的组成部分。",
+       "teaching_note": "脊椎是支撑身体的主要结构，了解其位置对脊柱手术至关重要。"
+      },
+      {
+       "name": "brachiocephalic_trunk",
+       "adjacent_to": [
+        "aorta",
+        "common_carotid_left",
+        "subclavian_artery_left"
+       ],
+       "spatial_note": "位于主动脉的前方，左侧头臂动脉的起始部。",
+       "teaching_note": "头臂干是重要的动脉分支，了解其位置对心血管手术至关重要。"
+      },
+      {
+       "name": "common_carotid_left",
+       "adjacent_to": [
+        "brachiocephalic_trunk",
+        "subclavian_artery_left"
+       ],
+       "spatial_note": "位于头臂干的左侧，左侧锁骨下动脉的前方。",
+       "teaching_note": "左侧颈动脉负责头部的血液供应，了解其位置对颈部手术至关重要。"
+      },
+      {
+       "name": "subclavian_artery_left",
+       "adjacent_to": [
+        "brachiocephalic_trunk",
+        "common_carotid_left"
+       ],
+       "spatial_note": "位于头臂干的左侧，左侧颈动脉的后方。",
+       "teaching_note": "左侧锁骨下动脉负责上肢的血液供应，了解其位置对上肢手术至关重要。"
+      },
+      {
+       "name": "brachiocephalic_vein_left",
+       "adjacent_to": [
+        "superior_vena_cava",
+        "brachiocephalic_vein_right"
+       ],
+       "spatial_note": "位于上腔静脉的左侧，右侧头臂静脉的前方。",
+       "teaching_note": "左侧头臂静脉负责上半身静脉血的回流，了解其位置对心脏手术至关重要。"
+      },
+      {
+       "name": "brachiocephalic_vein_right",
+       "adjacent_to": [
+        "superior_vena_cava",
+        "brachiocephalic_vein_left"
+       ],
+       "spatial_note": "位于上腔静脉的右侧，左侧头臂静脉的前方。",
+       "teaching_note": "右侧头臂静脉负责上半身静脉血的回流，了解其位置对心脏手术至关重要。"
+      },
+      {
+       "name": "ascending_aorta",
+       "adjacent_to": [
+        "aorta",
+        "brachiocephalic_trunk"
+       ],
+       "spatial_note": "位于主动脉的上方，头臂干的前方。",
+       "teaching_note": "升主动脉是心脏的重要结构，了解其位置对心脏手术至关重要。"
+      }
+     ]
+    }
+   },
+   "n_claimed_adjacent": 38,
+   "n_unverifiable": 0,
+   "adjacency_eval_silver": [
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "trachea"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "esophagus"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "trachea"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "esophagus"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_right",
+      "trachea"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_right",
+      "esophagus"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "trachea",
+      "esophagus"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "trachea",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "trachea",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "trachea"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "aorta",
+      "superior_vena_cava"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "brachiocephalic_trunk"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "superior_vena_cava",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "superior_vena_cava",
+      "brachiocephalic_vein_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "superior_vena_cava",
+      "brachiocephalic_vein_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "esophagus",
+      "trachea"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "esophagus",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "esophagus",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "spinal_cord",
+      "vertebrae"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "sternum",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "sternum",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "vertebrae",
+      "spinal_cord"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "brachiocephalic_trunk",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "brachiocephalic_trunk",
+      "common_carotid_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "brachiocephalic_trunk",
+      "subclavian_artery_left"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "common_carotid_left",
+      "brachiocephalic_trunk"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "common_carotid_left",
+      "subclavian_artery_left"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "subclavian_artery_left",
+      "brachiocephalic_trunk"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "subclavian_artery_left",
+      "common_carotid_left"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "brachiocephalic_vein_left",
+      "superior_vena_cava"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "brachiocephalic_vein_left",
+      "brachiocephalic_vein_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "brachiocephalic_vein_right",
+      "superior_vena_cava"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "brachiocephalic_vein_right",
+      "brachiocephalic_vein_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ascending_aorta",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ascending_aorta",
+      "brachiocephalic_trunk"
+     ],
+     "touching_3d": true
+    }
+   ]
+  },
+  {
+   "slice": 90,
+   "anchor": "ap_window",
+   "llm": {
+    "meta": {
+     "model": "gpt-4o-mini-2024-07-18",
+     "usage": {
+      "completion_tokens": 841,
+      "prompt_tokens": 9342,
+      "total_tokens": 10183,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     }
+    },
+    "result": {
+     "slice_summary": "该层面展示了胸部的解剖结构，包括肺叶、气管、主动脉及其他重要结构。",
+     "structures": [
+      {
+       "name": "lung_upper_lobe_left",
+       "adjacent_to": [
+        "lung_lower_lobe_left",
+        "trachea",
+        "esophagus"
+       ],
+       "spatial_note": "位于左肺的上方，靠近气管和食管。",
+       "teaching_note": "左上肺叶是肺部的重要组成部分，负责气体交换。"
+      },
+      {
+       "name": "lung_lower_lobe_left",
+       "adjacent_to": [
+        "lung_upper_lobe_left",
+        "trachea",
+        "esophagus"
+       ],
+       "spatial_note": "位于左肺的下方，靠近气管和食管。",
+       "teaching_note": "左下肺叶与上肺叶共同参与呼吸功能。"
+      },
+      {
+       "name": "lung_upper_lobe_right",
+       "adjacent_to": [
+        "lung_lower_lobe_right",
+        "trachea",
+        "esophagus"
+       ],
+       "spatial_note": "位于右肺的上方，靠近气管和食管。",
+       "teaching_note": "右上肺叶是右肺的重要部分，负责气体交换。"
+      },
+      {
+       "name": "lung_lower_lobe_right",
+       "adjacent_to": [
+        "lung_upper_lobe_right",
+        "trachea",
+        "esophagus"
+       ],
+       "spatial_note": "位于右肺的下方，靠近气管和食管。",
+       "teaching_note": "右下肺叶与上肺叶共同参与呼吸功能。"
+      },
+      {
+       "name": "trachea",
+       "adjacent_to": [
+        "esophagus",
+        "lung_upper_lobe_left",
+        "lung_upper_lobe_right"
+       ],
+       "spatial_note": "位于气管的中间，连接喉部与支气管。",
+       "teaching_note": "气管是空气进入肺部的主要通道。"
+      },
+      {
+       "name": "aorta",
+       "adjacent_to": [
+        "superior_vena_cava",
+        "ascending_aorta",
+        "trachea"
+       ],
+       "spatial_note": "位于气管的后方，向上延伸至主动脉弓。",
+       "teaching_note": "主动脉是体内最大的动脉，负责将氧合血液输送至全身。"
+      },
+      {
+       "name": "superior_vena_cava",
+       "adjacent_to": [
+        "aorta",
+        "trachea",
+        "esophagus"
+       ],
+       "spatial_note": "位于主动脉的右侧，向下汇入右心房。",
+       "teaching_note": "上腔静脉负责将上半身的脱氧血液输送回心脏。"
+      },
+      {
+       "name": "esophagus",
+       "adjacent_to": [
+        "trachea",
+        "lung_upper_lobe_left",
+        "lung_upper_lobe_right"
+       ],
+       "spatial_note": "位于气管的后方，连接咽部与胃。",
+       "teaching_note": "食管是食物通过的通道，位于气管后方。"
+      },
+      {
+       "name": "spinal_cord",
+       "adjacent_to": [
+        "vertebrae"
+       ],
+       "spatial_note": "位于脊椎的内部，沿脊柱延伸。",
+       "teaching_note": "脊髓是中枢神经系统的一部分，负责传递神经信号。"
+      },
+      {
+       "name": "sternum",
+       "adjacent_to": [
+        "vertebrae",
+        "lung_upper_lobe_left",
+        "lung_upper_lobe_right"
+       ],
+       "spatial_note": "位于胸部的前方，连接肋骨。",
+       "teaching_note": "胸骨是保护心脏和肺部的重要结构。"
+      },
+      {
+       "name": "vertebrae",
+       "adjacent_to": [
+        "spinal_cord",
+        "sternum"
+       ],
+       "spatial_note": "位于脊柱的外部，支撑身体。",
+       "teaching_note": "脊椎骨是脊柱的组成部分，保护脊髓。"
+      },
+      {
+       "name": "ascending_aorta",
+       "adjacent_to": [
+        "aorta",
+        "superior_vena_cava"
+       ],
+       "spatial_note": "位于主动脉的上方，向上延伸。",
+       "teaching_note": "升主动脉是主动脉的一部分，负责将血液输送至上半身。"
+      }
+     ]
+    }
+   },
+   "n_claimed_adjacent": 32,
+   "n_unverifiable": 0,
+   "adjacency_eval_silver": [
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "trachea"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "esophagus"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "trachea"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "esophagus"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_right",
+      "trachea"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_right",
+      "esophagus"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_right",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_right",
+      "trachea"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_right",
+      "esophagus"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "trachea",
+      "esophagus"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "trachea",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "trachea",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "superior_vena_cava"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "ascending_aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "trachea"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "superior_vena_cava",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "superior_vena_cava",
+      "trachea"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "superior_vena_cava",
+      "esophagus"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "esophagus",
+      "trachea"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "esophagus",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "esophagus",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "spinal_cord",
+      "vertebrae"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "sternum",
+      "vertebrae"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "sternum",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "sternum",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "vertebrae",
+      "spinal_cord"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "vertebrae",
+      "sternum"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "ascending_aorta",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ascending_aorta",
+      "superior_vena_cava"
+     ],
+     "touching_3d": false
+    }
+   ]
+  },
+  {
+   "slice": 83,
+   "anchor": "carina",
+   "llm": {
+    "meta": {
+     "model": "gpt-4o-mini-2024-07-18",
+     "usage": {
+      "completion_tokens": 1060,
+      "prompt_tokens": 9406,
+      "total_tokens": 10466,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     }
+    },
+    "result": {
+     "slice_summary": "该层面展示了胸部的横截面，包括肺、心脏、大血管及食管等重要结构。",
+     "structures": [
+      {
+       "name": "lung_upper_lobe_left",
+       "adjacent_to": [
+        "lung_lower_lobe_left",
+        "trachea",
+        "heart"
+       ],
+       "spatial_note": "位于左肺下叶的上方，靠近气管和心脏。",
+       "teaching_note": "左上肺叶是肺部解剖的重要组成部分，了解其位置有助于识别肺部病变。"
+      },
+      {
+       "name": "lung_lower_lobe_left",
+       "adjacent_to": [
+        "lung_upper_lobe_left",
+        "heart",
+        "esophagus"
+       ],
+       "spatial_note": "位于左上肺叶的下方，靠近心脏和食管。",
+       "teaching_note": "左下肺叶的解剖位置对于肺部疾病的诊断至关重要。"
+      },
+      {
+       "name": "lung_upper_lobe_right",
+       "adjacent_to": [
+        "lung_lower_lobe_right",
+        "trachea",
+        "heart"
+       ],
+       "spatial_note": "位于右肺下叶的上方，靠近气管和心脏。",
+       "teaching_note": "右上肺叶的解剖特征与左侧相似，但需注意其与右主支气管的关系。"
+      },
+      {
+       "name": "lung_lower_lobe_right",
+       "adjacent_to": [
+        "lung_upper_lobe_right",
+        "heart",
+        "esophagus"
+       ],
+       "spatial_note": "位于右上肺叶的下方，靠近心脏和食管。",
+       "teaching_note": "右下肺叶的解剖位置与左下肺叶相似，需注意其与右主支气管的关系。"
+      },
+      {
+       "name": "trachea",
+       "adjacent_to": [
+        "lung_upper_lobe_left",
+        "lung_upper_lobe_right",
+        "bronchi"
+       ],
+       "spatial_note": "位于两侧上肺叶之间，向下分支为支气管。",
+       "teaching_note": "气管是呼吸道的主要通道，了解其位置有助于气道管理。"
+      },
+      {
+       "name": "bronchi",
+       "adjacent_to": [
+        "trachea",
+        "lung_upper_lobe_left",
+        "lung_upper_lobe_right"
+       ],
+       "spatial_note": "位于气管下方，分支进入左右肺。",
+       "teaching_note": "支气管的解剖结构对于理解肺部通气功能至关重要。"
+      },
+      {
+       "name": "heart",
+       "adjacent_to": [
+        "lung_upper_lobe_left",
+        "lung_lower_lobe_left",
+        "lung_upper_lobe_right",
+        "lung_lower_lobe_right",
+        "pulmonary_artery"
+       ],
+       "spatial_note": "位于肺的中央，前方靠近气管。",
+       "teaching_note": "心脏的解剖位置与肺部密切相关，了解其位置有助于心肺疾病的诊断。"
+      },
+      {
+       "name": "aorta",
+       "adjacent_to": [
+        "heart",
+        "pulmonary_artery"
+       ],
+       "spatial_note": "位于心脏的后方，向上延伸。",
+       "teaching_note": "主动脉是全身血液循环的主要动脉，了解其位置对于心血管疾病的评估至关重要。"
+      },
+      {
+       "name": "pulmonary_artery",
+       "adjacent_to": [
+        "heart",
+        "aorta"
+       ],
+       "spatial_note": "位于心脏的前方，向肺部分支。",
+       "teaching_note": "肺动脉负责将血液输送到肺部进行氧合，了解其解剖位置有助于肺部疾病的诊断。"
+      },
+      {
+       "name": "superior_vena_cava",
+       "adjacent_to": [
+        "heart"
+       ],
+       "spatial_note": "位于心脏的上方，汇集上半身的静脉血。",
+       "teaching_note": "上腔静脉的解剖位置对于理解静脉回流至关重要。"
+      },
+      {
+       "name": "esophagus",
+       "adjacent_to": [
+        "heart",
+        "lung_lower_lobe_left"
+       ],
+       "spatial_note": "位于心脏的后方，穿过胸腔。",
+       "teaching_note": "食管的解剖位置与心脏和肺部密切相关，了解其位置有助于消化系统疾病的评估。"
+      },
+      {
+       "name": "spinal_cord",
+       "adjacent_to": [
+        "vertebrae"
+       ],
+       "spatial_note": "位于脊椎的中央，保护脊髓。",
+       "teaching_note": "脊髓的解剖位置对于神经系统疾病的评估至关重要。"
+      },
+      {
+       "name": "vertebrae",
+       "adjacent_to": [
+        "spinal_cord"
+       ],
+       "spatial_note": "位于脊髓的外侧，支撑脊柱。",
+       "teaching_note": "脊椎的解剖结构对于理解脊柱相关疾病至关重要。"
+      },
+      {
+       "name": "ascending_aorta",
+       "adjacent_to": [
+        "heart"
+       ],
+       "spatial_note": "位于心脏的上方，向上延伸。",
+       "teaching_note": "升主动脉的解剖位置对于心血管疾病的评估至关重要。"
+      }
+     ]
+    }
+   },
+   "n_claimed_adjacent": 33,
+   "n_unverifiable": 0,
+   "adjacency_eval_silver": [
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "trachea"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "esophagus"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_right",
+      "trachea"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_right",
+      "heart"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_right",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_right",
+      "heart"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_right",
+      "esophagus"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "trachea",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "trachea",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "trachea",
+      "bronchi"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "bronchi",
+      "trachea"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "bronchi",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "bronchi",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "lung_upper_lobe_right"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "heart",
+      "lung_lower_lobe_right"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "heart",
+      "pulmonary_artery"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "pulmonary_artery"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "pulmonary_artery",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "pulmonary_artery",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "superior_vena_cava",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "esophagus",
+      "heart"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "esophagus",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "spinal_cord",
+      "vertebrae"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "vertebrae",
+      "spinal_cord"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ascending_aorta",
+      "heart"
+     ],
+     "touching_3d": true
+    }
+   ]
+  },
+  {
+   "slice": 62,
+   "anchor": "hilum_heart",
+   "llm": {
+    "meta": {
+     "model": "gpt-4o-mini-2024-07-18",
+     "usage": {
+      "completion_tokens": 1115,
+      "prompt_tokens": 9437,
+      "total_tokens": 10552,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     }
+    },
+    "result": {
+     "slice_summary": "该层面展示了胸腔的横截面，主要结构包括肺叶、心脏、大血管及食管等。",
+     "structures": [
+      {
+       "name": "lung_upper_lobe_left",
+       "adjacent_to": [
+        "lung_lower_lobe_left",
+        "bronchi",
+        "pulmonary_vein"
+       ],
+       "spatial_note": "位于左肺的上方，靠近气管和支气管。",
+       "teaching_note": "左上肺叶是肺的主要呼吸功能区，了解其位置有助于肺部疾病的诊断。"
+      },
+      {
+       "name": "lung_lower_lobe_left",
+       "adjacent_to": [
+        "lung_upper_lobe_left",
+        "bronchi",
+        "pulmonary_vein"
+       ],
+       "spatial_note": "位于左肺的下方，靠近支气管和肺静脉。",
+       "teaching_note": "左下肺叶常见感染和肿瘤，需注意其影像学表现。"
+      },
+      {
+       "name": "lung_middle_lobe_right",
+       "adjacent_to": [
+        "lung_lower_lobe_right",
+        "bronchi",
+        "heart"
+       ],
+       "spatial_note": "位于右肺的中间，靠近心脏和支气管。",
+       "teaching_note": "右中肺叶是肺部感染的常见部位，需关注其影像变化。"
+      },
+      {
+       "name": "lung_lower_lobe_right",
+       "adjacent_to": [
+        "lung_middle_lobe_right",
+        "bronchi",
+        "heart"
+       ],
+       "spatial_note": "位于右肺的下方，靠近心脏和支气管。",
+       "teaching_note": "右下肺叶的病变可能影响呼吸功能，需定期检查。"
+      },
+      {
+       "name": "bronchi",
+       "adjacent_to": [
+        "lung_upper_lobe_left",
+        "lung_lower_lobe_left",
+        "lung_middle_lobe_right",
+        "lung_lower_lobe_right"
+       ],
+       "spatial_note": "位于肺的中心，连接各个肺叶。",
+       "teaching_note": "支气管的健康状况直接影响肺的通气功能，需重视其影像学表现。"
+      },
+      {
+       "name": "heart",
+       "adjacent_to": [
+        "atrium_left",
+        "atrium_right",
+        "ventricle_left",
+        "ventricle_right",
+        "aorta"
+       ],
+       "spatial_note": "位于胸腔的中央，靠近肺部和大血管。",
+       "teaching_note": "心脏的结构和功能是胸部影像学的重要内容，需掌握其解剖关系。"
+      },
+      {
+       "name": "aorta",
+       "adjacent_to": [
+        "heart",
+        "pulmonary_vein",
+        "esophagus"
+       ],
+       "spatial_note": "位于心脏的上方，靠近食管。",
+       "teaching_note": "主动脉是全身血液循环的主要通道，了解其位置有助于心血管疾病的诊断。"
+      },
+      {
+       "name": "pulmonary_vein",
+       "adjacent_to": [
+        "heart",
+        "lung_upper_lobe_left",
+        "lung_lower_lobe_left"
+       ],
+       "spatial_note": "位于心脏的后方，连接左肺的各个肺叶。",
+       "teaching_note": "肺静脉的健康状况直接影响氧合功能，需关注其影像学表现。"
+      },
+      {
+       "name": "esophagus",
+       "adjacent_to": [
+        "heart",
+        "aorta",
+        "spinal_cord"
+       ],
+       "spatial_note": "位于心脏的后方，靠近主动脉和脊髓。",
+       "teaching_note": "食管的病变可能影响吞咽功能，需重视其影像学表现。"
+      },
+      {
+       "name": "spinal_cord",
+       "adjacent_to": [
+        "vertebrae",
+        "esophagus"
+       ],
+       "spatial_note": "位于脊柱的中央，靠近食管。",
+       "teaching_note": "脊髓的健康状况对神经功能至关重要，需定期检查。"
+      },
+      {
+       "name": "vertebrae",
+       "adjacent_to": [
+        "spinal_cord"
+       ],
+       "spatial_note": "位于脊柱的外侧，保护脊髓。",
+       "teaching_note": "脊椎的结构和健康状况直接影响神经系统功能，需重视其影像学表现。"
+      },
+      {
+       "name": "atrium_left",
+       "adjacent_to": [
+        "heart",
+        "ventricle_left"
+       ],
+       "spatial_note": "位于心脏的左侧，靠近左心室。",
+       "teaching_note": "左心房的健康状况对心脏功能至关重要，需关注其影像学表现。"
+      },
+      {
+       "name": "atrium_right",
+       "adjacent_to": [
+        "heart",
+        "ventricle_right"
+       ],
+       "spatial_note": "位于心脏的右侧，靠近右心室。",
+       "teaching_note": "右心房的健康状况对心脏功能至关重要，需关注其影像学表现。"
+      },
+      {
+       "name": "ventricle_left",
+       "adjacent_to": [
+        "heart",
+        "atrium_left"
+       ],
+       "spatial_note": "位于心脏的下方，靠近左心房。",
+       "teaching_note": "左心室是主要的泵血室，需重视其功能和结构。"
+      },
+      {
+       "name": "ventricle_right",
+       "adjacent_to": [
+        "heart",
+        "atrium_right"
+       ],
+       "spatial_note": "位于心脏的下方，靠近右心房。",
+       "teaching_note": "右心室的健康状况对肺循环至关重要，需关注其影像学表现。"
+      }
+     ]
+    }
+   },
+   "n_claimed_adjacent": 41,
+   "n_unverifiable": 0,
+   "adjacency_eval_silver": [
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "bronchi"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_upper_lobe_left",
+      "pulmonary_vein"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "bronchi"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_left",
+      "pulmonary_vein"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_middle_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_middle_lobe_right",
+      "bronchi"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_middle_lobe_right",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_right",
+      "lung_middle_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_right",
+      "bronchi"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "lung_lower_lobe_right",
+      "heart"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "bronchi",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "bronchi",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "bronchi",
+      "lung_middle_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "bronchi",
+      "lung_lower_lobe_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "atrium_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "atrium_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "ventricle_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "ventricle_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "heart",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "aorta",
+      "pulmonary_vein"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "aorta",
+      "esophagus"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "pulmonary_vein",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "pulmonary_vein",
+      "lung_upper_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "pulmonary_vein",
+      "lung_lower_lobe_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "esophagus",
+      "heart"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "esophagus",
+      "aorta"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "esophagus",
+      "spinal_cord"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "spinal_cord",
+      "vertebrae"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "spinal_cord",
+      "esophagus"
+     ],
+     "touching_3d": false
+    },
+    {
+     "pair": [
+      "vertebrae",
+      "spinal_cord"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "atrium_left",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "atrium_left",
+      "ventricle_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "atrium_right",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "atrium_right",
+      "ventricle_right"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ventricle_left",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ventricle_left",
+      "atrium_left"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ventricle_right",
+      "heart"
+     ],
+     "touching_3d": true
+    },
+    {
+     "pair": [
+      "ventricle_right",
+      "atrium_right"
+     ],
+     "touching_3d": true
+    }
+   ]
+  }
+ ]
+}

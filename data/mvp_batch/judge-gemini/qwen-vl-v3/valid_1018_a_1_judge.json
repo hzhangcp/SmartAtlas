@@ -1,0 +1,138 @@
+{
+ "case": "valid_1018_a_1",
+ "slices": [
+  {
+   "slice": 108,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1819,
+      "completion_tokens": 265,
+      "total_tokens": 3690
+     },
+     "timestamp": "2026-10-02T16:03:28+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：左右颈总动脉的起源描述完全颠倒。正常解剖中，左颈总动脉直接起自主动脉弓，而右颈总动脉起自头臂干，图谱中的描述刚好相反。",
+      "严重的解剖学常识错误：在包含甲状腺、颈总动脉的颈部/上纵隔层面，绝不可能出现下腔静脉（其位于膈肌水平及以下，汇入右心房）。图谱强行解释下腔静脉在此层面'尚未完全进入膈肌'且与右颈总动脉紧邻，是极其荒谬的。",
+      "层面解剖逻辑混乱：同一横断面不可能同时显示甲状腺、升主动脉和下腔静脉。虽然几何事实中给出了升主动脉与甲状腺毗邻（可能源于底层数据的分割错误或极端病理情况），但图谱生成时未能识别出这种解剖学上的不可能性，反而进行了错误的合理化，会严重误导初学者。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 89,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2649,
+      "completion_tokens": 376,
+      "total_tokens": 4860
+     },
+     "timestamp": "2026-10-02T16:03:48+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "影像常识错误：脊髓（spinal_cord）的教学要点中称“周围脑脊液为更高密度环”，实际上在CT中脑脊液密度（约0-15 HU）低于脊髓软组织密度（约30-40 HU），应为低密度环。",
+      "解剖常识错误：左肺下叶（lung_lower_lobe_left）的教学要点中称“左下叶在该层面常显示舌段支气管开口”，实际上舌段属于左肺上叶，不属于下叶。",
+      "解剖常识错误：右肺下叶（lung_lower_lobe_right）的教学要点中称“仅显示背段与内基底段起始部”，主动脉弓层面位置较高，不可能出现内基底段（位于肺底）的起始部。",
+      "空间方位错误：主动脉（aorta）的空间描述称“左侧邻食管”，实际上主动脉弓位于食管和气管的左侧，因此应是其右侧（或内侧）邻食管。",
+      "空间方位错误：食管（esophagus）的空间描述称“右侧为气管”，实际上气管位于食管的正前方。",
+      "解剖常识错误：上腔静脉（superior_vena_cava）的教学要点称“上腔静脉在该层面常与右头臂静脉形成‘Y’形汇合”，实际上是左、右头臂静脉汇合形成上腔静脉。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 86,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2093,
+      "completion_tokens": 306,
+      "total_tokens": 4061
+     },
+     "timestamp": "2026-10-02T16:04:05+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "右肺上叶与上腔静脉的相对位置描述错误：上腔静脉位于右肺内侧（纵隔内），而非外侧（'外侧紧邻上腔静脉'、'紧贴右肺上叶外侧缘'表述严重违背解剖常识）。",
+      "层面解剖特征识别错误：该层面为主动脉弓水平，左右肺下叶的教学提示中称'常被心影遮蔽/心脏部分遮挡'严重违背解剖常识，心脏位于更低层面。",
+      "毗邻关系错误：右肺下叶空间描述称'内侧邻食管与降主动脉'，降主动脉位于左侧纵隔，右肺下叶不与其相邻。",
+      "气管与食管相对位置错误：气管应位于食管正前方，而非'紧邻食管右侧'。",
+      "主动脉形态描述矛盾：既然主动脉（aorta）与升主动脉（ascending_aorta）连续相接（提示为主动脉弓层面），将aorta的教学提示描述为'降主动脉在此层面呈椭圆形高密度影'不符合主动脉弓的实际解剖形态。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2292,
+      "completion_tokens": 278,
+      "total_tokens": 4188
+     },
+     "timestamp": "2026-10-02T16:04:23+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "层面定位自相矛盾：slice_summary称层面位于'气管分叉稍上方'，但具体结构描述中却出现了'心脏'、'右心室流出道'、'右肺动脉'等明显位于气管分叉下方的结构。",
+      "气管（trachea）毗邻描述严重错误：称其'前方为升主动脉起始部'，升主动脉起始部（主动脉根部）位置远低于气管，不可能在气管层面出现。",
+      "主动脉（aorta）与升主动脉（ascending_aorta）关系描述不符合解剖常识：若该层面为肺动脉干水平，升主动脉与降主动脉之间应有间隙，不会'紧贴（0体素）'；若为主动脉弓水平，两者应为连续结构，不应描述为紧贴的独立结构。",
+      "胸骨（sternum）形态描述错误：在轴位CT图像上，胸骨截面通常呈扁平的条状或椭圆形，而非'工'字形截面。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 60,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3300,
+      "completion_tokens": 263,
+      "total_tokens": 5963
+     },
+     "timestamp": "2026-10-02T16:04:43+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "左心室（ventricle_left）解剖常识错误：描述其“内腔呈月牙形”，实际上左心室横断面多呈圆形或椭圆形，右心室才呈月牙形。",
+      "右心室（ventricle_right）方位错误：右心室是心脏最靠前的结构，紧贴胸骨后方，描述为“位于心脏右下方”不准确。",
+      "左心房（atrium_left）描述违背常识：称其“常因容积小而显示不清”错误，左心房作为四大心腔之一，在CT上通常显示清晰且体积并不小。",
+      "椎骨（vertebrae）方位错误：描述“位于图像最左侧后方”严重不符，脊柱应位于中线后方。",
+      "脊髓（spinal_cord）术语混用：描述“脑脊液高信号”混淆了MRI（信号）与CT（密度）的影像学表述。"
+     ]
+    }
+   }
+  }
+ ]
+}

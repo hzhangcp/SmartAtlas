@@ -1,0 +1,121 @@
+{
+ "case": "valid_1027_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 25,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2189,
+      "completion_tokens": 110,
+      "total_tokens": 3958
+     },
+     "timestamp": "2026-09-21T23:39:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "slice_summary中声称'图像显示方向已逆时针旋转90度，左侧为背侧，右侧为腹侧'，这违背了标准医学影像的显示规范（标准横断面应为上方腹侧、下方背侧），属于严重的幻觉和解剖学常识错误。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 36,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1751,
+      "completion_tokens": 223,
+      "total_tokens": 3871
+     },
+     "timestamp": "2026-09-21T23:39:17+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "层面总结存在严重的解剖学常识错误：在正常的胸部横断面CT中，心脏位于气管分叉（隆突）下方。同一层面不可能同时观察到“气管分叉上方”的结构与“心脏”。",
+      "结构识别与空间描述脱离实际：在能够同时显示心脏、升主动脉和肺动脉根部的层面，气管早已分叉为左右主支气管。此处仍标记“气管”并描述其位于食管前方，不符合该层面的真实解剖（该层面食管前方通常为左心房）。",
+      "命名不够精确且易混淆：列表中同时出现了“主动脉”和“升主动脉”，但未明确“主动脉”在此处是否具体指代“降主动脉”，在教学上容易给住院医师造成困惑。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 39,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1518,
+      "completion_tokens": 133,
+      "total_tokens": 4062
+     },
+     "timestamp": "2026-09-21T23:38:54+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "层面总结（slice_summary）存在前后矛盾：开头称“主要展示了主动脉弓下方的纵隔结构”，但后文又指出“左前方为升主动脉及主动脉弓”，且aorta的教学提示中也提到“可见主动脉弓”。根据aorta与ascending_aorta直接毗邻的几何事实，该层面应正处于主动脉弓水平，而非“主动脉弓下方”。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 42,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1740,
+      "completion_tokens": 36,
+      "total_tokens": 4066
+     },
+     "timestamp": "2026-09-21T23:38:31+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 50,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1500,
+      "completion_tokens": 147,
+      "total_tokens": 4141
+     },
+     "timestamp": "2026-09-21T23:38:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间方位描述存在明显的逻辑矛盾：在描述左右颈总动脉时，将Y轴较小/较大解释为“左侧/右侧”；但在描述心脏时，又将Y坐标最大解释为“极下方”（上下方向）；同时在总结（slice_summary）中称图像“左侧为背侧，右侧为腹侧”（暗示X轴为屏幕左右方向）。同一坐标轴被赋予了相互冲突的方向含义，会严重误导对图像方位的理解。"
+     ]
+    }
+   }
+  }
+ ]
+}

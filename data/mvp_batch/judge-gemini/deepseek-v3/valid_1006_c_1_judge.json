@@ -1,0 +1,128 @@
+{
+ "case": "valid_1006_c_1",
+ "slices": [
+  {
+   "slice": 82,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1424,
+      "completion_tokens": 178,
+      "total_tokens": 5134
+     },
+     "timestamp": "2026-10-02T15:24:05+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间方位的描述直接使用了图像坐标的“上下左右”（如“略偏上”、“左上方”），在轴位CT中应转换为标准的解剖学方位词（如“前/后”、“内/外”）。直接使用图像坐标容易与临床阅片习惯（通常图像上方为前，下方为后）产生冲突，造成理解混淆。",
+      "部分结构的空间备注与教学提示存在表述上的割裂。例如食管的空间备注称其在气管“略偏上”，而教学提示正确指出“食管通常位于气管后方”，建议统一使用专业的解剖学方位词进行描述。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2490,
+      "completion_tokens": 238,
+      "total_tokens": 6481
+     },
+     "timestamp": "2026-10-02T15:24:38+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "食管的方位描述错误：根据坐标数据，食管(y=175)的y值大于主动脉(y=155)，应位于主动脉的右侧；解剖学常识中食管也位于主动脉弓/降主动脉的右侧。输出中错误地描述为“偏左（y较低）”。",
+      "椎骨的解剖描述略显片面：描述椎骨“构成椎管后壁”，实际上椎骨（包括前方的椎体和后方的椎弓）构成了椎管的完整周壁。",
+      "主动脉的定位描述不够准确：坐标显示aorta(x=145)与升主动脉(x=152)在前后方向上非常接近，说明此处的aorta更可能是主动脉弓前部，teaching_note中称其“位于后纵隔”与实际位置有偏差。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 65,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2435,
+      "completion_tokens": 315,
+      "total_tokens": 4707
+     },
+     "timestamp": "2026-10-02T15:24:57+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面定位与解剖关系的矛盾：Summary中定位为'气管分叉/主肺动脉水平'，但在该典型水平，升主动脉与降主动脉应被肺动脉（或左肺动脉）隔开，不应'直接相贴（0体素）'。若两者相贴，层面应更靠上，接近主动脉弓水平。",
+      "命名与指代不够准确：将'aorta'与'ascending_aorta'并列时，'aorta'通常应指代降主动脉（descending aorta）。但文中未明确指出其为降主动脉，且其坐标[150.3, 155.0]距离脊柱[98.3, 185.0]较远，不符合典型降主动脉紧贴脊柱左前方的解剖特征，容易引起初学者混淆。",
+      "心脏与肺动脉干的描述略显笼统：两者中心坐标几乎重叠（[148.1,134.5]与[147.2,133.6]），在主肺动脉水平，此处通常为右心室流出道向肺动脉干的过渡区，直接统称为'心脏'不够精确。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 60,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2464,
+      "completion_tokens": 103,
+      "total_tokens": 8317
+     },
+     "timestamp": "2026-10-02T15:25:42+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "椎体(91,184)与脊髓(90,184)的y坐标完全相同，但在椎体的空间描述中表述为‘y略小方向’，存在极轻微的坐标比较误差，但不影响整体解剖方位的理解。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 39,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2501,
+      "completion_tokens": 294,
+      "total_tokens": 6438
+     },
+     "timestamp": "2026-10-02T15:26:17+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "图像左右方位描述违背放射学常识：在标准轴位CT中，图像左侧应为患者右侧，图像右侧为患者左侧。描述中称左肺上叶“位于图像左上区”、右肺中叶“位于图像右下部”，存在严重的左右混淆。",
+      "心脏腔室相对位置描述存在严重解剖学错误：左心室被描述为“位于心脏轮廓的前上部”、“居右心室的内侧”，而右心室被描述为“前上部外侧”。实际上，右心室应位于心脏最前方，左心室位于左后方。",
+      "脊柱位置描述不当：椎骨被描述为“位于图像左后部”，正常情况下脊柱应位于纵隔正中后部。",
+      "空间描述与教学要点自相矛盾：例如左心房在空间描述中被定位为“左心室的后下方”，但在教学要点中又正确指出“左心房是最靠后的心腔”；右心室在空间描述中不如左心室靠前，教学要点却称“右心室最靠前”。"
+     ]
+    }
+   }
+  }
+ ]
+}

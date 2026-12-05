@@ -1,0 +1,119 @@
+{
+ "case": "valid_1005_a_1",
+ "slices": [
+  {
+   "slice": 114,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1368,
+      "completion_tokens": 126,
+      "total_tokens": 3156
+     },
+     "timestamp": "2026-10-02T15:21:43+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "脊髓与椎体的方位描述错误：脊髓应位于椎体后方的椎管内，spatial_note中描述脊髓位于椎体'右侧/略前'违背基本解剖常识。",
+      "升主动脉与甲状腺紧邻违背正常解剖常识：正常情况下两者相距较远，此处可能是病理状态（如胸骨后甲状腺肿）或算法分割错误，教学提示将其作为常规解剖关系讲解会误导住院医师。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 96,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2907,
+      "completion_tokens": 36,
+      "total_tokens": 4615
+     },
+     "timestamp": "2026-10-02T15:21:57+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 90,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1959,
+      "completion_tokens": 198,
+      "total_tokens": 7708
+     },
+     "timestamp": "2026-10-02T15:22:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间方位描述与坐标事实不符：在 `slice_summary` 和 `aorta` 的描述中，称主动脉位于气管的“左后方”。但根据提供的中心像素坐标（主动脉x=170.9，气管x=162.6，x坐标越大越靠腹侧），主动脉实际应位于气管的左前方。",
+      "空间逻辑自相矛盾：描述中称主动脉位于气管（x=162.6）后方，同时又位于食管（x=149.0）前方。由于气管本身已经在食管前方，主动脉不可能同时满足“在气管后方”且“在食管前方”。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 83,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2863,
+      "completion_tokens": 167,
+      "total_tokens": 5058
+     },
+     "timestamp": "2026-10-02T15:22:59+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "与给定几何事实矛盾：给定的毗邻对中明确包含 `[\"spinal_cord\", \"vertebrae\"]`，但在输出中脊髓和椎体的 `adjacent_to` 列表均为空，遗漏了这一毗邻关系。",
+      "影像学常识错误：脊髓的教学提示中提到“辨认时注意脊髓中心灰质/白质”，但在常规胸部CT图像上由于软组织分辨率限制，通常无法分辨脊髓的灰白质（这是MRI的优势），该提示对CT解剖教学不具适切性。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 62,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2942,
+      "completion_tokens": 36,
+      "total_tokens": 7882
+     },
+     "timestamp": "2026-10-02T15:23:32+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  }
+ ]
+}

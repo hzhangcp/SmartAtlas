@@ -1,0 +1,1515 @@
+{
+ "case": "valid_1001_a_1",
+ "arm": "E5_e2e_unconstrained",
+ "slices": [
+  {
+   "slice": 97,
+   "anchor": "thoracic_inlet",
+   "llm": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1334,
+      "completion_tokens": 621,
+      "total_tokens": 4461
+     },
+     "timestamp": "2026-09-19T23:58:26+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "structures": [
+      {
+       "name": "气管",
+       "adjacent_to": [
+        "食管",
+        "甲状腺"
+       ],
+       "spatial_note": "位于胸廓入口正中，食管前方，两侧被甲状腺包绕",
+       "teaching_note": "呈中央透亮含气影，是胸部CT定位纵隔结构的核心解剖标志。"
+      },
+      {
+       "name": "食管",
+       "adjacent_to": [
+        "气管",
+        "胸椎"
+       ],
+       "spatial_note": "位于气管正后方，胸椎椎体前方",
+       "teaching_note": "常呈扁平软组织密度影，需注意与气管后方的淋巴结或异常占位鉴别。"
+      },
+      {
+       "name": "甲状腺",
+       "adjacent_to": [
+        "气管"
+       ],
+       "spatial_note": "位于气管两侧及前方",
+       "teaching_note": "由于正常腺体含碘，平扫CT上密度自然高于周围肌肉，是识别甲状腺的特征。"
+      },
+      {
+       "name": "右肺尖",
+       "adjacent_to": [
+        "胸椎"
+       ],
+       "spatial_note": "位于纵隔结构右后方",
+       "teaching_note": "胸廓入口层面的肺尖部易发生肺大疱或隐匿性结节，需结合肺窗仔细观察。"
+      },
+      {
+       "name": "左肺尖",
+       "adjacent_to": [
+        "胸椎"
+       ],
+       "spatial_note": "位于纵隔结构左后方",
+       "teaching_note": "与右肺尖对称，阅片时应双侧对比观察有无胸膜增厚或占位性病变。"
+      },
+      {
+       "name": "胸椎",
+       "adjacent_to": [
+        "食管",
+        "右肺尖",
+        "左肺尖"
+       ],
+       "spatial_note": "位于食管后方，构成胸廓后界",
+       "teaching_note": "观察椎体骨质有无破坏及附件情况，是系统阅片不可遗漏的环节。"
+      },
+      {
+       "name": "锁骨",
+       "adjacent_to": [],
+       "spatial_note": "位于胸廓前上部，双侧对称分布",
+       "teaching_note": "胸锁关节及锁骨内侧端是评估颈胸交界区外伤和骨质病变的重要位置。"
+      }
+     ],
+     "slice_summary": "该层面为胸廓入口及颈胸交界区轴位CT平扫。图像清晰展示了气管、食管、甲状腺等中央轴心结构，以及双侧肺尖、锁骨和胸椎等边界。教学重点在于掌握颈胸交界区各结构的毗邻关系，特别是气管与食管的前后关系，以及利用甲状腺的高密度特征进行快速定位。同时，该层面是观察肺尖部隐匿病变和骨质破坏的常规易漏诊区域，需提醒住院医师建立由中心向外周、由软组织到骨骼的系统阅片习惯。"
+    }
+   },
+   "geometry_touching_pairs": [
+    [
+     "lung_upper_lobe_left",
+     "subclavian_artery_left"
+    ],
+    [
+     "lung_upper_lobe_right",
+     "subclavian_artery_right"
+    ],
+    [
+     "trachea",
+     "esophagus"
+    ],
+    [
+     "spinal_cord",
+     "vertebrae"
+    ],
+    [
+     "common_carotid_left",
+     "thyroid"
+    ],
+    [
+     "common_carotid_right",
+     "thyroid"
+    ]
+   ],
+   "adjacency_eval": [
+    {
+     "pair_raw": [
+      "气管",
+      "食管"
+     ],
+     "resolved": [
+      "trachea",
+      "esophagus"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "气管",
+      "甲状腺"
+     ],
+     "resolved": [
+      "trachea",
+      "thyroid"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "食管",
+      "气管"
+     ],
+     "resolved": [
+      "esophagus",
+      "trachea"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "食管",
+      "胸椎"
+     ],
+     "resolved": [
+      "esophagus",
+      "vertebrae"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "甲状腺",
+      "气管"
+     ],
+     "resolved": [
+      "thyroid",
+      "trachea"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "右肺尖",
+      "胸椎"
+     ],
+     "resolved": [
+      "lung_upper_lobe_right",
+      "vertebrae"
+     ],
+     "n_combos_checked": 3,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "左肺尖",
+      "胸椎"
+     ],
+     "resolved": [
+      "lung_upper_lobe_left",
+      "vertebrae"
+     ],
+     "n_combos_checked": 2,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "胸椎",
+      "食管"
+     ],
+     "resolved": [
+      "vertebrae",
+      "esophagus"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "胸椎",
+      "右肺尖"
+     ],
+     "resolved": [
+      "vertebrae",
+      "lung_upper_lobe_right"
+     ],
+     "n_combos_checked": 3,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "胸椎",
+      "左肺尖"
+     ],
+     "resolved": [
+      "vertebrae",
+      "lung_upper_lobe_left"
+     ],
+     "n_combos_checked": 2,
+     "touching_3d": false
+    }
+   ],
+   "adjacency_unverifiable": []
+  },
+  {
+   "slice": 91,
+   "anchor": "aortic_arch",
+   "llm": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1334,
+      "completion_tokens": 778,
+      "total_tokens": 3361
+     },
+     "timestamp": "2026-09-19T23:58:51+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "structures": [
+      {
+       "name": "气管",
+       "adjacent_to": [
+        "食管",
+        "右肺",
+        "左肺"
+       ],
+       "spatial_note": "位于纵隔中央，胸骨柄后方，胸椎前方",
+       "teaching_note": "气管是纵隔定位的核心标志，呈典型的含气低密度管状影。"
+      },
+      {
+       "name": "食管",
+       "adjacent_to": [
+        "气管",
+        "胸椎"
+       ],
+       "spatial_note": "位于气管正后方，胸椎前方，略偏左侧",
+       "teaching_note": "平扫CT上食管常呈扁平软组织密度影，有时腔内可见少量气体，需与肿大淋巴结鉴别。"
+      },
+      {
+       "name": "右肺",
+       "adjacent_to": [
+        "气管"
+       ],
+       "spatial_note": "位于气管右侧，占据右侧胸廓顶部",
+       "teaching_note": "肺尖部是结核和肿瘤（如Pancoast瘤）的好发部位，阅片时需仔细对比双侧对称性及胸膜情况。"
+      },
+      {
+       "name": "左肺",
+       "adjacent_to": [
+        "气管"
+       ],
+       "spatial_note": "位于气管左侧，占据左侧胸廓顶部",
+       "teaching_note": "观察肺尖时应注意肺实质内有无微小结节及局限性肺气肿。"
+      },
+      {
+       "name": "胸骨柄",
+       "adjacent_to": [
+        "锁骨"
+       ],
+       "spatial_note": "位于前胸壁正中，气管前方",
+       "teaching_note": "胸骨柄是前纵隔的重要骨性边界，其后方间隙常用于评估胸腺病变或异位甲状腺。"
+      },
+      {
+       "name": "胸椎",
+       "adjacent_to": [
+        "食管"
+       ],
+       "spatial_note": "位于后纵隔正中，食管正后方",
+       "teaching_note": "椎体及附件的骨质破坏是恶性肿瘤骨转移的常见表现，常规阅片不可遗漏骨窗观察。"
+      },
+      {
+       "name": "锁骨",
+       "adjacent_to": [
+        "胸骨柄"
+       ],
+       "spatial_note": "位于胸骨柄两侧，向外后方延伸",
+       "teaching_note": "胸锁关节层面是评估颈胸交界区及锁骨上淋巴结的重要解剖标志。"
+      }
+     ],
+     "slice_summary": "该层面为胸廓入口/肺尖层面，主要展示了气管、食管及双侧肺尖的解剖关系。前方可见胸骨柄与锁骨形成的胸锁关节，后方为胸椎。此层面是观察颈胸交界区病变（如甲状腺肿大向下延伸、纵隔淋巴结肿大及肺尖部肿瘤）的关键层面。在平扫图像上，纵隔大血管与周围软组织密度相近，需结合气管和骨性标志进行准确的解剖定位。"
+    }
+   },
+   "geometry_touching_pairs": [
+    [
+     "lung_upper_lobe_left",
+     "subclavian_artery_left"
+    ],
+    [
+     "lung_upper_lobe_right",
+     "subclavian_artery_right"
+    ],
+    [
+     "trachea",
+     "esophagus"
+    ],
+    [
+     "superior_vena_cava",
+     "common_carotid_right"
+    ],
+    [
+     "spinal_cord",
+     "vertebrae"
+    ],
+    [
+     "common_carotid_right",
+     "subclavian_artery_right"
+    ]
+   ],
+   "adjacency_eval": [
+    {
+     "pair_raw": [
+      "气管",
+      "食管"
+     ],
+     "resolved": [
+      "trachea",
+      "esophagus"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "气管",
+      "右肺"
+     ],
+     "resolved": [
+      "trachea",
+      "lung_upper_lobe_right"
+     ],
+     "n_combos_checked": 3,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "气管",
+      "左肺"
+     ],
+     "resolved": [
+      "trachea",
+      "lung_upper_lobe_left"
+     ],
+     "n_combos_checked": 2,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "食管",
+      "气管"
+     ],
+     "resolved": [
+      "esophagus",
+      "trachea"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "食管",
+      "胸椎"
+     ],
+     "resolved": [
+      "esophagus",
+      "vertebrae"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "右肺",
+      "气管"
+     ],
+     "resolved": [
+      "lung_upper_lobe_right",
+      "trachea"
+     ],
+     "n_combos_checked": 3,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "左肺",
+      "气管"
+     ],
+     "resolved": [
+      "lung_upper_lobe_left",
+      "trachea"
+     ],
+     "n_combos_checked": 2,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "胸椎",
+      "食管"
+     ],
+     "resolved": [
+      "vertebrae",
+      "esophagus"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    }
+   ],
+   "adjacency_unverifiable": [
+    {
+     "pair_raw": [
+      "胸骨柄",
+      "锁骨"
+     ],
+     "reason": "name_unresolved",
+     "src_candidates": [
+      "sternum"
+     ],
+     "dst_candidates": []
+    },
+    {
+     "pair_raw": [
+      "锁骨",
+      "胸骨柄"
+     ],
+     "reason": "name_unresolved",
+     "src_candidates": [],
+     "dst_candidates": [
+      "sternum"
+     ]
+    }
+   ]
+  },
+  {
+   "slice": 79,
+   "anchor": "ap_window",
+   "llm": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1334,
+      "completion_tokens": 599,
+      "total_tokens": 4927
+     },
+     "timestamp": "2026-09-19T23:59:31+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "structures": [
+      {
+       "name": "气管",
+       "adjacent_to": [
+        "食管",
+        "上纵隔血管"
+       ],
+       "spatial_note": "位于纵隔正中央，呈管状低密度含气影",
+       "teaching_note": "上纵隔的核心定位标志，需注意观察其管壁是否光整及管腔有无受压。"
+      },
+      {
+       "name": "食管",
+       "adjacent_to": [
+        "气管",
+        "胸椎"
+       ],
+       "spatial_note": "位于气管正后方，胸椎椎体前方",
+       "teaching_note": "正常呈扁平软组织影，管腔内可含少量气体，需与气管后方肿大淋巴结鉴别。"
+      },
+      {
+       "name": "上纵隔血管",
+       "adjacent_to": [
+        "气管"
+       ],
+       "spatial_note": "位于气管前外侧及胸骨柄后方",
+       "teaching_note": "平扫虽难区分头臂干、左颈总及左锁骨下动脉，但需熟悉其作为血管簇的整体解剖位置。"
+      },
+      {
+       "name": "胸椎",
+       "adjacent_to": [
+        "食管"
+       ],
+       "spatial_note": "位于后纵隔正中，构成胸腔后界",
+       "teaching_note": "阅片时常被忽视的盲区，应常规扫视椎体骨质及附件有无破坏。"
+      },
+      {
+       "name": "胸骨柄",
+       "adjacent_to": [],
+       "spatial_note": "位于前胸壁正中，构成前纵隔前界",
+       "teaching_note": "其后方的血管前间隙常有胸腺残余，是前纵隔肿瘤的好发部位。"
+      },
+      {
+       "name": "右肺上叶",
+       "adjacent_to": [],
+       "spatial_note": "占据右侧胸腔大部",
+       "teaching_note": "此层面主要显示右肺尖段，是结核和原发性肺癌的好发部位，需仔细观察有无微小结节。"
+      },
+      {
+       "name": "左肺上叶",
+       "adjacent_to": [],
+       "spatial_note": "占据左侧胸腔大部",
+       "teaching_note": "此层面显示左肺尖后段，同样需重点排查胸膜下及肺实质内的隐匿性病变。"
+      }
+     ],
+     "slice_summary": "该层面为主动脉弓上方的典型上纵隔层面。教学重点在于以中央的气管为核心标志，向后识别食管及胸椎，向前识别上纵隔大血管簇及胸骨柄。同时，该层面完整展示了双肺上叶尖部的肺实质，是肺部结核及早期肿瘤筛查的重点观察区域。住院医师应养成从纵隔向肺野、从中心向外周的系统性阅片习惯。"
+    }
+   },
+   "geometry_touching_pairs": [
+    [
+     "lung_upper_lobe_left",
+     "lung_lower_lobe_left"
+    ],
+    [
+     "lung_upper_lobe_right",
+     "lung_lower_lobe_right"
+    ],
+    [
+     "lung_upper_lobe_right",
+     "pulmonary_artery"
+    ],
+    [
+     "lung_upper_lobe_right",
+     "superior_vena_cava"
+    ],
+    [
+     "trachea",
+     "esophagus"
+    ],
+    [
+     "aorta",
+     "ascending_aorta"
+    ],
+    [
+     "superior_vena_cava",
+     "brachiocephalic_vein_right"
+    ],
+    [
+     "spinal_cord",
+     "vertebrae"
+    ]
+   ],
+   "adjacency_eval": [
+    {
+     "pair_raw": [
+      "气管",
+      "食管"
+     ],
+     "resolved": [
+      "trachea",
+      "esophagus"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "食管",
+      "气管"
+     ],
+     "resolved": [
+      "esophagus",
+      "trachea"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "食管",
+      "胸椎"
+     ],
+     "resolved": [
+      "esophagus",
+      "vertebrae"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "胸椎",
+      "食管"
+     ],
+     "resolved": [
+      "vertebrae",
+      "esophagus"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    }
+   ],
+   "adjacency_unverifiable": [
+    {
+     "pair_raw": [
+      "气管",
+      "上纵隔血管"
+     ],
+     "reason": "name_unresolved",
+     "src_candidates": [
+      "trachea"
+     ],
+     "dst_candidates": []
+    },
+    {
+     "pair_raw": [
+      "上纵隔血管",
+      "气管"
+     ],
+     "reason": "name_unresolved",
+     "src_candidates": [],
+     "dst_candidates": [
+      "trachea"
+     ]
+    }
+   ]
+  },
+  {
+   "slice": 67,
+   "anchor": "carina",
+   "llm": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1334,
+      "completion_tokens": 1070,
+      "total_tokens": 4738
+     },
+     "timestamp": "2026-09-20T00:00:00+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "structures": [
+      {
+       "name": "升主动脉",
+       "adjacent_to": [
+        "上腔静脉",
+        "主肺动脉",
+        "右肺动脉"
+       ],
+       "spatial_note": "位于纵隔前部，主肺动脉右侧，上腔静脉左侧，右肺动脉前方。",
+       "teaching_note": "升主动脉是纵隔前部的重要结构，其管径通常与主肺动脉相当或略小。"
+      },
+      {
+       "name": "主肺动脉",
+       "adjacent_to": [
+        "升主动脉",
+        "右肺动脉"
+       ],
+       "spatial_note": "位于纵隔前部，升主动脉左侧，向后分支为左右肺动脉。",
+       "teaching_note": "主肺动脉扩张常见于肺动脉高压，正常管径不应超过同层面升主动脉。"
+      },
+      {
+       "name": "上腔静脉",
+       "adjacent_to": [
+        "升主动脉",
+        "右肺动脉"
+       ],
+       "spatial_note": "位于升主动脉右侧，右肺动脉前外侧。",
+       "teaching_note": "上腔静脉收集上半身静脉血，其受压或阻塞可导致上腔静脉综合征。"
+      },
+      {
+       "name": "右肺动脉",
+       "adjacent_to": [
+        "升主动脉",
+        "上腔静脉",
+        "主肺动脉",
+        "右主支气管"
+       ],
+       "spatial_note": "起自主肺动脉，向右横穿纵隔，位于升主动脉和上腔静脉后方，右主支气管前方。",
+       "teaching_note": "右肺动脉较长，横跨纵隔，是寻找右肺门结构的重要解剖标志。"
+      },
+      {
+       "name": "右主支气管",
+       "adjacent_to": [
+        "右肺动脉",
+        "奇静脉"
+       ],
+       "spatial_note": "位于气管分叉右侧，右肺动脉后方，奇静脉前方。",
+       "teaching_note": "右主支气管较左侧短、粗且陡直，异物更容易坠入右侧。"
+      },
+      {
+       "name": "左主支气管",
+       "adjacent_to": [
+        "食管",
+        "降主动脉"
+       ],
+       "spatial_note": "位于气管分叉左侧，食管前方，降主动脉右前方。",
+       "teaching_note": "左主支气管较长且平缓，跨越降主动脉前方进入左肺门。"
+      },
+      {
+       "name": "降主动脉",
+       "adjacent_to": [
+        "左主支气管",
+        "食管"
+       ],
+       "spatial_note": "位于脊柱左前方，左主支气管后外侧。",
+       "teaching_note": "降主动脉紧贴脊柱左侧下行，其轮廓清晰度有助于判断后纵隔病变。"
+      },
+      {
+       "name": "食管",
+       "adjacent_to": [
+        "左主支气管",
+        "降主动脉",
+        "奇静脉"
+       ],
+       "spatial_note": "位于左主支气管后方，降主动脉右侧，脊柱前方。",
+       "teaching_note": "食管在CT上常呈扁平状，内可含少量气体，需与纵隔淋巴结鉴别。"
+      },
+      {
+       "name": "奇静脉",
+       "adjacent_to": [
+        "右主支气管",
+        "食管"
+       ],
+       "spatial_note": "位于脊柱右前方，右主支气管后方。",
+       "teaching_note": "奇静脉是右侧后纵隔的重要静脉通道，在此层面或稍上方汇入上腔静脉。"
+      }
+     ],
+     "slice_summary": "本层面为气管隆突下层面，是观察纵隔大血管及气管分叉的关键层面。前方可见升主动脉、上腔静脉及主肺动脉，右肺动脉横跨纵隔向右延伸；中部可见右主支气管与左主支气管分叉；后方可见降主动脉、食管及奇静脉。掌握此层面各结构的相对位置关系，对于识别纵隔淋巴结肿大及血管病变至关重要。"
+    }
+   },
+   "geometry_touching_pairs": [
+    [
+     "lung_upper_lobe_left",
+     "lung_lower_lobe_left"
+    ],
+    [
+     "lung_upper_lobe_left",
+     "bronchi"
+    ],
+    [
+     "lung_upper_lobe_right",
+     "lung_lower_lobe_right"
+    ],
+    [
+     "lung_upper_lobe_right",
+     "pulmonary_artery"
+    ],
+    [
+     "lung_upper_lobe_right",
+     "superior_vena_cava"
+    ],
+    [
+     "lung_lower_lobe_right",
+     "esophagus"
+    ],
+    [
+     "trachea",
+     "esophagus"
+    ],
+    [
+     "heart",
+     "pulmonary_artery"
+    ],
+    [
+     "aorta",
+     "pulmonary_artery"
+    ],
+    [
+     "aorta",
+     "ascending_aorta"
+    ],
+    [
+     "pulmonary_artery",
+     "ascending_aorta"
+    ],
+    [
+     "spinal_cord",
+     "vertebrae"
+    ]
+   ],
+   "adjacency_eval": [
+    {
+     "pair_raw": [
+      "升主动脉",
+      "上腔静脉"
+     ],
+     "resolved": [
+      "aorta",
+      "superior_vena_cava"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "升主动脉",
+      "主肺动脉"
+     ],
+     "resolved": [
+      "aorta",
+      "pulmonary_artery"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "升主动脉",
+      "右肺动脉"
+     ],
+     "resolved": [
+      "aorta",
+      "pulmonary_artery"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "主肺动脉",
+      "升主动脉"
+     ],
+     "resolved": [
+      "pulmonary_artery",
+      "aorta"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "上腔静脉",
+      "升主动脉"
+     ],
+     "resolved": [
+      "superior_vena_cava",
+      "aorta"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "上腔静脉",
+      "右肺动脉"
+     ],
+     "resolved": [
+      "superior_vena_cava",
+      "pulmonary_artery"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "右肺动脉",
+      "升主动脉"
+     ],
+     "resolved": [
+      "pulmonary_artery",
+      "aorta"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "右肺动脉",
+      "上腔静脉"
+     ],
+     "resolved": [
+      "pulmonary_artery",
+      "superior_vena_cava"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "右肺动脉",
+      "右主支气管"
+     ],
+     "resolved": [
+      "pulmonary_artery",
+      "bronchi"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "右主支气管",
+      "右肺动脉"
+     ],
+     "resolved": [
+      "bronchi",
+      "pulmonary_artery"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "左主支气管",
+      "食管"
+     ],
+     "resolved": [
+      "bronchi",
+      "esophagus"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "左主支气管",
+      "降主动脉"
+     ],
+     "resolved": [
+      "bronchi",
+      "aorta"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "降主动脉",
+      "左主支气管"
+     ],
+     "resolved": [
+      "aorta",
+      "bronchi"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "降主动脉",
+      "食管"
+     ],
+     "resolved": [
+      "aorta",
+      "esophagus"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "食管",
+      "左主支气管"
+     ],
+     "resolved": [
+      "esophagus",
+      "bronchi"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "食管",
+      "降主动脉"
+     ],
+     "resolved": [
+      "esophagus",
+      "aorta"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    }
+   ],
+   "adjacency_unverifiable": [
+    {
+     "pair_raw": [
+      "主肺动脉",
+      "右肺动脉"
+     ],
+     "reason": "self_pair_only",
+     "src_candidates": [
+      "pulmonary_artery"
+     ],
+     "dst_candidates": [
+      "pulmonary_artery"
+     ]
+    },
+    {
+     "pair_raw": [
+      "右肺动脉",
+      "主肺动脉"
+     ],
+     "reason": "self_pair_only",
+     "src_candidates": [
+      "pulmonary_artery"
+     ],
+     "dst_candidates": [
+      "pulmonary_artery"
+     ]
+    },
+    {
+     "pair_raw": [
+      "右主支气管",
+      "奇静脉"
+     ],
+     "reason": "name_unresolved",
+     "src_candidates": [
+      "bronchi"
+     ],
+     "dst_candidates": []
+    },
+    {
+     "pair_raw": [
+      "食管",
+      "奇静脉"
+     ],
+     "reason": "name_unresolved",
+     "src_candidates": [
+      "esophagus"
+     ],
+     "dst_candidates": []
+    },
+    {
+     "pair_raw": [
+      "奇静脉",
+      "右主支气管"
+     ],
+     "reason": "name_unresolved",
+     "src_candidates": [],
+     "dst_candidates": [
+      "bronchi"
+     ]
+    },
+    {
+     "pair_raw": [
+      "奇静脉",
+      "食管"
+     ],
+     "reason": "name_unresolved",
+     "src_candidates": [],
+     "dst_candidates": [
+      "esophagus"
+     ]
+    }
+   ]
+  },
+  {
+   "slice": 43,
+   "anchor": "hilum_heart",
+   "llm": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1334,
+      "completion_tokens": 920,
+      "total_tokens": 4924
+     },
+     "timestamp": "2026-09-20T00:00:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "structures": [
+      {
+       "name": "心脏",
+       "adjacent_to": [
+        "右肺中叶",
+        "左肺上叶",
+        "胸骨"
+       ],
+       "spatial_note": "位于胸腔中央偏左，前邻胸骨，两侧与双肺相邻",
+       "teaching_note": "肺窗下心脏呈均匀软组织密度影，主要用于评估其对邻近肺组织的压迫或边界关系。"
+      },
+      {
+       "name": "右肺中叶",
+       "adjacent_to": [
+        "心脏",
+        "右肺斜裂"
+       ],
+       "spatial_note": "位于右心缘旁，右肺斜裂前内侧",
+       "teaching_note": "右心缘模糊是右肺中叶病变的经典影像学征象（剪影征）。"
+      },
+      {
+       "name": "右肺下叶",
+       "adjacent_to": [
+        "右肺斜裂",
+        "胸椎"
+       ],
+       "spatial_note": "位于右肺斜裂后外侧，脊柱右侧",
+       "teaching_note": "该层面右肺下叶背段及基底段血管纹理丰富，需注意观察有无支气管扩张或渗出。"
+      },
+      {
+       "name": "右肺斜裂",
+       "adjacent_to": [
+        "右肺中叶",
+        "右肺下叶"
+       ],
+       "spatial_note": "自外后向内前斜行，分隔右肺中叶与下叶",
+       "teaching_note": "肺窗上表现为细线状无血管区，是定位肺叶病变的关键解剖标志。"
+      },
+      {
+       "name": "左肺上叶",
+       "adjacent_to": [
+        "心脏",
+        "左肺斜裂"
+       ],
+       "spatial_note": "位于左心缘旁，左肺斜裂前内侧，此层面主要为舌段",
+       "teaching_note": "左心缘的清晰度依赖于左肺上叶舌段的充气状态，舌段病变常致左心缘轮廓消失。"
+      },
+      {
+       "name": "左肺下叶",
+       "adjacent_to": [
+        "左肺斜裂",
+        "降主动脉",
+        "胸椎"
+       ],
+       "spatial_note": "位于左肺斜裂后外侧，降主动脉左侧",
+       "teaching_note": "左下肺基底段是吸入性肺炎和坠积性病变的好发部位，阅片时需重点关注后方区域。"
+      },
+      {
+       "name": "左肺斜裂",
+       "adjacent_to": [
+        "左肺上叶",
+        "左肺下叶"
+       ],
+       "spatial_note": "自外后向内前斜行，分隔左肺上叶与下叶",
+       "teaching_note": "与右侧类似，左斜裂是划分左肺上下叶的唯一边界，正常呈线状或带状透亮区。"
+      },
+      {
+       "name": "降主动脉",
+       "adjacent_to": [
+        "左肺下叶",
+        "胸椎"
+       ],
+       "spatial_note": "位于胸椎左前方，左肺下叶内侧",
+       "teaching_note": "肺窗上呈圆形软组织密度，需注意其边缘是否光整，有无增宽或与肺部病变粘连。"
+      },
+      {
+       "name": "胸椎",
+       "adjacent_to": [
+        "降主动脉",
+        "右肺下叶",
+        "左肺下叶"
+       ],
+       "spatial_note": "位于胸腔正中偏后，构成胸廓后壁中轴",
+       "teaching_note": "虽然是肺窗，但仍可初步观察椎体骨质有无明显破坏或硬化。"
+      },
+      {
+       "name": "胸骨",
+       "adjacent_to": [
+        "心脏"
+       ],
+       "spatial_note": "位于胸廓前壁正中",
+       "teaching_note": "肺窗下主要观察其形态，注意有无骨折或骨质破坏。"
+      }
+     ],
+     "slice_summary": "本层面为下胸部常规轴位CT肺窗图像，主要展示了心脏大血管根部水平的双肺下部解剖结构。图像清晰显示了双侧斜裂（将双肺划分为前方的中/上叶和后方的下叶）、丰富的肺纹理（肺动静脉分支）以及中央的心脏和降主动脉轮廓。教学重点在于掌握通过斜裂准确定位肺叶，并利用心脏及主动脉边缘的'剪影征'原理来辅助判断肺部病变的解剖位置。"
+    }
+   },
+   "geometry_touching_pairs": [
+    [
+     "lung_upper_lobe_left",
+     "lung_lower_lobe_left"
+    ],
+    [
+     "lung_upper_lobe_left",
+     "heart"
+    ],
+    [
+     "lung_lower_lobe_left",
+     "aorta"
+    ],
+    [
+     "lung_upper_lobe_right",
+     "lung_lower_lobe_right"
+    ],
+    [
+     "lung_middle_lobe_right",
+     "lung_lower_lobe_right"
+    ],
+    [
+     "lung_middle_lobe_right",
+     "heart"
+    ],
+    [
+     "lung_middle_lobe_right",
+     "atrium_right"
+    ],
+    [
+     "lung_lower_lobe_right",
+     "heart"
+    ],
+    [
+     "lung_lower_lobe_right",
+     "esophagus"
+    ],
+    [
+     "lung_lower_lobe_right",
+     "atrium_right"
+    ],
+    [
+     "heart",
+     "atrium_left"
+    ],
+    [
+     "heart",
+     "atrium_right"
+    ],
+    [
+     "heart",
+     "ventricle_left"
+    ],
+    [
+     "heart",
+     "ventricle_right"
+    ],
+    [
+     "spinal_cord",
+     "vertebrae"
+    ],
+    [
+     "atrium_left",
+     "ventricle_left"
+    ],
+    [
+     "atrium_right",
+     "ventricle_right"
+    ]
+   ],
+   "adjacency_eval": [
+    {
+     "pair_raw": [
+      "心脏",
+      "右肺中叶"
+     ],
+     "resolved": [
+      "heart",
+      "lung_middle_lobe_right"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "心脏",
+      "左肺上叶"
+     ],
+     "resolved": [
+      "heart",
+      "lung_upper_lobe_left"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "心脏",
+      "胸骨"
+     ],
+     "resolved": [
+      "heart",
+      "sternum"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "右肺中叶",
+      "心脏"
+     ],
+     "resolved": [
+      "lung_middle_lobe_right",
+      "heart"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "右肺中叶",
+      "右肺斜裂"
+     ],
+     "resolved": [
+      "lung_middle_lobe_right",
+      "lung_upper_lobe_right"
+     ],
+     "n_combos_checked": 2,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "右肺下叶",
+      "右肺斜裂"
+     ],
+     "resolved": [
+      "lung_lower_lobe_right",
+      "lung_upper_lobe_right"
+     ],
+     "n_combos_checked": 2,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "右肺下叶",
+      "胸椎"
+     ],
+     "resolved": [
+      "lung_lower_lobe_right",
+      "vertebrae"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "右肺斜裂",
+      "右肺中叶"
+     ],
+     "resolved": [
+      "lung_upper_lobe_right",
+      "lung_middle_lobe_right"
+     ],
+     "n_combos_checked": 2,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "右肺斜裂",
+      "右肺下叶"
+     ],
+     "resolved": [
+      "lung_upper_lobe_right",
+      "lung_lower_lobe_right"
+     ],
+     "n_combos_checked": 2,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "左肺上叶",
+      "心脏"
+     ],
+     "resolved": [
+      "lung_upper_lobe_left",
+      "heart"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "左肺上叶",
+      "左肺斜裂"
+     ],
+     "resolved": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "左肺下叶",
+      "左肺斜裂"
+     ],
+     "resolved": [
+      "lung_lower_lobe_left",
+      "lung_upper_lobe_left"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "左肺下叶",
+      "降主动脉"
+     ],
+     "resolved": [
+      "lung_lower_lobe_left",
+      "aorta"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "左肺下叶",
+      "胸椎"
+     ],
+     "resolved": [
+      "lung_lower_lobe_left",
+      "vertebrae"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "左肺斜裂",
+      "左肺上叶"
+     ],
+     "resolved": [
+      "lung_lower_lobe_left",
+      "lung_upper_lobe_left"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "左肺斜裂",
+      "左肺下叶"
+     ],
+     "resolved": [
+      "lung_upper_lobe_left",
+      "lung_lower_lobe_left"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "降主动脉",
+      "左肺下叶"
+     ],
+     "resolved": [
+      "aorta",
+      "lung_lower_lobe_left"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": true
+    },
+    {
+     "pair_raw": [
+      "降主动脉",
+      "胸椎"
+     ],
+     "resolved": [
+      "aorta",
+      "vertebrae"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "胸椎",
+      "降主动脉"
+     ],
+     "resolved": [
+      "vertebrae",
+      "aorta"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "胸椎",
+      "右肺下叶"
+     ],
+     "resolved": [
+      "vertebrae",
+      "lung_lower_lobe_right"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "胸椎",
+      "左肺下叶"
+     ],
+     "resolved": [
+      "vertebrae",
+      "lung_lower_lobe_left"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    },
+    {
+     "pair_raw": [
+      "胸骨",
+      "心脏"
+     ],
+     "resolved": [
+      "sternum",
+      "heart"
+     ],
+     "n_combos_checked": 1,
+     "touching_3d": false
+    }
+   ],
+   "adjacency_unverifiable": []
+  }
+ ]
+}

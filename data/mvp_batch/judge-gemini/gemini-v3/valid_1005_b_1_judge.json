@@ -1,0 +1,128 @@
+{
+ "case": "valid_1005_b_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 25,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2086,
+      "completion_tokens": 207,
+      "total_tokens": 4226
+     },
+     "timestamp": "2026-09-21T23:27:53+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "层面总结中关于图像方向的描述（'左侧为背侧，右侧为腹侧，上方为左侧，下方为右侧'）严重违背常规CT横断面的标准显示习惯（标准为上方为腹侧，下方为背侧，左侧为右侧，右侧为左侧），属于明显的模型幻觉，极易引起误导。",
+      "右肺上叶与中叶的空间关系描述不符合解剖常识。解剖上右肺中叶位于前下部，若在同一横断面同时显示上、中叶，通常中叶位于前方（靠近右心缘），上叶位于后方或外侧，而非描述中的'右肺上叶位于前部，后方与中叶相邻'。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 37,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2057,
+      "completion_tokens": 262,
+      "total_tokens": 4504
+     },
+     "timestamp": "2026-09-21T23:27:33+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "降主动脉（aorta）与食管的空间关系描述错误：解剖上降主动脉应位于食管的左后方，而非输出中所述的‘左前方’。",
+      "层面总结（slice_summary）中出现‘图像逆时针旋转90度显示，左侧为背侧，右侧为腹侧’的表述，完全不符合标准临床CT横断面的显示规范，属于模型产生的严重幻觉。",
+      "在包含心室的层面，升主动脉与降主动脉在空间上相距较远（被其他纵隔结构分隔），描述两者‘紧密毗邻’违背了解剖学常识（即使几何事实中存在该毗邻对，也应考虑为主动脉弓层面或分割误差，而非在心室层面强行解释为紧密毗邻）。",
+      "气管与食管的位置关系描述不够准确，食管通常位于气管的正后方或稍偏左，而非单纯的‘左后方’。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 40,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1994,
+      "completion_tokens": 175,
+      "total_tokens": 3773
+     },
+     "timestamp": "2026-09-21T23:27:11+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "严重的影像学常识错误：slice_summary中描述'图像显示患者处于俯卧位（背侧在上方，腹侧在下方）'。标准CT轴位图像在展示时，无论患者实际扫描体位如何，均遵循腹侧（前）在上方、背侧（后）在下方的惯例。",
+      "解剖层面跨度存在矛盾：同一横断面不太可能同时显示右头臂静脉汇入上腔静脉（位于上纵隔）以及心房/心室基底部（位于中下纵隔），这在真实人体解剖中跨度过大。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 44,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1833,
+      "completion_tokens": 114,
+      "total_tokens": 3211
+     },
+     "timestamp": "2026-09-21T23:26:53+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "slice_summary中关于图像显示方向的描述（'逆时针旋转90度，即左侧为背侧，右侧为腹侧，上方为左侧，下方为右侧'）严重违背标准医学影像（CT轴位）的阅片习惯和解剖常识，极易误导初学者。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 50,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1401,
+      "completion_tokens": 219,
+      "total_tokens": 2836
+     },
+     "timestamp": "2026-09-21T23:26:36+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 3,
+     "issues": [
+      "严重的解剖学常识错误：右肺中叶位于气管隆突下方，正常解剖中不可能与气管直接毗邻。虽然输出中提示了'模型标注的变异'，但这极有可能是底层分割模型的严重识别错误，不应作为正常解剖关系进行教学。",
+      "层面定位与包含结构存在严重矛盾：层面总结将其定位为'颈胸交界处（胸廓入口）'，但结构列表中却出现了'右肺中叶'和'心脏'。在真实的横断面CT中，胸廓入口层面不可能同时显示甲状腺和右肺中叶/心脏。",
+      "教学内容存在误导风险：基于错误的分割结果（如右肺中叶与气管毗邻）进行教学说明，会给住院医师建立错误的解剖空间概念。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "case": "valid_1019_b_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 57,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2039,
+      "completion_tokens": 309,
+      "total_tokens": 4289
+     },
+     "timestamp": "2026-09-21T23:08:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "解剖常识错误：食管通常位于降主动脉的前方或右前方，空间描述中称其“位于主动脉的后方”是错误的。",
+      "解剖常识错误：该层面同时显示了四个心腔，说明处于心脏层面，此时可见的应为降主动脉（位于心脏后方）或升主动脉根部，教学提示中称“主动脉在影像中通常位于心脏的上方”不符合该层面的实际情况。",
+      "解剖描述不准确：左心房是心脏最靠后的心腔，空间描述仅称其“位于心脏的左侧”不够准确。",
+      "逻辑错误：心房和心室本身就是心脏的组成部分，空间描述和教学提示中将其与“心脏”作为独立结构并列，并称“通过其与心脏的直接接触来确认”，属于部分与整体概念混淆，逻辑荒谬。",
+      "教学提示模板化且无信息量：几乎所有结构的教学提示均套用“XX的识别可通过其与YY的直接接触来确认”的句式，完全缺乏真实的影像解剖辨认要点（如形态特征、特征性毗邻、密度差异等），对住院医师毫无教学价值。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1937,
+      "completion_tokens": 266,
+      "total_tokens": 4148
+     },
+     "timestamp": "2026-09-21T23:08:19+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "空间描述（spatial_note）中直接输出了底层像素坐标（如“中心像素(182.1, 115.0)”）和体素距离（如“距离食管约1个体素”），对临床医生和住院医师毫无实际解剖学意义。",
+      "教学要点（teaching_note）高度模板化且极其笼统（如“X的识别可通过其位置和与Y的关系”），缺乏关于结构形态、密度特征或具体相对方位的实质性教学信息。",
+      "语言表达生硬，存在大量同义反复的语病，如“位于左肺上叶”、“位于气管”、“位于心脏”等，表述极不自然。",
+      "毗邻关系双向记录不完整：例如几何事实中包含[lung_upper_lobe_right, superior_vena_cava]和[pulmonary_artery, ascending_aorta]，但在superior_vena_cava和ascending_aorta的adjacent_to列表中遗漏了对应的反向结构。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 86,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1432,
+      "completion_tokens": 228,
+      "total_tokens": 2941
+     },
+     "timestamp": "2026-09-21T23:07:55+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "严重解剖常识错误：脊髓位于椎骨的椎管内，被椎骨环绕，而不是“位于椎骨的前方”（实际上椎体位于脊髓的前方）。",
+      "结构关系描述自相矛盾且方位不准确：aorta条目称与升主动脉“相距约1.4个体素”，而ascending_aorta条目却称与主动脉“接触”；此外，若aorta指代降主动脉，其应位于升主动脉的左后方，而非单纯的“下方”。",
+      "教学提示（teaching_note）毫无信息量：所有结构的教学提示均为“XX是重要组成部分，需注意其病变”等模板化废话，完全缺乏CT影像学上的辨认要点（如密度、形态、关键毗邻标志），对住院医师无任何实际帮助。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2049,
+      "completion_tokens": 294,
+      "total_tokens": 3885
+     },
+     "timestamp": "2026-09-21T23:07:39+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：描述'脊髓位于椎骨的前方'和'椎骨位于脊髓的后方'错误，脊髓应位于椎管内，被椎骨包绕。",
+      "逻辑自相矛盾：上腔静脉的描述中称其位于右头臂静脉前方，而右头臂静脉的描述中又称其位于上腔静脉前方。",
+      "命名错误：左上肺叶的spatial_note中将'左头臂静脉(brachiocephalic_vein_left)'错误表述为'左侧头臂干'。",
+      "表述生硬：文本中直接暴露了'距离为0体素'、'距离为未知'等底层数据格式，不符合解剖图谱的自然语言表述习惯。",
+      "教学提示笼统无信息：teaching_note高度模板化，全篇重复'XX的识别可通过其与YY的相对位置来确认'，缺乏实际的影像学辨认要点。",
+      "幻觉生成：输出了几何事实中未提供的气管(trachea)和胸骨(sternum)。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 108,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1152,
+      "completion_tokens": 267,
+      "total_tokens": 2822
+     },
+     "timestamp": "2026-09-21T23:07:19+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管的spatial_note存在明显语病（'位于气管的前方'，主语混乱）。",
+      "气管的teaching_note存在严重解剖学常识错误（'气管通常位于甲状腺的下方'，实际上甲状腺峡部位于气管前方，侧叶位于气管两侧）。",
+      "左锁骨下动脉的spatial_note存在解剖学错误（'位于肺上叶的下方'，实际上左锁骨下动脉位于胸膜顶/肺尖的内侧及上方）。",
+      "图谱输出了多个未在给定几何事实中确认的毗邻关系（如左肺上叶与主动脉、气管与甲状腺、食管与椎骨等），存在幻觉风险。",
+      "teaching_note表述高度模板化且极其笼统（如'XX的识别可通过其与YY的相对位置/接触关系'），缺乏具体的影像学特征（如形态、密度、走形），对住院医师的实际教学价值很低。"
+     ]
+    }
+   }
+  }
+ ]
+}

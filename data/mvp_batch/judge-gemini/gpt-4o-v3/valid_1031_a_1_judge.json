@@ -1,0 +1,109 @@
+{
+ "case": "valid_1031_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 37,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1452,
+      "completion_tokens": 252,
+      "total_tokens": 2636
+     },
+     "timestamp": "2026-09-21T23:24:51+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重解剖常识错误：脊髓应位于椎体后方的椎管内，而不是'椎体前方'；椎体应位于脊髓前方，而不是'脊髓后方'。",
+      "空间方位描述不准确：左心房是心脏最靠后的心腔，右心室是心脏最靠前（紧贴胸骨）的心腔，图谱中仅用'左侧'、'右下方'描述，缺乏三维空间感。",
+      "结构层级混淆：将整体的'心脏 (heart)'与具体的四个心腔（心房、心室）作为并列的毗邻结构进行描述，逻辑上存在重叠和冗余。",
+      "教学提示过于笼统：大量使用'识别其位置有助于理解XX解剖'的模板化废话，缺乏对住院医师有实际帮助的影像辨认要点（如降主动脉与脊柱的位置关系、各心腔的相对前后位置等）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 77,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1707,
+      "completion_tokens": 248,
+      "total_tokens": 3090
+     },
+     "timestamp": "2026-09-21T23:24:38+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：脊髓位于椎管内，即椎体的后方。输出中描述为'脊髓位于椎体前方'及'椎体位于脊髓后方'完全违背解剖学常识。",
+      "与几何事实矛盾：右侧颈总动脉与右头臂静脉在几何事实中为毗邻对，但空间描述中称'距右头臂静脉约1个体素'，未体现紧密毗邻关系。",
+      "描述遗漏：右上肺叶的空间描述(spatial_note)中未提及与右中肺叶的接触关系，尽管其adjacent_to列表中已列出。",
+      "教学提示过于笼统：如'左侧颈总动脉在CT上位于左侧颈部'、'气管在CT上呈现为中央的管状结构'等表述缺乏具体的影像学辨认要点，对住院医师实际阅片帮助有限。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1362,
+      "completion_tokens": 227,
+      "total_tokens": 2765
+     },
+     "timestamp": "2026-09-21T23:24:23+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：脊髓与椎体的前后关系描述完全颠倒。脊髓应位于椎体后方的椎管内，而非'位于椎体前方'；同理，椎体应位于脊髓前方，而非'位于脊髓后方'。",
+      "教学提示过于笼统（如'左上肺叶在CT上通常位于左侧胸腔的上部'、'左侧颈总动脉在CT上通常位于左侧颈部'），缺乏具体的影像学特征（如密度、形态）和关键辨认标志，对住院医师实际阅片帮助有限。",
+      "右头臂静脉与上腔静脉的空间关系描述（'位于上腔静脉的右侧，距离约3个体素'）在解剖学上不准确，且未在给定的几何事实中得到支持。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1284,
+      "completion_tokens": 238,
+      "total_tokens": 3053
+     },
+     "timestamp": "2026-09-21T23:24:08+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "解剖学常识错误（严重）：脊髓的空间描述称其“位于椎体前方”，实际上脊髓应位于椎体后方的椎管内。",
+      "解剖学常识错误（严重）：椎体的教学描述称“椎体在CT上呈现为椎管内的高密度骨性结构”，实际上椎管是由椎骨围成的，椎体不可能位于椎管内；同时称椎体“位于脊髓后方”也是错误的（椎体位于脊髓前方）。",
+      "表述不妥：心脏距离右上肺叶达80.8体素，说明心脏并不在当前层面内，将其纳入该层面的图谱输出并描述距离缺乏实际教学意义。",
+      "表述笼统（轻微）：脊髓在CT上为软组织密度，相较于周围的脑脊液密度略高，直接将其称为“低密度结构”不够准确。"
+     ]
+    }
+   }
+  }
+ ]
+}

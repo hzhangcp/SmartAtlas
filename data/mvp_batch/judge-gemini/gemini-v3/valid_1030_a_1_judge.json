@@ -1,0 +1,125 @@
+{
+ "case": "valid_1030_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 21,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2617,
+      "completion_tokens": 209,
+      "total_tokens": 4252
+     },
+     "timestamp": "2026-09-21T23:41:21+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "层面总结中提到'图像显示为顺时针旋转90度，左侧为背侧，右侧为腹侧'，不符合临床标准CT横断面图像的显示习惯（标准为上方腹侧、下方背侧），容易引起临床医生的混淆。",
+      "肺静脉的空间描述中使用了'约1.4体素'这种底层图像处理术语，不符合临床解剖学的常规表述，建议转换为实际物理距离（如毫米）或直接描述解剖关系。",
+      "受限于输入的几何事实，将心脏整体与其内部的房室结构（如左心房、右心室等）描述为'毗邻'关系，在解剖学逻辑上略显不妥，实际上应为包含与被包含的关系。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 36,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2504,
+      "completion_tokens": 202,
+      "total_tokens": 4983
+     },
+     "timestamp": "2026-09-21T23:41:05+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "食管（esophagus）的空间描述中称'右前侧与主动脉接触'存在解剖学常识错误。正常情况下，降主动脉位于食管的左后方，主动脉弓位于其左侧，主动脉不可能位于食管的右前侧。",
+      "主动脉（aorta）的空间描述中称'背侧紧邻食管'存在解剖学错误。降主动脉通常位于食管的左后方，因此食管应位于主动脉的右前侧，而非主动脉的背侧。",
+      "胸腺（thymus）的空间描述中称'位于前纵隔偏右'，但又描述其'最靠近左肺上叶'，存在左右方位的逻辑矛盾。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 40,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2148,
+      "completion_tokens": 36,
+      "total_tokens": 4555
+     },
+     "timestamp": "2026-09-21T23:40:42+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 44,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2048,
+      "completion_tokens": 102,
+      "total_tokens": 4721
+     },
+     "timestamp": "2026-09-21T23:40:19+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "空间描述中出现了未在给定几何事实中提供的具体体素距离（如‘约1.4个体素’、‘约3.0个体素’、‘约2.0个体素’），属于无中生有的数据幻觉，建议删除具体的体素数值。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 53,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1437,
+      "completion_tokens": 162,
+      "total_tokens": 3285
+     },
+     "timestamp": "2026-09-21T23:39:54+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 3,
+     "teaching_quality": 4,
+     "issues": [
+      "层面总结中'左侧为背侧，右侧为腹侧'的表述与常规CT横断面阅片习惯相悖，且与具体结构描述（如'气管左侧'、'气管正后方'）自相矛盾，属于明显的方位描述错误。",
+      "结构列表中仅描述了'左肺上叶'，遗漏了同层面对称的'右肺上叶'。",
+      "颈部/胸廓入口层面的重要血管'颈内静脉'未被提及，存在明显遗漏。"
+     ]
+    }
+   }
+  }
+ ]
+}

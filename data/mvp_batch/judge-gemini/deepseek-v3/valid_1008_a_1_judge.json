@@ -1,0 +1,128 @@
+{
+ "case": "valid_1008_a_1",
+ "slices": [
+  {
+   "slice": 87,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1979,
+      "completion_tokens": 222,
+      "total_tokens": 3958
+     },
+     "timestamp": "2026-10-02T15:24:49+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "存在严重的解剖学常识冲突：正常情况下，升主动脉位于主动脉弓下方（胸腔内），而甲状腺位于颈部，两者在Z轴上相差甚远，不可能在同一正常的轴位层面出现并直接毗邻。文本强行将其解释为'与甲状腺下极或胸骨后结构相邻'，未指出这属于病理状态（如巨大胸骨后甲状腺肿）或AI分割/命名错误（如将头臂干误标为升主动脉），会严重误导住院医师。",
+      "同一轴位层面同时出现升主动脉与双侧颈总动脉、双侧锁骨下动脉违背正常解剖常识，因为升主动脉在主动脉弓下方，而这些分支血管在主动脉弓上方发出并向头侧走行。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2890,
+      "completion_tokens": 307,
+      "total_tokens": 6141
+     },
+     "timestamp": "2026-10-02T15:25:17+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：在胸廓入口/上纵隔水平（锁骨下动脉、头臂静脉层面）不可能出现左肺下叶上段。下叶背段（S6）的最高点通常在主动脉弓水平或以下。",
+      "空间位置解释荒谬：根据坐标系（x越小越靠后），左肺下叶（x=109）位于椎体（x=136）和脊髓（x=133）的正后方，这在人体解剖中是不可能的（极可能是背部体外空气或伪影被误分割）。输出文本未识别此异常，反而强行解释为“胸廓入口层面已可见左肺下叶上段”，严重误导教学。",
+      "静脉解剖关系存疑：上腔静脉与右头臂静脉在同一较高层面（右颈总、右锁骨下动脉层面）同时作为独立结构出现，且描述为“右头臂静脉在其右前方”，不符合正常的静脉汇合解剖规律（通常右头臂静脉在更低层面才与左头臂静脉汇合成上腔静脉），未作合理说明或质疑。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2993,
+      "completion_tokens": 196,
+      "total_tokens": 6149
+     },
+     "timestamp": "2026-10-02T15:25:42+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "气管（trachea）的教学提示中提到“位于纵隔中央、气管分叉附近”。该层面显示了主动脉弓三大分支（头臂干、左颈总动脉、左锁骨下动脉），属于上纵隔层面，明显高于气管分叉（隆突）水平，存在解剖学常识错误。",
+      "左头臂静脉（brachiocephalic_vein_left）的教学提示称其“横跨主动脉弓前方”。实际上，左头臂静脉是横跨主动脉弓三大分支（头臂干、左颈总动脉、左锁骨下动脉）的前方，而非主动脉弓本身的前方，表述不够准确。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 61,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2796,
+      "completion_tokens": 293,
+      "total_tokens": 8800
+     },
+     "timestamp": "2026-10-02T15:26:30+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "`ascending_aorta`的空间描述称其位于“肺动脉干后方”，但根据坐标推算（胸骨Y=238.5在最前，Y值越大越靠前），升主动脉Y=184.6大于肺动脉Y=177.0，即在该二维层面中升主动脉的中心实际位于肺动脉中心的偏前方（可能是因为肺动脉标签包含了向后走行的右肺动脉）。文本直接套用了解剖常识，与当前层面的具体坐标事实相矛盾。",
+      "空间描述中多次使用了“下方”（如`bronchi`）、“上方”（如`lung_lower_lobe_left`）等三维方位词，而系统提供的仅为二维坐标（前后和左右），这属于基于解剖常识的过度推断，而非当前层面的几何事实。",
+      "`aorta`的教学提示中提到“此处的主动脉（弓/降部）位于食管前方偏左”，实际上降主动脉应位于食管的左后方，位于食管前方的应明确为主动脉弓，此处将“降部”并列描述略显不严谨。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 39,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2925,
+      "completion_tokens": 199,
+      "total_tokens": 6216
+     },
+     "timestamp": "2026-10-02T15:26:58+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间方位描述存在严重的左右混淆与自相矛盾。在放射学惯例中（图像左侧为患者右侧），左肺下叶被错误描述为“位于图像左上方”，右肺中叶被错误描述为“位于图像右下方”，右心房被错误描述为“位于图像右下方”。",
+      "中线结构方位描述违背解剖常识。脊柱（椎体）和脊髓应位于人体正中线偏后，但描述中称其“位于图像左侧脊柱区”。",
+      "主动脉方位描述不准确。降主动脉通常位于脊柱左前方（即图像偏右侧），但描述中称其“位于图像中左侧”。"
+     ]
+    }
+   }
+  }
+ ]
+}

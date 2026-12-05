@@ -1,0 +1,826 @@
+{
+ "meta": {
+  "script": "tools/unified_20case_compare.py",
+  "date": "2026-10-06",
+  "cohort": "data/ts_video_recon 下 20 例（= 视频通路 20 例 = E6 20 例 ⊂ tsmask 50 例）",
+  "n_cases": 20,
+  "seed": 42,
+  "n_boot": 10000,
+  "no_api_calls": true,
+  "sources": {
+   "volume": "data/mvp_batch/gpt-4o-mini-tsmask",
+   "video": "data/mvp_batch/gpt-4o-mini-videomask",
+   "e5": "data/mvp_batch/gemini-e2e-unconstrained",
+   "e6": "data/mvp_batch/gemini-video-e2e",
+   "silver_masks": "data/RadGenome/dataset"
+  },
+  "definitions": {
+   "3d_silver_micro": "RadGenome 银标准 3D 掩码 1 体素膨胀接触，逐对结论取各臂既有缓存，四方口径一致",
+   "2d_display_slice": "声称所在层（E6 为银标准锚点参考层）上 2D 1 体素膨胀接触；该层任一侧掩码为空/层号越界的声称不可判定并剔出分母"
+  }
+ },
+ "arms": {
+  "volume_tsmask_20": {
+   "n_cases": 20,
+   "cases": [
+    "valid_1000_a_1",
+    "valid_1001_a_1",
+    "valid_1002_a_1",
+    "valid_1003_a_1",
+    "valid_1004_a_1",
+    "valid_1005_a_1",
+    "valid_1005_b_1",
+    "valid_1006_a_1",
+    "valid_1006_b_1",
+    "valid_1006_c_1",
+    "valid_1007_a_1",
+    "valid_1008_a_1",
+    "valid_1009_a_1",
+    "valid_100_a_1",
+    "valid_1010_a_1",
+    "valid_1011_a_1",
+    "valid_1012_a_1",
+    "valid_1013_a_1",
+    "valid_1014_a_1",
+    "valid_1015_a_1"
+   ],
+   "3d_silver_micro": {
+    "n_verifiable_pairs": 966,
+    "n_touching_3d": 877,
+    "precision": 0.9079,
+    "wilson_ci95": [
+     0.888,
+     0.9245
+    ],
+    "per_case_precision_mean": 0.9086,
+    "per_case_precision_sd": 0.0638
+   },
+   "claims": {
+    "n_claimed_total": 966,
+    "n_verifiable": 966,
+    "n_unverifiable": 0,
+    "unverifiable_frac_of_claimed": 0.0,
+    "unverifiable_by_reason": null,
+    "mean_verifiable_pairs_per_case": 48.3
+   },
+   "2d_display_slice": {
+    "n_claims_with_2d_attempt": 966,
+    "n_evaluable": 923,
+    "n_undecidable_excluded": 43,
+    "n_touching_2d": 548,
+    "precision_2d": 0.5937,
+    "wilson_ci95": [
+     0.5617,
+     0.6249
+    ]
+   }
+  },
+  "video_videomask_20": {
+   "n_cases": 20,
+   "cases": [
+    "valid_1000_a_1",
+    "valid_1001_a_1",
+    "valid_1002_a_1",
+    "valid_1003_a_1",
+    "valid_1004_a_1",
+    "valid_1005_a_1",
+    "valid_1005_b_1",
+    "valid_1006_a_1",
+    "valid_1006_b_1",
+    "valid_1006_c_1",
+    "valid_1007_a_1",
+    "valid_1008_a_1",
+    "valid_1009_a_1",
+    "valid_100_a_1",
+    "valid_1010_a_1",
+    "valid_1011_a_1",
+    "valid_1012_a_1",
+    "valid_1013_a_1",
+    "valid_1014_a_1",
+    "valid_1015_a_1"
+   ],
+   "3d_silver_micro": {
+    "n_verifiable_pairs": 1256,
+    "n_touching_3d": 1122,
+    "precision": 0.8933,
+    "wilson_ci95": [
+     0.875,
+     0.9092
+    ],
+    "per_case_precision_mean": 0.8904,
+    "per_case_precision_sd": 0.059
+   },
+   "claims": {
+    "n_claimed_total": 1256,
+    "n_verifiable": 1256,
+    "n_unverifiable": 0,
+    "unverifiable_frac_of_claimed": 0.0,
+    "unverifiable_by_reason": null,
+    "mean_verifiable_pairs_per_case": 62.8
+   },
+   "2d_display_slice": {
+    "n_claims_with_2d_attempt": 1256,
+    "n_evaluable": 1198,
+    "n_undecidable_excluded": 58,
+    "n_touching_2d": 673,
+    "precision_2d": 0.5618,
+    "wilson_ci95": [
+     0.5335,
+     0.5896
+    ]
+   }
+  },
+  "e5_gemini_slice_e2e_20": {
+   "n_cases": 20,
+   "cases": [
+    "valid_1000_a_1",
+    "valid_1001_a_1",
+    "valid_1002_a_1",
+    "valid_1003_a_1",
+    "valid_1004_a_1",
+    "valid_1005_a_1",
+    "valid_1005_b_1",
+    "valid_1006_a_1",
+    "valid_1006_b_1",
+    "valid_1006_c_1",
+    "valid_1007_a_1",
+    "valid_1008_a_1",
+    "valid_1009_a_1",
+    "valid_100_a_1",
+    "valid_1010_a_1",
+    "valid_1011_a_1",
+    "valid_1012_a_1",
+    "valid_1013_a_1",
+    "valid_1014_a_1",
+    "valid_1015_a_1"
+   ],
+   "3d_silver_micro": {
+    "n_verifiable_pairs": 1053,
+    "n_touching_3d": 701,
+    "precision": 0.6657,
+    "wilson_ci95": [
+     0.6367,
+     0.6936
+    ],
+    "per_case_precision_mean": 0.6698,
+    "per_case_precision_sd": 0.0901
+   },
+   "claims": {
+    "n_claimed_total": 1335,
+    "n_verifiable": 1053,
+    "n_unverifiable": 282,
+    "unverifiable_frac_of_claimed": 0.2112,
+    "unverifiable_by_reason": {
+     "name_unresolved": 270,
+     "self_pair_only": 12
+    },
+    "mean_verifiable_pairs_per_case": 52.65
+   },
+   "2d_display_slice": {
+    "n_claims_with_2d_attempt": 1053,
+    "n_evaluable": 971,
+    "n_undecidable_excluded": 82,
+    "n_touching_2d": 259,
+    "precision_2d": 0.2667,
+    "wilson_ci95": [
+     0.2399,
+     0.2954
+    ]
+   }
+  },
+  "e6_gemini_video_e2e_20": {
+   "n_cases": 20,
+   "cases": [
+    "valid_1000_a_1",
+    "valid_1001_a_1",
+    "valid_1002_a_1",
+    "valid_1003_a_1",
+    "valid_1004_a_1",
+    "valid_1005_a_1",
+    "valid_1005_b_1",
+    "valid_1006_a_1",
+    "valid_1006_b_1",
+    "valid_1006_c_1",
+    "valid_1007_a_1",
+    "valid_1008_a_1",
+    "valid_1009_a_1",
+    "valid_100_a_1",
+    "valid_1010_a_1",
+    "valid_1011_a_1",
+    "valid_1012_a_1",
+    "valid_1013_a_1",
+    "valid_1014_a_1",
+    "valid_1015_a_1"
+   ],
+   "3d_silver_micro": {
+    "n_verifiable_pairs": 410,
+    "n_touching_3d": 296,
+    "precision": 0.722,
+    "wilson_ci95": [
+     0.6767,
+     0.7631
+    ],
+    "per_case_precision_mean": 0.7282,
+    "per_case_precision_sd": 0.1229
+   },
+   "claims": {
+    "n_claimed_total": 416,
+    "n_verifiable": 410,
+    "n_unverifiable": 6,
+    "unverifiable_frac_of_claimed": 0.0144,
+    "unverifiable_by_reason": {
+     "self_pair_only": 6
+    },
+    "mean_verifiable_pairs_per_case": 20.5
+   },
+   "2d_display_slice": {
+    "n_claims_with_2d_attempt": 410,
+    "n_evaluable": 292,
+    "n_undecidable_excluded": 118,
+    "n_touching_2d": 58,
+    "precision_2d": 0.1986,
+    "wilson_ci95": [
+     0.1569,
+     0.2482
+    ]
+   }
+  }
+ },
+ "slice_selection_error": {
+  "e6_gemini_video_e2e_20": {
+   "n_levels_evaluated": 100,
+   "frame_abs_err_mean": 6.11,
+   "frame_abs_err_median": 4.0,
+   "frame_abs_err_max": 35,
+   "frame_abs_err_le2_rate": 0.32,
+   "note": "frame_error = 模型自报帧号 - 银标准锚点层号（逐例缓存，frame i = slice i）；按层汇总见 results/e6_video_mllm.json level_self_report",
+   "per_level_detail": [
+    {
+     "case": "valid_1000_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -2
+    },
+    {
+     "case": "valid_1000_a_1",
+     "level": "aortic_arch",
+     "frame_error": -10
+    },
+    {
+     "case": "valid_1000_a_1",
+     "level": "ap_window",
+     "frame_error": -6
+    },
+    {
+     "case": "valid_1000_a_1",
+     "level": "carina",
+     "frame_error": -1
+    },
+    {
+     "case": "valid_1000_a_1",
+     "level": "hilum",
+     "frame_error": 1
+    },
+    {
+     "case": "valid_1001_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -2
+    },
+    {
+     "case": "valid_1001_a_1",
+     "level": "aortic_arch",
+     "frame_error": -13
+    },
+    {
+     "case": "valid_1001_a_1",
+     "level": "ap_window",
+     "frame_error": -11
+    },
+    {
+     "case": "valid_1001_a_1",
+     "level": "carina",
+     "frame_error": -7
+    },
+    {
+     "case": "valid_1001_a_1",
+     "level": "hilum",
+     "frame_error": 12
+    },
+    {
+     "case": "valid_1002_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -4
+    },
+    {
+     "case": "valid_1002_a_1",
+     "level": "aortic_arch",
+     "frame_error": -11
+    },
+    {
+     "case": "valid_1002_a_1",
+     "level": "ap_window",
+     "frame_error": -14
+    },
+    {
+     "case": "valid_1002_a_1",
+     "level": "carina",
+     "frame_error": -18
+    },
+    {
+     "case": "valid_1002_a_1",
+     "level": "hilum",
+     "frame_error": 7
+    },
+    {
+     "case": "valid_1003_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": 0
+    },
+    {
+     "case": "valid_1003_a_1",
+     "level": "aortic_arch",
+     "frame_error": -2
+    },
+    {
+     "case": "valid_1003_a_1",
+     "level": "ap_window",
+     "frame_error": -17
+    },
+    {
+     "case": "valid_1003_a_1",
+     "level": "carina",
+     "frame_error": -35
+    },
+    {
+     "case": "valid_1003_a_1",
+     "level": "hilum",
+     "frame_error": -1
+    },
+    {
+     "case": "valid_1004_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -5
+    },
+    {
+     "case": "valid_1004_a_1",
+     "level": "aortic_arch",
+     "frame_error": -4
+    },
+    {
+     "case": "valid_1004_a_1",
+     "level": "ap_window",
+     "frame_error": -4
+    },
+    {
+     "case": "valid_1004_a_1",
+     "level": "carina",
+     "frame_error": -4
+    },
+    {
+     "case": "valid_1004_a_1",
+     "level": "hilum",
+     "frame_error": -3
+    },
+    {
+     "case": "valid_1005_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -4
+    },
+    {
+     "case": "valid_1005_a_1",
+     "level": "aortic_arch",
+     "frame_error": 0
+    },
+    {
+     "case": "valid_1005_a_1",
+     "level": "ap_window",
+     "frame_error": 0
+    },
+    {
+     "case": "valid_1005_a_1",
+     "level": "carina",
+     "frame_error": 0
+    },
+    {
+     "case": "valid_1005_a_1",
+     "level": "hilum",
+     "frame_error": 14
+    },
+    {
+     "case": "valid_1005_b_1",
+     "level": "thoracic_inlet",
+     "frame_error": 0
+    },
+    {
+     "case": "valid_1005_b_1",
+     "level": "aortic_arch",
+     "frame_error": -2
+    },
+    {
+     "case": "valid_1005_b_1",
+     "level": "ap_window",
+     "frame_error": -1
+    },
+    {
+     "case": "valid_1005_b_1",
+     "level": "carina",
+     "frame_error": 0
+    },
+    {
+     "case": "valid_1005_b_1",
+     "level": "hilum",
+     "frame_error": 10
+    },
+    {
+     "case": "valid_1006_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -3
+    },
+    {
+     "case": "valid_1006_a_1",
+     "level": "aortic_arch",
+     "frame_error": 1
+    },
+    {
+     "case": "valid_1006_a_1",
+     "level": "ap_window",
+     "frame_error": 1
+    },
+    {
+     "case": "valid_1006_a_1",
+     "level": "carina",
+     "frame_error": 1
+    },
+    {
+     "case": "valid_1006_a_1",
+     "level": "hilum",
+     "frame_error": 18
+    },
+    {
+     "case": "valid_1006_b_1",
+     "level": "thoracic_inlet",
+     "frame_error": 1
+    },
+    {
+     "case": "valid_1006_b_1",
+     "level": "aortic_arch",
+     "frame_error": -5
+    },
+    {
+     "case": "valid_1006_b_1",
+     "level": "ap_window",
+     "frame_error": -5
+    },
+    {
+     "case": "valid_1006_b_1",
+     "level": "carina",
+     "frame_error": -4
+    },
+    {
+     "case": "valid_1006_b_1",
+     "level": "hilum",
+     "frame_error": 15
+    },
+    {
+     "case": "valid_1006_c_1",
+     "level": "thoracic_inlet",
+     "frame_error": 0
+    },
+    {
+     "case": "valid_1006_c_1",
+     "level": "aortic_arch",
+     "frame_error": -1
+    },
+    {
+     "case": "valid_1006_c_1",
+     "level": "ap_window",
+     "frame_error": -1
+    },
+    {
+     "case": "valid_1006_c_1",
+     "level": "carina",
+     "frame_error": -1
+    },
+    {
+     "case": "valid_1006_c_1",
+     "level": "hilum",
+     "frame_error": 13
+    },
+    {
+     "case": "valid_1007_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": 1
+    },
+    {
+     "case": "valid_1007_a_1",
+     "level": "aortic_arch",
+     "frame_error": -13
+    },
+    {
+     "case": "valid_1007_a_1",
+     "level": "ap_window",
+     "frame_error": -10
+    },
+    {
+     "case": "valid_1007_a_1",
+     "level": "carina",
+     "frame_error": -8
+    },
+    {
+     "case": "valid_1007_a_1",
+     "level": "hilum",
+     "frame_error": 8
+    },
+    {
+     "case": "valid_1008_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -3
+    },
+    {
+     "case": "valid_1008_a_1",
+     "level": "aortic_arch",
+     "frame_error": -11
+    },
+    {
+     "case": "valid_1008_a_1",
+     "level": "ap_window",
+     "frame_error": -10
+    },
+    {
+     "case": "valid_1008_a_1",
+     "level": "carina",
+     "frame_error": -9
+    },
+    {
+     "case": "valid_1008_a_1",
+     "level": "hilum",
+     "frame_error": 3
+    },
+    {
+     "case": "valid_1009_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -3
+    },
+    {
+     "case": "valid_1009_a_1",
+     "level": "aortic_arch",
+     "frame_error": -5
+    },
+    {
+     "case": "valid_1009_a_1",
+     "level": "ap_window",
+     "frame_error": -4
+    },
+    {
+     "case": "valid_1009_a_1",
+     "level": "carina",
+     "frame_error": -3
+    },
+    {
+     "case": "valid_1009_a_1",
+     "level": "hilum",
+     "frame_error": -4
+    },
+    {
+     "case": "valid_100_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -1
+    },
+    {
+     "case": "valid_100_a_1",
+     "level": "aortic_arch",
+     "frame_error": -11
+    },
+    {
+     "case": "valid_100_a_1",
+     "level": "ap_window",
+     "frame_error": -4
+    },
+    {
+     "case": "valid_100_a_1",
+     "level": "carina",
+     "frame_error": 4
+    },
+    {
+     "case": "valid_100_a_1",
+     "level": "hilum",
+     "frame_error": 16
+    },
+    {
+     "case": "valid_1010_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -3
+    },
+    {
+     "case": "valid_1010_a_1",
+     "level": "aortic_arch",
+     "frame_error": -6
+    },
+    {
+     "case": "valid_1010_a_1",
+     "level": "ap_window",
+     "frame_error": -8
+    },
+    {
+     "case": "valid_1010_a_1",
+     "level": "carina",
+     "frame_error": -10
+    },
+    {
+     "case": "valid_1010_a_1",
+     "level": "hilum",
+     "frame_error": 7
+    },
+    {
+     "case": "valid_1011_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": 0
+    },
+    {
+     "case": "valid_1011_a_1",
+     "level": "aortic_arch",
+     "frame_error": -1
+    },
+    {
+     "case": "valid_1011_a_1",
+     "level": "ap_window",
+     "frame_error": -2
+    },
+    {
+     "case": "valid_1011_a_1",
+     "level": "carina",
+     "frame_error": -4
+    },
+    {
+     "case": "valid_1011_a_1",
+     "level": "hilum",
+     "frame_error": 4
+    },
+    {
+     "case": "valid_1012_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -3
+    },
+    {
+     "case": "valid_1012_a_1",
+     "level": "aortic_arch",
+     "frame_error": -8
+    },
+    {
+     "case": "valid_1012_a_1",
+     "level": "ap_window",
+     "frame_error": -9
+    },
+    {
+     "case": "valid_1012_a_1",
+     "level": "carina",
+     "frame_error": -10
+    },
+    {
+     "case": "valid_1012_a_1",
+     "level": "hilum",
+     "frame_error": 10
+    },
+    {
+     "case": "valid_1013_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -4
+    },
+    {
+     "case": "valid_1013_a_1",
+     "level": "aortic_arch",
+     "frame_error": 5
+    },
+    {
+     "case": "valid_1013_a_1",
+     "level": "ap_window",
+     "frame_error": -5
+    },
+    {
+     "case": "valid_1013_a_1",
+     "level": "carina",
+     "frame_error": -7
+    },
+    {
+     "case": "valid_1013_a_1",
+     "level": "hilum",
+     "frame_error": 10
+    },
+    {
+     "case": "valid_1014_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -5
+    },
+    {
+     "case": "valid_1014_a_1",
+     "level": "aortic_arch",
+     "frame_error": -15
+    },
+    {
+     "case": "valid_1014_a_1",
+     "level": "ap_window",
+     "frame_error": -16
+    },
+    {
+     "case": "valid_1014_a_1",
+     "level": "carina",
+     "frame_error": -15
+    },
+    {
+     "case": "valid_1014_a_1",
+     "level": "hilum",
+     "frame_error": 2
+    },
+    {
+     "case": "valid_1015_a_1",
+     "level": "thoracic_inlet",
+     "frame_error": -2
+    },
+    {
+     "case": "valid_1015_a_1",
+     "level": "aortic_arch",
+     "frame_error": -2
+    },
+    {
+     "case": "valid_1015_a_1",
+     "level": "ap_window",
+     "frame_error": -2
+    },
+    {
+     "case": "valid_1015_a_1",
+     "level": "carina",
+     "frame_error": -1
+    },
+    {
+     "case": "valid_1015_a_1",
+     "level": "hilum",
+     "frame_error": 9
+    }
+   ]
+  },
+  "e5_gemini_slice_e2e_20": {
+   "note": "层号由管线精确给定（渲染时即知），无选层误差"
+  },
+  "volume_tsmask_20": {
+   "note": "层号由几何引擎确定性选出，无自报误差概念"
+  },
+  "video_videomask_20": {
+   "note": "层号由几何引擎确定性选出，无自报误差概念"
+  }
+ },
+ "paired_comparisons_3d": {
+  "volume_vs_video": {
+   "n_cases_paired": 20,
+   "micro_precision_a": 0.9079,
+   "micro_precision_b": 0.8933,
+   "paired_micro_diff_a_minus_b": 0.0146,
+   "diff_ci95_paired_case_cluster_bootstrap": [
+    -0.0061,
+    0.035
+   ],
+   "per_case_diff_mean": 0.0182,
+   "per_case_diff_sd": 0.0467,
+   "mcnemar": "不适用：两臂声称对集合不同（不同输入/选层/掩码/自由叙述），无法对齐为同一批声称的 2x2 表，只做病例级配对比较",
+   "bootstrap": {
+    "seed": 42,
+    "n_boot": 10000,
+    "method": "paired case-cluster bootstrap on micro precision"
+   }
+  },
+  "volume_vs_e5": {
+   "n_cases_paired": 20,
+   "micro_precision_a": 0.9079,
+   "micro_precision_b": 0.6657,
+   "paired_micro_diff_a_minus_b": 0.2422,
+   "diff_ci95_paired_case_cluster_bootstrap": [
+    0.1892,
+    0.2967
+   ],
+   "per_case_diff_mean": 0.2388,
+   "per_case_diff_sd": 0.12,
+   "mcnemar": "不适用：两臂声称对集合不同（不同输入/选层/掩码/自由叙述），无法对齐为同一批声称的 2x2 表，只做病例级配对比较",
+   "bootstrap": {
+    "seed": 42,
+    "n_boot": 10000,
+    "method": "paired case-cluster bootstrap on micro precision"
+   }
+  },
+  "volume_vs_e6": {
+   "n_cases_paired": 20,
+   "micro_precision_a": 0.9079,
+   "micro_precision_b": 0.722,
+   "paired_micro_diff_a_minus_b": 0.1859,
+   "diff_ci95_paired_case_cluster_bootstrap": [
+    0.1206,
+    0.2468
+   ],
+   "per_case_diff_mean": 0.1804,
+   "per_case_diff_sd": 0.1566,
+   "mcnemar": "不适用：两臂声称对集合不同（不同输入/选层/掩码/自由叙述），无法对齐为同一批声称的 2x2 表，只做病例级配对比较",
+   "bootstrap": {
+    "seed": 42,
+    "n_boot": 10000,
+    "method": "paired case-cluster bootstrap on micro precision"
+   }
+  }
+ }
+}

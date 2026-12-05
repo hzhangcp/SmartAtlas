@@ -1,0 +1,128 @@
+{
+ "case": "valid_1005_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 62,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2198,
+      "completion_tokens": 157,
+      "total_tokens": 3991
+     },
+     "timestamp": "2026-09-21T23:28:16+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "slice_summary中无端假设图像显示方向与常规不同（顺时针旋转了90度），这在没有明确几何事实支持的情况下属于严重的幻觉，严重违背放射学阅片常识。",
+      "bronchi（支气管）的空间描述‘位于主动脉的左后方’存在解剖学错误。在心脏四腔室层面，降主动脉位于脊柱左前方，左侧支气管（或其分支）应位于降主动脉的前方或右前方，而非左后方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 83,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2435,
+      "completion_tokens": 158,
+      "total_tokens": 5136
+     },
+     "timestamp": "2026-09-21T23:27:59+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "心脏的教学提示中提到‘此层面主要显示心房或心室上部结构’，但在气管分叉及肺动脉干层面，心室结构尚未出现，主要显示的应为左心房顶部或大血管根部，解剖学描述略欠准确。",
+      "右肺下叶的教学提示提及‘基底段’，但在该偏高层面（气管分叉处）显示的应为右肺下叶背段，基底段位于更低层面，针对该层面的教学提示不够精准。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 90,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1594,
+      "completion_tokens": 261,
+      "total_tokens": 3333
+     },
+     "timestamp": "2026-09-21T23:27:36+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "层面总结中出现严重的影像学常识错误：描述'图像显示上方为背侧，下方为腹侧'，而标准轴位CT图像应为上方为腹侧（前），下方为背侧（后）。",
+      "aorta（主动脉）的空间描述存在矛盾与错误：描述其'位于气管左前方'且'向后与食管毗邻'，但食管在气管后方，两者难以直接向后毗邻；若该层面同时存在升主动脉（ascending_aorta）且位于aorta右前方，则此处的aorta大概率指代降主动脉，其正确位置应在气管和食管的左后方。",
+      "空间距离描述使用了'2.2个体素'、'2.0个体素'（如气管、胸骨的描述），体素是底层图像处理单位，不符合临床解剖学描述习惯，应转换为实际物理距离（如毫米）或直接使用解剖学定性描述。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 96,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2355,
+      "completion_tokens": 147,
+      "total_tokens": 7377
+     },
+     "timestamp": "2026-09-21T23:27:18+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "空间描述中捏造了具体的表面距离数值（如1.4、3.2体素），这些精确数值并未在给定的几何事实中提供，属于模型幻觉。",
+      "同一毗邻对的距离描述存在前后矛盾，例如在‘头臂干’的描述中指出与左头臂静脉表面距离为0.0体素，而在‘左头臂静脉’的描述中则称与头臂干表面距离为1.0体素。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 114,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1218,
+      "completion_tokens": 213,
+      "total_tokens": 3062
+     },
+     "timestamp": "2026-09-21T23:26:34+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：升主动脉（ascending_aorta）位于中纵隔，正常情况下不可能上行至颈部与甲状腺（thyroid）紧密毗邻。甲状腺右侧的大血管应为右颈总动脉或头臂干，此处将该血管错误命名为升主动脉。",
+      "教学内容误导：在升主动脉的教学提示中称其“表现为甲状腺右侧的大血管结构”，这会严重误导住院医师，违背基本解剖学常识。",
+      "结构遗漏：层面中描述了左颈总动脉和左肺上叶，但未提及右侧对应的正常解剖结构（如右肺上叶），也未提及颈内静脉等该区域的重要血管。"
+     ]
+    }
+   }
+  }
+ ]
+}

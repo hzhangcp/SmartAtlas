@@ -1,0 +1,119 @@
+{
+ "case": "valid_1009_a_1",
+ "slices": [
+  {
+   "slice": 103,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1926,
+      "completion_tokens": 36,
+      "total_tokens": 3732
+     },
+     "timestamp": "2026-10-02T15:25:24+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 91,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2374,
+      "completion_tokens": 36,
+      "total_tokens": 5611
+     },
+     "timestamp": "2026-10-02T15:25:49+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2057,
+      "completion_tokens": 92,
+      "total_tokens": 3596
+     },
+     "timestamp": "2026-10-02T15:26:03+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "右肺上叶的教学要点中提到'内侧段'，但右肺上叶仅包含尖段、后段和前段，内侧段属于右肺中叶，存在明显的解剖学常识错误。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 78,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2792,
+      "completion_tokens": 196,
+      "total_tokens": 7223
+     },
+     "timestamp": "2026-10-02T15:26:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "spatial_note中的方位描述存在严重的坐标轴映射错误，与解剖常识相悖。例如，脊髓（143.4, 200.0）实际位于椎体（151.8, 200.2）的后方，但文本错误地描述为'左侧'；气管实际位于食管前方，文本却描述为'右下方'。",
+      "空间方位描述机械地使用了二维像素坐标的'左上/右下'等表述，未转换为医学影像标准的'前/后/内/外'（腹侧/背侧）等解剖学术语，不符合临床规范，容易对初学者造成误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 59,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3665,
+      "completion_tokens": 291,
+      "total_tokens": 9679
+     },
+     "timestamp": "2026-10-02T15:27:28+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "左心室（ventricle_left）的空间描述存在自相矛盾与解剖常识错误：前半句称其“位于心脏最前方”，后半句又指出“相对右心室更靠后”。解剖上右心室才是最靠前的心腔。",
+      "椎体（vertebrae）的空间描述存在逻辑矛盾：称其“为本层面最靠后的结构”，但紧接着又描述“其后方椎管内为脊髓”，既然是最靠后的结构，其后方不应再有脊髓。",
+      "肺动脉（pulmonary_artery）的解剖与空间关系描述不合理：本层面为心脏四腔室水平（约T8-T9），通常不应出现肺动脉主干或左右肺动脉大分支；此外，描述其与左肺下叶（中心Y=125.3）和右肺下叶（中心Y=265.2）的最近距离均为约1.0体素，这与肺动脉的中心坐标（Y=229.9）在几何跨度上严重不符，违背解剖常识。"
+     ]
+    }
+   }
+  }
+ ]
+}

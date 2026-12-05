@@ -1,0 +1,139 @@
+{
+ "case": "valid_1000_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 35,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2614,
+      "completion_tokens": 323,
+      "total_tokens": 5776
+     },
+     "timestamp": "2026-09-21T22:55:45+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "遗漏了给定的几何事实：esophagus的毗邻遗漏了lung_lower_lobe_right；atrium_left的毗邻遗漏了atrium_right和ventricle_left；atrium_right的毗邻遗漏了atrium_left和ventricle_right；ventricle_left遗漏了atrium_left；ventricle_right遗漏了atrium_right。",
+      "解剖学常识与逻辑错误：心房和心室是心脏的组成部分，但在多个结构的描述中（如heart、atrium_left、ventricle_right等）将其描述为与心脏'相邻'或'靠近'，混淆了整体与部分的关系。",
+      "教学提示表述笼统且缺乏信息量：大量使用'XX位于XX侧，通常与XX相邻'的废话句式（如'左心房的识别要点是其位于心脏的左侧，通常与心脏相邻'），缺乏对形态、密度及关键解剖标志的实质性描述，对住院医师毫无帮助。",
+      "空间描述不符合临床习惯：spatial_note中出现'距离左下肺叶约1.4体素'等基于算法体素的表述，在临床影像解剖教学中不可用。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 55,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1938,
+      "completion_tokens": 272,
+      "total_tokens": 3470
+     },
+     "timestamp": "2026-09-21T22:55:20+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "空间描述极其机械且存在明显语病，例如'位于气管'、'位于心脏'、'距离为0体素'等，不符合医学影像解剖学的专业表达习惯。",
+      "教学提示（teaching_note）全部为模板化的废话（如'XX是XX的重要组成部分，需注意其病变'），完全没有提供任何有助于住院医师辨认结构的影像学特征或解剖标志，教学价值极低。",
+      "部分毗邻关系存在单向遗漏：例如上腔静脉（superior_vena_cava）的毗邻列表中遗漏了右肺上叶（lung_upper_lobe_right）；升主动脉（ascending_aorta）的毗邻列表中遗漏了肺动脉（pulmonary_artery）。",
+      "将主动脉（aorta）与升主动脉（ascending_aorta）作为并列结构并描述为'接触'，在解剖学概念上不妥，因为升主动脉本身就是主动脉的一部分，应说明其包含关系或具体分段。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1597,
+      "completion_tokens": 209,
+      "total_tokens": 3684
+     },
+     "timestamp": "2026-09-21T22:55:05+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 1,
+     "issues": [
+      "气管的教学要点中描述'位于气管的前方'存在严重的逻辑和解剖错误，应为'位于食管的前方'。",
+      "椎骨的教学要点中描述'通常位于脊柱的后方'存在常识错误，椎骨本身构成脊柱。",
+      "空间描述存在普遍的语病，如'位于气管'、'位于胸骨'，表述生硬且不符合中文习惯。",
+      "教学要点过于笼统，缺乏CT影像学特征（如密度、形态、具体毗邻），对住院医师辨认结构毫无帮助。",
+      "胸骨与椎骨在解剖上分别位于胸廓前后，描述'胸骨靠近椎骨'违背解剖常识。",
+      "左头臂静脉不仅是上肢静脉回流通道，还包括左侧头颈部静脉回流，描述不全面。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1773,
+      "completion_tokens": 240,
+      "total_tokens": 3322
+     },
+     "timestamp": "2026-09-21T22:54:46+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "存在严重的自我指代语病，如气管的描述为‘位于气管前方’，上腔静脉描述为‘位于上腔静脉’，胸骨描述为‘位于胸骨前方’，逻辑混乱。",
+      "空间描述中直接使用了‘体素’（如‘距离约1.4体素’）作为距离单位，这是算法内部指标，不符合临床影像学和解剖学教学的常规表述习惯。",
+      "教学提示（teaching_note）内容极度空洞，全部为‘XX的识别对于XX至关重要’的模板化套话，缺乏具体的影像解剖辨认要点，无实际教学价值。",
+      "层面总结不够准确，该层面包含甲状腺、颈总动脉、锁骨下动脉等，更偏向颈胸交界处/胸廓入口层面，而非单纯的‘胸部主要解剖结构’。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1121,
+      "completion_tokens": 252,
+      "total_tokens": 2357
+     },
+     "timestamp": "2026-09-21T23:01:32+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "气管的空间描述存在明显语病和逻辑错误（'位于气管前方'，应为'位于食管前方'）。",
+      "脊椎的空间描述不准确，脊椎（椎体）应位于脊髓前方，脊髓位于椎管内，不能笼统表述为'位于脊髓的后方'。",
+      "层面总结将包含甲状腺和颈总动脉的层面称为'胸部解剖结构'不够准确，该层面更符合颈部或颈胸交界处（胸廓入口）。",
+      "教学提示过于笼统（如'通过其在锁骨下方的解剖位置'、'通过其在气管后方的解剖位置'），缺乏具体的影像学特征（如CT密度、形态特征）指导，对住院医师实际阅片帮助有限。",
+      "输出了未在给定几何事实中确认的结构和毗邻关系（如右肺上叶与右锁骨下动脉）。"
+     ]
+    }
+   }
+  }
+ ]
+}

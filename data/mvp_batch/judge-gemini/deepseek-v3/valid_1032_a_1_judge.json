@@ -1,0 +1,127 @@
+{
+ "case": "valid_1032_a_1",
+ "slices": [
+  {
+   "slice": 117,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1260,
+      "completion_tokens": 207,
+      "total_tokens": 3322
+     },
+     "timestamp": "2026-10-02T15:48:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "坐标系映射错误：在单一CT层面（通常为横断面）的描述中，将y轴坐标的差异解释为‘头/足侧’（如描述气管比食管‘偏足侧’），在2D横断面图像中y轴通常代表左右或前后方向，此为明显的空间方位常识错误。",
+      "毗邻关系表述不够严谨：描述‘脊髓位于椎骨后方’过于笼统且易引起误解。脊髓实际走行于椎骨构成的椎管内，被椎骨（椎体、椎弓根、椎板等）环绕，虽然其质心可能位于整个椎骨质心的后方（因椎体较大），但不能简单表述为位于椎骨后方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 95,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3187,
+      "completion_tokens": 238,
+      "total_tokens": 6719
+     },
+     "timestamp": "2026-10-02T15:48:54+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "右头臂静脉的 spatial_note 推断其位于上腔静脉左侧（内侧），而 teaching_note 中却描述为“位于上腔静脉外侧”，存在明显的自相矛盾。",
+      "列表中同时出现了 aorta（主动脉）和 ascending_aorta（升主动脉），aorta 的 teaching_note 将其描述为“主动脉弓”，但在同一层面存在升主动脉和头臂干的情况下，此处的 aorta 实际上更可能是主动脉弓远端或降主动脉，术语使用易引起初学者混淆。",
+      "头臂干的 y 坐标 (185.2) 小于气管 (191.9)，在当前层面实际位于气管左前方，但 teaching_note 中描述为“气管右前方”（这是其向上走行的最终位置），在针对该特定层面的空间关系描述上不够严谨。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 92,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2381,
+      "completion_tokens": 241,
+      "total_tokens": 5609
+     },
+     "timestamp": "2026-10-02T15:49:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "主动脉（aorta）与食管（esophagus）的毗邻关系描述存在严重的解剖学常识错误。输出中称主动脉位于“食管之前（其后紧邻食管与椎体）”，且食管“前方与主动脉紧贴”。实际上，食管的正前方应为气管，升主动脉位于气管前方，而降主动脉位于食管的左后方，主动脉弓则位于其左侧。将主动脉描述为食管的正前方结构是错误的。",
+      "对主动脉（aorta）的空间形态解释存在逻辑矛盾。主动脉标签之所以与食管相邻，是因为其包含了向后走行的主动脉弓或降主动脉部分。但系统仅根据其中心坐标与升主动脉重合，就笼统地推断整个主动脉位于“气管前方、食管之前”，未能正确区分主动脉不同节段的空间走向。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 88,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2672,
+      "completion_tokens": 114,
+      "total_tokens": 9392
+     },
+     "timestamp": "2026-10-02T15:50:18+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "主动脉（aorta）的教学提示中描述“主动脉弓/降主动脉……食管紧贴其后”存在解剖学错误。实际上，食管位于降主动脉的前内侧，而非其后方；且该表述与食管自身教学提示中正确的“位于主动脉内侧”存在矛盾。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3203,
+      "completion_tokens": 242,
+      "total_tokens": 5024
+     },
+     "timestamp": "2026-10-02T15:50:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "支气管的教学提示中称'支气管分叉处连接双下叶'存在解剖学常识错误，气管分叉（隆突）连接的是左右主支气管，而非直接连接双下叶。",
+      "将'心脏 (heart)'与四个心腔描述为并列且互相'邻接'的结构，未阐明心腔是心脏的内部组成部分，表述生硬且容易引起概念混淆。",
+      "'主动脉 (aorta)'与'升主动脉 (ascending_aorta)'同时出现，根据其与食管、左下叶的毗邻关系，此处的'主动脉'实为'降主动脉'，命名不够精确。",
+      "空间坐标和体素距离的描述（如'中心约(199,112)；距离0体素'）对临床影像教学毫无意义，属于机械的模板输出。"
+     ]
+    }
+   }
+  }
+ ]
+}

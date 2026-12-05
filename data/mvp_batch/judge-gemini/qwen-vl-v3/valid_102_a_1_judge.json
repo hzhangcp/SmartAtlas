@@ -1,0 +1,139 @@
+{
+ "case": "valid_102_a_1",
+ "slices": [
+  {
+   "slice": 53,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1660,
+      "completion_tokens": 299,
+      "total_tokens": 4756
+     },
+     "timestamp": "2026-10-02T16:12:15+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 1,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "严重解剖学常识错误：摘要称层面位于“胸廓入口至主动脉弓上水平”且包含“甲状腺”，但同时描述显示了“心脏”。心脏位于中下纵隔，绝不可能与甲状腺在同一轴位层面出现。",
+      "空间坐标与解剖方位严重违背常识：根据坐标，心脏的y值(222)远大于气管(151)和椎体(152)，将心脏定位在了脊柱后方（或前方极远处，取决于坐标系），完全违背解剖常识；左右方位同样混乱，左上肺叶x坐标(139)小于右侧锁骨下动脉(175)，毫无规律。",
+      "局部毗邻描述自相矛盾：食管的y坐标(148)小于气管(151)，但在文字中却描述食管位于气管的“左后方”，坐标与文字方位不匹配。",
+      "教学提示存在严重误导：在胸廓入口层面描述“此层面心影主要为左心房/左心室上部”是完全错误的教学信息，极易误导住院医师。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 46,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2746,
+      "completion_tokens": 314,
+      "total_tokens": 4955
+     },
+     "timestamp": "2026-10-02T16:12:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：在头臂干（brachiocephalic_trunk）的教学笔记中，描述其'上方分出左颈总与左锁骨下动脉'，实际上头臂干分出的是右颈总动脉和右锁骨下动脉，左颈总和左锁骨下动脉直接发自主动脉弓。",
+      "层面定位不准确：slice_summary中称'位于主动脉弓水平'，但结构列表中同时出现了头臂干、左颈总动脉、左锁骨下动脉以及左右头臂静脉，这更符合主动脉弓上（三大分支）层面。",
+      "解剖命名与空间关系矛盾：描述中同时出现'升主动脉'与'头臂干'紧密毗邻（0体素）。头臂干发自主动脉弓而非升主动脉，若在同一层面相连，该结构应为主动脉弓的顶部，将主动脉弓命名为升主动脉不妥。",
+      "右上肺叶教学笔记中提到'常被上腔静脉和奇静脉部分遮蔽'，但在头臂干及头臂静脉汇合的偏高层面，通常无法观察到奇静脉（奇静脉弓位于较低层面）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 42,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2082,
+      "completion_tokens": 312,
+      "total_tokens": 4498
+     },
+     "timestamp": "2026-10-02T16:12:55+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "气管（trachea）：描述“位置偏左...受主动脉弓推挤所致”为严重解剖常识错误。主动脉弓位于左侧，正常情况下会将气管向右侧推挤，而非向左。",
+      "左锁骨下动脉（subclavian_artery_left）：描述“向内侧汇入主动脉弓”严重违背解剖学常识，动脉应为从主动脉弓发出（分支）而非汇入；此外，描述其位于左上肺叶“前外侧”错误，正常应位于其内侧。",
+      "右下肺叶（lung_lower_lobe_right）：描述“内侧靠近食管与降主动脉右侧缘”有误，降主动脉位于脊柱左侧，右下肺叶内侧主要毗邻食管、奇静脉等，不靠近降主动脉。",
+      "食管（esophagus）：描述“紧贴主动脉左侧壁”错误，正常情况下食管应位于降主动脉的右侧或前右侧。",
+      "左下肺叶（lung_lower_lobe_left）：教学提示中提到的“三联征”并非公认的标准影像学名词，容易引起误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 37,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2929,
+      "completion_tokens": 416,
+      "total_tokens": 6983
+     },
+     "timestamp": "2026-10-02T16:17:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "层面定位与解剖常识严重矛盾：概述定位在“右心房与右心室水平”，但在`aorta`和`ascending_aorta`的描述中称两者“直接相邻（0体素）”。在心室水平升、降主动脉相距较远不可能相邻；若两者相邻则应在主动脉弓水平。模型未能识别此矛盾（可能是分割假阳性或跨层），盲目输出错误结论。",
+      "`lung_middle_lobe_right`教学要点错误：“右中叶是唯一无肺段支气管直接开口于主支气管的肺叶”违背解剖学常识，表述混乱且不准确。",
+      "`bronchi`教学要点错误：将其描述为“分叉前的单一管腔”，但bronchi（支气管）实际上是气管分叉后的结构，分叉前应为气管（trachea）。",
+      "`ventricle_right`教学要点错误：“呈‘新月形’包绕肺动脉干”描述不当，右心室流出道是向上延续为肺动脉干，而非包绕。",
+      "`spinal_cord`空间描述不严谨：称脊髓“与椎体后缘直接接触”，实际上脊髓与骨性椎体之间有硬膜外间隙、脑脊膜和脑脊液分隔，解剖学上不应描述为直接接触。",
+      "机械化捏造数据：对所有给定的毗邻对均生硬地添加“（距离0体素）”，对非毗邻对（如气管与降主动脉）捏造“14体素”等具体数值，缺乏真实依据且影响阅读体验。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 25,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2576,
+      "completion_tokens": 282,
+      "total_tokens": 5129
+     },
+     "timestamp": "2026-10-02T16:17:42+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "事实矛盾：`aorta` 的 `adjacent_to` 列表中遗漏了给定的毗邻结构 `ascending_aorta`。",
+      "解剖常识错误：`ascending_aorta` 描述为“与降主动脉（aorta）直接延续（0体素）”。在左心室水平，升主动脉与降主动脉在空间上是分离的，不可能直接延续，二者仅在主动脉弓水平相连。",
+      "解剖常识错误：`vertebrae`（椎体）被描述为“位于图像最左侧后方”，实际上脊柱应位于图像的后方正中线位置。",
+      "解剖常识错误：`ascending_aorta` 被描述为“位于左心室前方偏左”，实际上升主动脉/主动脉根部位于左心室的右上方。",
+      "图像方位错误：`lung_upper_lobe_left`（左肺上叶）被描述为“位于图像左上象限”，在标准放射学惯例中，患者的左侧应位于图像的右侧。"
+     ]
+    }
+   }
+  }
+ ]
+}

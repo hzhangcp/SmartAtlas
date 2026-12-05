@@ -1,0 +1,129 @@
+{
+ "case": "valid_1016_b_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 45,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2478,
+      "completion_tokens": 69,
+      "total_tokens": 3863
+     },
+     "timestamp": "2026-09-21T23:32:29+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "输出了几何事实中未提供的结构 'lung_middle_lobe_right'，属于无中生有的幻觉错误。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 66,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1938,
+      "completion_tokens": 248,
+      "total_tokens": 4141
+     },
+     "timestamp": "2026-09-21T23:32:16+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面总结中出现“本图像呈逆时针旋转90度显示，左侧为背侧，上方为患者左侧”的表述，严重违背标准CT轴位阅片习惯（标准轴位图像应为上方为腹侧/前，下方为背侧/后，图像左侧为患者右侧），属于严重的AI幻觉与常识性错误。",
+      "“主动脉”的空间描述“位于气管左前方”存在错误。在与“升主动脉”作为独立标签区分时，“主动脉”通常指代降主动脉，其标准解剖位置应位于气管的左后方，而非左前方。",
+      "“心脏”的空间描述“后方紧邻肺动脉”不够准确。肺动脉主干通常位于心脏（右心室流出道）的左前上方，而右肺动脉虽行经升主动脉后方，但整体而言肺动脉并不在心脏的正后方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 72,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1503,
+      "completion_tokens": 284,
+      "total_tokens": 3536
+     },
+     "timestamp": "2026-09-21T23:31:54+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "层面解剖特征存在矛盾：Summary中将该层面定性为'主动脉弓层面'，但结构列表中同时出现了'支气管(bronchi)'和'升主动脉(ascending_aorta)'。在标准轴位CT上，完整的主动脉弓层面通常只显示气管；若同时显示升主动脉和支气管，层面应位于主动脉弓下方（如气管分叉/隆突层面或主肺动脉窗层面）。",
+      "图像方位描述不符合临床规范：Summary中提到'图像显示方向为顺时针旋转90度，左侧为背侧，上方为患者左侧'，这暴露了底层数据的非标准状态。临床影像教学应始终基于标准轴位方位（上为前、下为后、左为右），非标准方位的描述会严重干扰住院医师的阅片空间认知。",
+      "血管命名不够精确：在同时存在'aorta'和'ascending_aorta'的情况下，未明确指出'aorta'在此处具体指代降主动脉还是主动脉弓，容易引起初学者的概念混淆。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2083,
+      "completion_tokens": 204,
+      "total_tokens": 3688
+     },
+     "timestamp": "2026-09-21T23:31:32+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "层面总结将该层定义为'主动脉弓上层面'，但结构中包含主动脉、升主动脉及三大分支起始部，实际应为'主动脉弓层面'。在真正的弓上层面是看不到主动脉弓或升主动脉的。",
+      "解剖学常识错误：描述头臂干'与升主动脉直接相连'不准确，头臂干应起自主动脉弓。",
+      "空间描述中多次使用'距离约X.X个体素'（如1.0个体素、3.6个体素），这种表述属于生硬的机器输出痕迹，缺乏临床和教学意义，应转换为实际物理距离（如毫米）或使用定性的解剖学毗邻描述。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1486,
+      "completion_tokens": 197,
+      "total_tokens": 2888
+     },
+     "timestamp": "2026-09-21T23:31:18+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "层面总结中关于图像方位的描述（'左侧为背侧，上方为患者左侧'）严重违背标准轴位CT阅片习惯（标准应为上方为腹侧，下方为背侧，左侧为患者右侧），极易误导初学者。",
+      "心脏在颈胸交界层面距离极远（表面距离约61.4体素），不应作为该层面的结构进行讲解，属于冗余且易引起困惑的信息。",
+      "椎体与右颈总动脉紧密毗邻（表面距离0.0体素）的描述在真实解剖中略显生硬，两者之间通常有颈长肌及筋膜等结构相隔。"
+     ]
+    }
+   }
+  }
+ ]
+}

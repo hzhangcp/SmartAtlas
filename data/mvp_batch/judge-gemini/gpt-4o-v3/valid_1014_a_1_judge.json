@@ -1,0 +1,137 @@
+{
+ "case": "valid_1014_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 63,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1865,
+      "completion_tokens": 266,
+      "total_tokens": 3922
+     },
+     "timestamp": "2026-09-21T23:17:57+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "脊髓与椎体的方位描述存在严重解剖学常识错误：脊髓位于椎管内，在椎体后方，而非“椎体前方”；同理，椎体（主体）应在脊髓前方，而非“脊髓后方”。",
+      "左上肺叶与心脏的相对位置描述错误：左上肺叶通常位于心脏的左侧及前外侧，左下肺叶才位于心脏后方。输出中称左上肺叶在“心脏左后方”、心脏在“左上肺叶前方”与解剖常识相悖。",
+      "右心房的方位描述不准确：右心室是心脏最靠前的结构，右心房应位于右心室的右侧偏后，而非“心脏右前方”。",
+      "存在无意义的机器幻觉数据：如“约1.4体素”、“约1.0体素”等表述对临床教学无帮助，且主动脉（aorta）并未出现在给定的几何事实中。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 87,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1500,
+      "completion_tokens": 294,
+      "total_tokens": 3056
+     },
+     "timestamp": "2026-09-21T23:17:39+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "解剖常识严重错误：肺动脉和上腔静脉被错误地描述为'低密度结构'。在CT上，血管平扫呈软组织密度，增强呈高密度，绝不应描述为低密度。",
+      "解剖方位错误：升主动脉被描述为'位于心脏前方'，实际上升主动脉位于中纵隔，在右心室流出道及主肺动脉的右后方。",
+      "概念重叠与混淆：将'主动脉 (aorta)'与'升主动脉 (ascending_aorta)'作为两个独立且平级的结构进行描述，不符合解剖学常规分类，易造成理解混乱。",
+      "表述不准确：脊髓被描述为'低密度结构'不够准确，在CT上脊髓属于软组织密度，仅在骨窗下相对于骨骼显得密度较低，通常不直接称为低密度结构。",
+      "教学提示过于笼统：spatial_note 的描述高度模板化（如'位于左侧，接近...'），缺乏具体的前后、内外、上下等精确的三维解剖毗邻关系，对住院医师的实际阅片帮助有限。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1506,
+      "completion_tokens": 258,
+      "total_tokens": 3039
+     },
+     "timestamp": "2026-09-21T23:17:23+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "脊髓(spinal_cord)和椎体(vertebrae)的空间关系描述完全颠倒：spatial_note中称脊髓位于椎体前方、椎体位于脊髓后方，违背基本解剖常识。",
+      "脊髓的spatial_note（位于椎体前方）与其teaching_note（位于椎体的后方）自相矛盾。",
+      "CT密度描述存在多处常识错误：脊髓在CT上为软组织密度，并非'高密度结构'；上腔静脉平扫为软组织密度、增强为高密度，不应描述为'低密度'。",
+      "升主动脉(ascending_aorta)的教学描述'位于心脏前方'不准确，其根部起自左心室，主要位于中纵隔、心脏上方。",
+      "主动脉(aorta)的教学描述'位于心脏的左侧'过于笼统，未区分升主动脉、主动脉弓和降主动脉的不同空间位置。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 100,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1996,
+      "completion_tokens": 318,
+      "total_tokens": 4023
+     },
+     "timestamp": "2026-09-21T23:17:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：脊髓与椎体的空间关系完全颠倒。脊髓应位于椎体后方（椎管内），而输出中称'脊髓位于椎体前方'、'椎体位于脊髓后方'。",
+      "空间关系错误：左肺下叶与食管的关系描述错误。食管位于纵隔内，左肺下叶通常位于食管的左后方或左侧，输出中称'左肺下叶位于食管前方'、'食管位于左肺下叶前方'不符合解剖事实。",
+      "方位描述不准确：上腔静脉与右头臂静脉主要为上下延续关系（右头臂静脉汇入上腔静脉），输出中描述为'上腔静脉位于右头臂静脉前方'、'右头臂静脉位于上腔静脉后方'不妥。",
+      "教学描述过于笼统且模板化：如'主动脉在CT上呈圆形或椭圆形，位于心脏的左侧'、'胸骨在CT上呈长条状，位于胸腔的前部'等，缺乏针对该层面（主动脉弓及三大分支层面）的具体辨认要点，对住院医师实际阅片帮助有限。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 120,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1169,
+      "completion_tokens": 256,
+      "total_tokens": 2561
+     },
+     "timestamp": "2026-09-21T23:16:49+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "严重的解剖学常识错误：脊髓与椎体的空间关系完全颠倒。脊髓应位于椎体（vertebral body）的后方（椎管内），而输出中描述为'脊髓位于椎体的前方'、'椎体位于脊髓的后方'。",
+      "主动脉与左锁骨下动脉的空间关系描述有误：解剖上左锁骨下动脉通常位于主动脉弓的左后方，而输出中描述'主动脉位于左锁骨下动脉的后方'、'左锁骨下动脉位于主动脉的前方'，与实际解剖不符。",
+      "教学提示过于笼统：如'呈现为高密度结构'、'呈现为软组织密度'等描述缺乏针对该特定层面的具体辨认要点（例如主动脉弓上分支的从右向左排列顺序：头臂干、左颈总、左锁骨下动脉），对住院医师的实际阅片帮助有限。"
+     ]
+    }
+   }
+  }
+ ]
+}

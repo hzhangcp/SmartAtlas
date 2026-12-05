@@ -1,0 +1,137 @@
+{
+ "case": "valid_1029_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 23,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1813,
+      "completion_tokens": 221,
+      "total_tokens": 3466
+     },
+     "timestamp": "2026-09-21T23:25:16+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "严重解剖错误：脊髓与椎体的空间关系描述完全相反，脊髓应位于椎体后方的椎管内，而非椎体前方。",
+      "严重解剖错误：主动脉与食管的空间关系描述错误，在心脏层面，降主动脉通常位于食管的左后方，而非食管的前方。",
+      "CT密度描述不准确：将下腔静脉、脊髓等软组织结构描述为'低密度结构'容易引起误导，在CT影像中，低密度通常指代脂肪或气体，软组织应为等密度或中等密度。",
+      "空间方位描述不准确：将右心房描述为位于心脏的'右后方'不妥，左心房才是最靠后的心腔，右心房主要构成心脏的右缘偏前。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1652,
+      "completion_tokens": 205,
+      "total_tokens": 3725
+     },
+     "timestamp": "2026-09-21T23:25:00+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "脊髓与椎体的位置关系描述完全颠倒，脊髓应位于椎体后方的椎管内，而非椎体前方；同理，椎体不应在脊髓后方。",
+      "食管位置描述错误，胸段食管通常位于降主动脉的右前方，而非主动脉后方（主动脉后方为脊柱）。",
+      "将右心室与心脏并列并描述为'位于心脏右侧'不符合解剖学常识，右心室是心脏的一部分，主要构成心脏的前缘（胸肋面）。",
+      "左肺下叶与主动脉的位置关系描述不准确，左肺下叶通常位于降主动脉的左侧及后方，而非主动脉前方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 36,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1845,
+      "completion_tokens": 227,
+      "total_tokens": 3821
+     },
+     "timestamp": "2026-09-21T23:24:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "严重的解剖学常识错误：脊髓（spinal_cord）被描述为“位于椎体的前方”，椎体（vertebrae）被描述为“位于脊髓的后方”。实际上脊髓位于椎管内，在椎体的后方。",
+      "解剖关系错误：食管（esophagus）被描述为“位于主动脉的后方”。在胸部，食管通常位于降主动脉的前方或右前方。",
+      "空间方位描述不准确：主动脉（aorta，此处结合上下文指降主动脉）被描述为“位于左肺下叶的前方”，实际上降主动脉通常位于左肺下叶的内侧偏后。",
+      "教学提示不准确：气管（trachea）的教学提示称其“位于纵隔的前部”，实际上气管位于中纵隔。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 40,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1483,
+      "completion_tokens": 236,
+      "total_tokens": 3107
+     },
+     "timestamp": "2026-09-21T23:24:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "左肺上叶被描述为'高密度区域'，属于严重的解剖学常识错误，正常肺组织含气，在CT上应为极低密度。",
+      "脊髓与椎体的空间关系描述完全颠倒：脊髓应位于椎体后方的椎管内，而输出却描述脊髓'位于椎体前方'、椎体'位于脊髓后方'。",
+      "多处血管（如上腔静脉、左右头臂静脉）被描述为'低密度结构'，实际上平扫CT中血管为软组织密度，增强CT中为高密度，'低密度'通常指脂肪或气体，此描述容易误导。",
+      "空间距离使用了'1.4体素'、'24.2体素'等纯机器视角的表述，缺乏临床解剖学意义，对住院医师认图毫无帮助。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 49,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 772,
+      "completion_tokens": 171,
+      "total_tokens": 2607
+     },
+     "timestamp": "2026-09-21T23:24:03+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "脊髓的解剖方位描述严重错误：脊髓应位于椎体后方的椎管内，而非椎体前方。",
+      "椎体的解剖方位描述严重错误：椎体位于脊髓前方，而非脊髓后方；且包围脊髓的是椎弓而非椎体。",
+      "甲状腺的密度描述错误：正常甲状腺富含碘，在CT平扫上通常呈现为相对高密度，而非低密度。",
+      "空间距离使用体素描述（如距离约2.2体素），不符合临床教学和影像学常规表述，缺乏实际指导意义。",
+      "该颈部层面遗漏了颈内静脉、胸锁乳突肌等重要毗邻结构。"
+     ]
+    }
+   }
+  }
+ ]
+}

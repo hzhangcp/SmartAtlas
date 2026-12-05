@@ -1,0 +1,125 @@
+{
+ "case": "valid_1019_d_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2004,
+      "completion_tokens": 151,
+      "total_tokens": 3998
+     },
+     "timestamp": "2026-09-21T23:35:04+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间描述中出现了无中生有的具体体素距离幻觉，如 lung_lower_lobe_right 的“距离约5.8体素”和 esophagus 的“距离约1.4体素”。",
+      "slice_summary 中关于图像显示方向已旋转的描述（“左侧为背侧，右侧为腹侧，上方为患者左侧，下方为患者右侧”）属于严重的幻觉，且与标准CT阅片习惯相悖，极易误导住院医师。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 55,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1832,
+      "completion_tokens": 205,
+      "total_tokens": 3290
+     },
+     "timestamp": "2026-09-21T23:34:47+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间描述中多次出现“距离XX约X.X体素”（如肺动脉、食管、脊髓、椎骨），暴露了底层图像处理的机器痕迹，不符合医学影像解剖学的专业术语规范。",
+      "将“aorta”（主动脉）与“ascending_aorta”（升主动脉）并列并描述为“紧邻”，未明确说明此处的aorta具体指代哪一节段（如降主动脉或主动脉弓），在解剖学概念上容易引起混淆。",
+      "对“bronchi”（支气管）的空间描述“位于气管右侧”不准确，支气管包含左右主支气管及各级分支，并非仅位于气管右侧。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1696,
+      "completion_tokens": 106,
+      "total_tokens": 3206
+     },
+     "timestamp": "2026-09-21T23:34:28+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间描述中直接使用'体素'作为距离单位（如'约2.0体素'、'约4.1体素'），不符合临床影像解剖学常规表述，建议转换为实际物理距离（毫米）或使用定性描述（如'紧邻'）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1620,
+      "completion_tokens": 161,
+      "total_tokens": 3294
+     },
+     "timestamp": "2026-09-21T23:34:13+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "解剖学常识错误：在包含甲状腺下极、颈总动脉和锁骨下动脉的颈胸交界区（胸廓入口）层面，静脉结构通常为左右头臂静脉。上腔静脉在更下方的第一肋软骨水平汇合形成，正常情况下不会与位置较高的右锁骨下动脉直接毗邻。此处可能存在原始数据的标签误认（将右头臂静脉误标为上腔静脉），图谱输出未加辨析直接采用，违背了解剖常识。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 81,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1338,
+      "completion_tokens": 142,
+      "total_tokens": 2537
+     },
+     "timestamp": "2026-09-21T23:33:55+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 4,
+     "teaching_quality": 5,
+     "issues": [
+      "层面总结中提到了胸廓出口综合征，但具体结构列表中遗漏了前斜角肌、中斜角肌等关键肌肉结构，这些肌肉对于理解锁骨下动脉的毗邻及胸廓出口综合征的解剖基础至关重要。",
+      "未提及颈内静脉、锁骨下静脉或头臂静脉等重要静脉结构，在颈胸交界区静脉的解剖同样具有重要的临床意义。"
+     ]
+    }
+   }
+  }
+ ]
+}

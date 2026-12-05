@@ -1,0 +1,33 @@
+{
+ "model_id": "gemini-3.1-pro-preview",
+ "date": "2026-09-19",
+ "protocol": "L1/B1R: render_slice(lung window, no contours, rotate_radiological=True), identify_prompts + in-prompt JSON, eval vs RadGenome silver masks (fliplr(rot90) rotated), eval_b1_slice/summarize_b1",
+ "case_subset": "same 50 cases as data/mvp_batch/gpt-4o-mini-rot and qwen3-vl arms",
+ "n_cases": 50,
+ "n_cases_fail": 0,
+ "n_slices": 249,
+ "n_points": 2805,
+ "n_annotations_matched": 1657,
+ "n_unresolved_names": 1148,
+ "in_mask_pct_raw": 0.0,
+ "drift_median_raw": 522.0,
+ "drift_p90_raw": 522.0,
+ "in_mask_pct_raw_yflip": 0.0,
+ "out_of_image_pct": 98.8,
+ "in_mask_pct_rescaled": 71.0,
+ "drift_median_rescaled": 14.4,
+ "drift_p90_rescaled": 522.0,
+ "in_mask_pct_rescaled_yflip": 25.2,
+ "drift_median_rescaled_yflip": 58.0,
+ "rescale_method": "diagnostic only: model outputs [0,1000] normalized coords; rescaled to pixels via x*W/1000, y*H/1000 before eval",
+ "coordinate_convention_finding": "Gemini outputs [0,1000] normalized coords (98.8% of points out of image bounds under pixel protocol); diagnostic rescale x*W/1000, y*H/1000 before eval",
+ "usage_total": {
+  "prompt_tokens": 309507,
+  "completion_tokens": 86735,
+  "total_tokens": 397768
+ },
+ "first_call_ts": "2026-09-19T21:12:48+0800",
+ "last_call_ts": "2026-09-19T21:45:48+0800",
+ "cache_dir": "data/mvp_batch/gemini-pro",
+ "sdk": "google-genai 2.24.0"
+}

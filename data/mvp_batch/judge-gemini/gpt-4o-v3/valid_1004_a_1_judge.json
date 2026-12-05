@@ -1,0 +1,136 @@
+{
+ "case": "valid_1004_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 48,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1951,
+      "completion_tokens": 227,
+      "total_tokens": 3329
+     },
+     "timestamp": "2026-09-21T23:14:51+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "左肺上叶的空间描述错误：左肺上叶通常位于心脏的左前和外侧，而不是左后方（左后方通常是左肺下叶）。",
+      "脊髓与椎骨的空间关系描述严重错误：脊髓位于椎管内，被椎骨包绕，椎体位于脊髓前方，而不是“脊髓位于椎骨前方”、“椎骨位于脊髓后方”。",
+      "左心房的方位描述不准确：左心房是心脏最靠后的心腔，毗邻食管和降主动脉，而不仅仅是“位于心脏左侧”。",
+      "空间描述过于机械和笼统，大量使用“距离约1个体素”、“接触其表面”等无意义表述，缺乏对CT影像下识别这些结构的实质性指导（如各心腔的前后相对位置关系）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 66,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1778,
+      "completion_tokens": 237,
+      "total_tokens": 3455
+     },
+     "timestamp": "2026-09-21T23:14:33+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "空间描述存在严重的自指错误，例如气管的 spatial_note 描述为'位于气管前方'，心脏描述为'位于心脏前方'，食管描述为'位于食管后方'等，逻辑混乱且违背常识。",
+      "空间距离描述中直接使用了'距...约1个体素'，这是算法原始数据的生硬暴露，不符合医学影像解剖的常规临床表述习惯。",
+      "教学要点（teaching_note）过于基础和笼统（如'心脏位于胸腔中央'、'支气管是气管的分支'），缺乏针对该CT横断面的具体影像解剖辨认技巧和特征描述。",
+      "主动脉（aorta）与升主动脉（ascending_aorta）在解剖上是整体与部分的关系，将其描述为并列且'紧邻'容易引起概念上的误解。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 74,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1503,
+      "completion_tokens": 280,
+      "total_tokens": 2848
+     },
+     "timestamp": "2026-09-21T23:14:17+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：脊髓应位于椎体后方的椎管内，而不是'椎体前方'；相应地，椎体应位于脊髓前方，而不是'脊髓后方'。",
+      "影像学常识错误：上腔静脉作为血管，在CT平扫上呈软组织密度，增强扫描呈高密度，不应描述为'低密度的管状结构'（低密度通常指气体或脂肪）。",
+      "解剖逻辑混乱：将'aorta'与'ascending_aorta'并列，并描述'aorta位于上腔静脉和升主动脉之间'不符合解剖常识。若aorta指代主动脉弓，则不应与升主动脉同层并列；若指代降主动脉，其位置应在左后方，不在上腔静脉和升主动脉之间。",
+      "教学提示过于笼统：如'左/右肺上叶靠近锁骨'、'下叶位于膈肌上方'，对于特定横断面CT的结构辨认缺乏实际指导意义。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 82,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1914,
+      "completion_tokens": 270,
+      "total_tokens": 3762
+     },
+     "timestamp": "2026-09-21T23:14:03+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖常识错误：将左上、左下、右上肺叶描述为“高密度区域”，实际上正常肺组织含气，在CT上呈明显的低密度。",
+      "严重的解剖常识错误：将脊髓描述为“位于椎体前方”，将椎体描述为“位于脊髓后方”。实际上脊髓位于椎管内，在椎体（椎体部）的后方。",
+      "密度描述错误：将上腔静脉、左/右头臂静脉描述为“低密度管状结构”，血管通常为软组织密度（增强扫描为高密度），不应描述为低密度。",
+      "方位描述错误：左头臂静脉的教学提示中称其为“右侧的低密度管状结构”，左右方位自相矛盾。",
+      "表述不当：空间描述中多次使用“距离约1.4体素”、“7.6体素”等表述，体素并非临床常用的物理距离单位，对住院医师缺乏实际的教学和定位意义。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 97,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 907,
+      "completion_tokens": 88,
+      "total_tokens": 2167
+     },
+     "timestamp": "2026-09-21T23:13:46+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "脊髓与椎体的空间关系描述颠倒，脊髓应位于椎体后方的椎管内，而非椎体前方。",
+      "脊髓在CT上的密度描述错误，脊髓为软组织密度，并非高密度结构。",
+      "椎体位于脊髓后方的描述错误，椎体应位于脊髓前方。"
+     ]
+    }
+   }
+  }
+ ]
+}

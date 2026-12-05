@@ -1,0 +1,135 @@
+{
+ "case": "valid_1011_a_1",
+ "slices": [
+  {
+   "slice": 58,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 893,
+      "completion_tokens": 151,
+      "total_tokens": 2259
+     },
+     "timestamp": "2026-10-02T15:57:31+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "摘要中描述该轴位层面（axial CT slice）显示了心脏，但在甲状腺所在的下颈部层面，心脏位于扫描平面下方较远处，不可能在同一轴位图像中显示。",
+      "心脏的spatial_note指出其距离椎体80.4体素，说明其完全不在当前层面内。将其作为该层面的可见结构进行教学讲解（甚至提示不要误认为纵隔肿块）存在严重的影像解剖学常识错误，会严重误导住院医师。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 49,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2962,
+      "completion_tokens": 362,
+      "total_tokens": 6098
+     },
+     "timestamp": "2026-10-02T15:58:01+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "概念混淆错误：左上肺叶的 teaching_note 提到“常被主动脉遮挡部分”，将X线平片的重叠遮挡概念错误地套用到了CT横断面图像上，CT断层不存在遮挡问题。",
+      "解剖定位错误：左下肺叶的 teaching_note 称“在此层面呈新月形包绕心影左侧”，但该层面位于主动脉弓及分支水平，远高于心脏，此时根本不显示“心影”。",
+      "医学常识错误：气管的 teaching_note 称“气管后壁紧贴食管前壁，二者间距<3mm时需警惕食管气管瘘或纵隔炎症粘连”，实际上正常生理状态下气管膜部与食管前壁就是紧密贴合的，间距极小属于正常现象。",
+      "解剖学常识错误：右头臂静脉的 teaching_note 称其为“上腔静脉最大属支”，实际上左头臂静脉因需要跨越纵隔中线，通常比右头臂静脉更长且粗。",
+      "标签解释不足：头臂干和左颈总动脉在 spatial_note 中描述为与“升主动脉”直接相连（为迎合底层几何事实），但在解剖学上它们是主动脉弓的分支，模型未在 teaching_note 中指出这一标签命名的局限性或进行纠正。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 46,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2362,
+      "completion_tokens": 319,
+      "total_tokens": 5090
+     },
+     "timestamp": "2026-10-02T15:58:25+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "食管的解剖毗邻描述存在严重常识错误：描述称食管“右侧为降主动脉”，实际上降主动脉应位于食管的左侧或左后方。",
+      "肺动脉干的方位描述错误且自相矛盾：描述称其“位于心影中央偏右”，但肺动脉干（主肺动脉）实际上位于升主动脉的左前侧（偏左）；且后文又称“右缘邻升主动脉”，若其在升主动脉左侧，则不可能整体位于“中央偏右”。",
+      "心脏的空间关系描述不准确：称心脏“被升主动脉、主动脉弓及肺动脉干环绕”，实际上这些大血管位于心脏的头侧（上方）并向外发出，而非在同一水平面上“环绕”心脏。",
+      "主动脉（aorta）的定位存在逻辑冲突：在同一层面已独立列出“升主动脉”的情况下，独立的“aorta”通常指代降主动脉。将其描述为“即主动脉弓部...与升主动脉连续且无间隙”与该层面（显示肺动脉干、上腔静脉等）的典型横断面解剖特征（升、降主动脉通常呈分离的两个圆形）不符。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 44,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2575,
+      "completion_tokens": 289,
+      "total_tokens": 5424
+     },
+     "timestamp": "2026-10-02T15:58:51+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "slice_summary中层面定位严重错误：描述称'位于主动脉弓水平'，但同时出现了心脏（右心房、右心室流出道）、升主动脉和肺动脉干。在标准轴位CT中，主动脉弓层面不可能同时显示心脏和升主动脉，该层面实际应为心底部或大血管根部层面。",
+      "aorta的teaching_note中将其解释为'主动脉弓部'，这与给定的几何事实（aorta与heart直接接触）严重矛盾，因为主动脉弓位于纵隔上方，不可能与心脏直接接触。",
+      "pulmonary_artery的teaching_note中称肺动脉干位于升主动脉'左前方'属于解剖常识错误。实际上，右心室流出道在最前方，肺动脉干位于升主动脉的左侧偏后方。",
+      "空间方位表述不规范：对肺叶的spatial_note使用了'左上象限'、'右上象限'等二维图像用词，在横断面CT解剖描述中应使用'左前'、'右前'等标准解剖方位词。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2908,
+      "completion_tokens": 443,
+      "total_tokens": 8374
+     },
+     "timestamp": "2026-10-02T15:59:37+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "空间方位描述严重错误：AI将脊柱（vertebrae）和脊髓（spinal_cord）描述为“位于图像最左侧后方”，但根据其y坐标（y≈191）以及左肺（y≈92）和右肺（y≈262）的坐标分布，脊柱显然位于图像中线区域，而非最左侧。",
+      "解剖学常识严重错误：AI在Slice Summary中明确指出这是“左心房与左心室分界水平”（即四腔心偏下层面）的轴位图像，却在正文中描述升主动脉与降主动脉“直接相连（距离0体素）”。在正常解剖中，两者仅在主动脉弓水平相连，绝不可能在四腔心层面直接相连。",
+      "毗邻关系生搬硬套与坐标矛盾：根据坐标，升主动脉（x≈137）位于左心房（x≈197）和心室的后方（x值越小越靠后），但AI未察觉这一异常（可能是数据集分割错误），仍强行套用标准解剖描述其“前方为肺动脉干，右侧邻右心房”，导致描述与实际几何事实自相矛盾。",
+      "解剖毗邻描述错误：描述右中叶“前方邻近升主动脉”。右中叶位于右侧胸腔前部，而升主动脉位于中纵隔，右中叶不可能位于升主动脉的正后方。",
+      "教学提示脱离层面实际：在降主动脉的教学提示中，建议“与左肺下叶背段支气管鉴别”。但在四腔心及心室水平，通常显示的是下叶基底段支气管，背段支气管层面较高，此处提及不合时宜。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "case": "valid_1016_b_1",
+ "slices": [
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1927,
+      "completion_tokens": 257,
+      "total_tokens": 4403
+     },
+     "timestamp": "2026-10-02T16:00:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "严重解剖学常识错误：在包含甲状腺的胸廓入口（T1椎体）横断面上不可能同时显示心脏（heart）。此外，心脏的空间坐标描述（极度偏右且位于气管后方）完全违背解剖常识。",
+      "严重解剖学常识错误：脊髓（spinal_cord）的空间描述称其位于椎体“前方”，实际上脊髓位于椎体后方的椎管内。",
+      "解剖学常识错误：椎体（vertebrae）的教学提示称“T1椎体前缘平对气管分叉稍上方”，实际上气管分叉通常位于T4-T5水平，距离T1较远，不能称为“稍上方”。",
+      "空间方位描述错误：椎体（vertebrae）的中心坐标与脊髓、气管的y坐标相近，处于中线位置，但空间描述却称其“位于图像左侧中线”，存在矛盾。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2834,
+      "completion_tokens": 324,
+      "total_tokens": 4933
+     },
+     "timestamp": "2026-10-02T16:00:58+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "右肺上叶（lung_upper_lobe_right）的空间描述中称'上方为右肺中叶'属于解剖学常识错误，右肺中叶应位于右肺上叶的下方。",
+      "食管（esophagus）的空间描述中称'右侧为降主动脉'错误，降主动脉通常位于食管的左后方。",
+      "左颈总动脉（common_carotid_left）的教学要点中称'与左锁骨下动脉共干（即头臂干）者属正常变异（牛型弓）'概念错误，牛型弓（Bovine arch）是指左颈总动脉与头臂干共干，而非左锁骨下动脉。",
+      "胸骨（sternum）和椎体（vertebrae）的方位描述不准确，胸骨应位于胸部正前方，椎体应位于正中后方，而文中分别描述为'最前方右侧'和'左后方'。",
+      "左头臂静脉（brachiocephalic_vein_left）的空间描述中称'前方为升主动脉'错误，左头臂静脉通常跨越主动脉弓三大分支的前方，其前方主要为胸骨及胸腺组织，后方才是动脉结构。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 72,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1988,
+      "completion_tokens": 214,
+      "total_tokens": 3524
+     },
+     "timestamp": "2026-10-02T16:01:13+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "右肺上叶的空间描述中称“后方为右肺中叶”存在严重解剖学常识错误。在主动脉弓层面，右肺上叶后方应为右肺下叶（背段/上段），右肺中叶位于更下方的层面。",
+      "气管的空间描述称“位于中线偏左”不符合解剖常识。在主动脉弓层面，受左侧主动脉弓的推挤，气管通常位于中线或偏右。",
+      "支气管的教学要点称“主支气管在此层面常表现为‘Y’形分叉前的单一管腔”表述矛盾。主支气管本身即为气管分叉后的结构，分叉前的单一管腔应为气管下段。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 66,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2459,
+      "completion_tokens": 271,
+      "total_tokens": 4399
+     },
+     "timestamp": "2026-10-02T16:01:29+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 1,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "肺动脉干位置描述严重错误：在slice_summary、heart及pulmonary_artery的描述中，均称肺动脉干位于心脏'右缘'或'右上方'，实际上主肺动脉位于心脏左上方。",
+      "降主动脉（aorta）位置描述严重错误：称其位于'心脏右后方'，实际上降主动脉位于心脏左后方、脊柱左前方。",
+      "脊髓密度描述常识性错误：spinal_cord的教学笔记中称'脊髓在CT上密度略低于脑脊液'，实际上脊髓（软组织密度）的CT值明显高于脑脊液（水密度）。",
+      "心脏与升主动脉毗邻描述错误：heart的描述中称'前方为升主动脉'，实际上右心室位于纵隔最前方，升主动脉位于心脏中央偏右上方。",
+      "上腔静脉毗邻描述错误：称'前方为升主动脉'，实际上上腔静脉通常位于升主动脉的右侧偏后方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 45,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3086,
+      "completion_tokens": 357,
+      "total_tokens": 6264
+     },
+     "timestamp": "2026-10-02T16:01:57+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖与影像学常识错误：在肺静脉的教学节点中称“在CT上呈低密度管状结构（因含氧血）”，CT值（密度）取决于组织的电子密度和原子序数，与血液含氧量毫无关系；平扫时血液呈等密度，增强时呈高密度。",
+      "方位描述与坐标及解剖常识严重矛盾：脊柱（vertebrae）的坐标（x=165.8）明显位于左肺（x≈86）和右肺（x≈231）之间，属于正中偏后位置，但描述中却称其“位于图像最左侧”。",
+      "遗漏给定的几何事实：atrium_left 的 adjacent_to 列表中遗漏了 ventricle_left；atrium_right 的 adjacent_to 列表中遗漏了 ventricle_right。",
+      "放射学方位表述不专业：将左肺描述为“位于图像左上/下象限”，未遵循“图像左侧为患者右侧”的放射学标准惯例，容易对初学者造成误导。",
+      "教学内容不准确：称胸椎椎体在CT上呈“蝴蝶状”，正常胸椎椎体横断面应呈心形或圆形（“蝴蝶状”常用于描述脊髓灰质或特定形态的骨折）；“左肺门三联征”并非标准的CT解剖学通用术语。"
+     ]
+    }
+   }
+  }
+ ]
+}

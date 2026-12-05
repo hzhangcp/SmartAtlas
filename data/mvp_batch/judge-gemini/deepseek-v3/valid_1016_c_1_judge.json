@@ -1,0 +1,125 @@
+{
+ "case": "valid_1016_c_1",
+ "slices": [
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2248,
+      "completion_tokens": 158,
+      "total_tokens": 4656
+     },
+     "timestamp": "2026-10-02T15:31:55+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "左颈总动脉的 spatial_note 中称其位于左锁骨下动脉的'后内方'，但根据坐标（左颈总动脉 x=172.2，左锁骨下动脉 x=168.8，x增大指向腹侧），左颈总动脉的 x 坐标更大，应位于左锁骨下动脉的前内方（腹侧偏内）。此描述与左锁骨下动脉条目中的正确描述（左锁骨下动脉位于左颈总动脉偏后）自相矛盾。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 76,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2567,
+      "completion_tokens": 295,
+      "total_tokens": 5104
+     },
+     "timestamp": "2026-10-02T15:32:18+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "解剖学常识错误：在升主动脉（ascending_aorta）的教学提示中，称其为“主动脉弓的延续”是错误的。升主动脉向上延续为主动脉弓，降主动脉才是主动脉弓的延续。",
+      "空间方位描述不准确：右头臂静脉（brachiocephalic_vein_right）的教学提示中称其“位于上腔静脉右侧”。实际上右头臂静脉向下与左头臂静脉汇合形成上腔静脉，两者主要为上下延续关系，而非同一水平面的左右毗邻。",
+      "坐标数据与解剖逻辑冲突：上腔静脉与右头臂静脉的中心坐标（183.5, 195.2 vs 183.2, 195.1）、升主动脉与头臂干的中心坐标（184.1, 166.1 vs 185.1, 166.0）几乎完全重合。虽然这可能是底层分割数据重叠导致的，但文本直接输出未加解释，在解剖学上显得不合理。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1932,
+      "completion_tokens": 36,
+      "total_tokens": 4912
+     },
+     "timestamp": "2026-10-02T15:32:43+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 63,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2226,
+      "completion_tokens": 275,
+      "total_tokens": 4560
+     },
+     "timestamp": "2026-10-02T15:33:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面解剖常识错误：摘要中将层面定位为“气管分叉/主动脉弓水平”，却同时描述该层面可见“心脏”和“肺动脉干”。在标准胸部轴位CT中，主动脉弓水平远高于心脏和肺动脉干，不可能在同一横断面上同时显示这些结构。",
+      "支气管空间方位描述错误：在bronchi的空间描述中称其“较气管更靠前”，实际上气管分叉后的左右主支气管是向两侧及后下方走行的，不可能比气管主干更靠前。",
+      "图像方位非标准且易误导：摘要中提到“前方偏图像右侧，患者左侧偏图像上方”，说明该轴位图像被逆时针旋转了90度。虽然各结构的空间描述（如左侧在上方、前部在右侧）在这一特定坐标系下是自洽的，但作为标准CT教学图谱，这种非标准方位的呈现极易误导初学者，应明确提示图像方向异常或进行纠正。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 42,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2535,
+      "completion_tokens": 183,
+      "total_tokens": 6764
+     },
+     "timestamp": "2026-10-02T15:33:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "方位描述存在严重的左右混淆和自相矛盾。例如，左肺上叶被错误描述为'图像右前上部'，而右肺下叶被错误描述为'图像左下部'。",
+      "脊髓和椎体通常位于图像中线，但 spatial_note 中被错误描述为'图像左后部'。",
+      "支气管作为右肺下叶的毗邻结构，理应位于右侧，却被错误描述为'偏左'。",
+      "坐标系数据与文字描述的方位严重不匹配，导致心脏各腔室及肺叶的相对位置描述混乱，缺乏空间逻辑。"
+     ]
+    }
+   }
+  }
+ ]
+}

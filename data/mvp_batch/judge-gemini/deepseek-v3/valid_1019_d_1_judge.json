@@ -1,0 +1,124 @@
+{
+ "case": "valid_1019_d_1",
+ "slices": [
+  {
+   "slice": 81,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1870,
+      "completion_tokens": 203,
+      "total_tokens": 4503
+     },
+     "timestamp": "2026-10-02T15:36:58+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "左、右颈总动脉的空间方位描述存在明显错误与矛盾：根据坐标系逻辑（x较小代表后方，如食管x=177位于气管x=191后方），左、右颈总动脉的x坐标（约182）均小于气管（191.9），应位于气管的侧后方。但文本（spatial_note）中却描述为“左前方”和“右前方”，既违背了几何坐标事实，也不符合颈总动脉通常位于气管侧后方的解剖学常识。",
+      "左颈总动脉的教学提示（teaching_note）中称其位于“气管左前方”，延续了上述的解剖方位错误。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2060,
+      "completion_tokens": 36,
+      "total_tokens": 4002
+     },
+     "timestamp": "2026-10-02T15:37:15+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2466,
+      "completion_tokens": 103,
+      "total_tokens": 4901
+     },
+     "timestamp": "2026-10-02T15:37:36+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "在aorta的教学笔记中将其直接等同于'降主动脉'，但由于其与升主动脉相邻且距离为0（即两者相连），该层面更准确的解剖部位应为主动脉弓或主动脉弓向降主动脉的移行处。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 55,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2590,
+      "completion_tokens": 300,
+      "total_tokens": 7063
+     },
+     "timestamp": "2026-10-02T15:38:16+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "图像坐标系与标准轴位CT显示规范（上前方、下后方、左右反转）完全背离。虽然文本中尝试用“图像上方（患者左侧）”、“图像左侧（后方）”等进行解释，但这种非常规的方位描述极易对住院医师造成严重误导。",
+      "结构命名与空间关系存在部分不合理：`aorta` 与 `ascending_aorta` 同时出现且相贴，根据坐标 `aorta` 位于左后方，应为主动脉弓或降主动脉，统称为 `aorta` 易引起混淆。",
+      "`heart` 与 `pulmonary_artery` 的中心坐标几乎完全重合（(169, 128) 与 (168, 128)），在同一层面将两者作为独立结构描述且中心点一致，不符合解剖学常识。",
+      "气管的教学笔记中提到“其后方的食管是确认气管...的重要标志”，逻辑略显倒置。通常气管因其含气低密度极易辨认，临床上更多是借助气管来定位食管，而非反之。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2403,
+      "completion_tokens": 255,
+      "total_tokens": 7038
+     },
+     "timestamp": "2026-10-02T15:38:55+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "空间方位描述存在严重的解剖学常识错误。模型机械地将坐标系假设为“x增大向右，y增大向下”，导致得出“右肺上叶位于右肺中叶下方”、“左心室相对心脏位于上方”、“右心室相对心脏位于右侧”等完全违背真实解剖的结论。",
+      "坐标系解析错误：从给定的中心坐标数据来看，y轴实际代表左右方向（左肺y约70，右肺y约210-230），x轴代表前后方向（脊柱x约118，右心室x约209）。模型未能识别正确的解剖坐标系，导致所有基于坐标推导的相对方位（上下左右）均是错误的。",
+      "空间描述与教学提示存在严重矛盾。例如，教学提示正确指出右中叶位于“前下部”，但空间描述却称右上叶在右中叶“下方”，造成逻辑混乱，容易误导初学者。"
+     ]
+    }
+   }
+  }
+ ]
+}

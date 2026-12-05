@@ -1,0 +1,140 @@
+{
+ "case": "valid_1019_d_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1919,
+      "completion_tokens": 309,
+      "total_tokens": 4255
+     },
+     "timestamp": "2026-09-21T23:09:23+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：脊髓（spinal_cord）被描述为“位于脊椎的前方”，脊椎（vertebrae）被描述为“位于脊髓的后方”。实际上脊髓位于椎管内（椎体后方）。",
+      "概念与逻辑错误：心脏（heart）被描述为“位于左右心房之间”，心脏是包含心房和心室的整体器官，并非位于心腔之间。",
+      "毗邻关系错误：食管（esophagus）被描述为“位于主动脉的后方”，在胸部中下段，食管通常位于降主动脉的前方或右前方。",
+      "方位描述不准确：左、右心室均被笼统描述为“位于心脏的下方”，未体现右心室最靠前、左心室向左后延伸的特征；左心房被描述为“位于心脏的左侧”，实际上它是最靠后的心腔。",
+      "教学提示（teaching_note）极其模板化且缺乏实质信息（如“心脏通常位于胸腔中央”、“左上肺叶位于左侧”），未能提供有助于住院医师辨认结构的影像学要点（如特征性形态、关键毗邻等）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 55,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2087,
+      "completion_tokens": 317,
+      "total_tokens": 4016
+     },
+     "timestamp": "2026-09-21T23:09:01+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管方位描述错误：气管不可能位于右上肺叶的下方，且教学提示中'位于肺的上方'不准确，应位于纵隔内、两肺之间。",
+      "心脏与肺动脉方位描述完全颠倒：心脏应在肺动脉下方，而不是上方；肺动脉应在心脏上方，而不是下方。",
+      "脊髓与椎骨方位描述严重错误：脊髓位于椎管内，被椎骨包绕，而不是'位于椎骨的前方'；椎骨（椎体）主要位于脊髓前方，而不是'位于脊髓的后方'。",
+      "肺叶的教学提示过于笼统：四个肺叶均被描述为'较大的三角形区域'，缺乏特异性鉴别要点，无助于住院医师辨认。",
+      "升主动脉与主动脉的方位描述混乱：'升主动脉位于主动脉的上方'错误，升主动脉是主动脉的起始部，位于主动脉弓下方。",
+      "食管方位描述错误：食管通常位于降主动脉的右前或右侧，而不是'主动脉的左侧'。",
+      "支气管方位描述错误：支气管主要位于肺门处及肺内，而不是'右上肺叶的下方'。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1544,
+      "completion_tokens": 205,
+      "total_tokens": 2982
+     },
+     "timestamp": "2026-09-21T23:08:45+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 1,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "所有的 spatial_note 均存在严重的自我指代逻辑错误（例如用‘位于左侧上肺叶的上方’来描述左侧上肺叶，用‘位于气管的前方’描述气管），完全违背解剖学常识，导致内容不可用。",
+      "teaching_note 表述极其笼统且模板化（如‘XX的识别对于XX疾病的诊断至关重要’），缺乏在CT影像上具体的形态、密度或关键毗邻等辨认要点，对住院医师无实际教学价值。",
+      "使用‘体素’来描述解剖结构间的距离（如‘距离食管约2个体素’）不符合临床影像解剖教学的常规表达习惯，缺乏直观的临床意义。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1343,
+      "completion_tokens": 208,
+      "total_tokens": 2805
+     },
+     "timestamp": "2026-09-21T23:08:30+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "语言表达生硬，如'位于气管'、'位于上腔静脉'，不符合医学术语习惯，应直接使用结构名称。",
+      "空间描述中使用了'体素'作为距离单位，在临床影像教学中无实际意义，应使用解剖方位或物理距离。",
+      "教学提示高度模板化且笼统（如'XX的识别可通过其与YY的相对位置来确认'），缺乏具体的影像学特征（如密度、形态）和明确的方位描述（如前、后、内、外），对住院医师帮助有限。",
+      "输出了未在几何事实中确认的毗邻关系（如气管与食管、右肺上叶与右锁骨下动脉），超出了给定事实范围。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 81,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1155,
+      "completion_tokens": 215,
+      "total_tokens": 3027
+     },
+     "timestamp": "2026-09-21T23:08:14+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管的空间描述存在明显的逻辑错误（描述气管'位于气管前方'）。",
+      "气管的教学提示称其位于'甲状腺下方'不准确，在同一断面上气管应位于甲状腺峡部后方及侧叶内侧。",
+      "空间距离使用'体素'作为单位，不符合临床影像学表达习惯，对住院医师无实际参考价值。",
+      "教学提示（teaching_note）过于模板化和笼统（反复使用'可通过其与...的相对位置'），缺乏具体的影像学特征（如形态、密度）或明确的方位指引。",
+      "椎骨的空间描述'位于脊髓外侧'过于简单，实际上椎骨（椎体及附件）是环绕并包绕脊髓的。"
+     ]
+    }
+   }
+  }
+ ]
+}

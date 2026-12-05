@@ -1,0 +1,138 @@
+{
+ "case": "valid_1002_a_1",
+ "slices": [
+  {
+   "slice": 114,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2166,
+      "completion_tokens": 391,
+      "total_tokens": 5174
+     },
+     "timestamp": "2026-10-02T15:51:06+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "气管与食管空间关系描述错误且自相矛盾：气管的spatial_note称食管位于其“右前方”（违背食管在气管后方的解剖常识），而食管的spatial_note又称其位于气管“左后方”，前后矛盾。",
+      "脊髓CT影像特征描述存在常识错误：teaching_note称脊髓“呈类圆形高密度影（因含灰质）”，实际上常规CT无法分辨脊髓的灰白质，且脊髓属于软组织密度，并非高密度影。",
+      "椎体位置描述不准确：vertebrae的spatial_note称其“位于图像左侧后方”，实际上椎体应位于中线后方。",
+      "主动脉与右锁骨下动脉毗邻的教学描述误导：正常情况下右锁骨下动脉发自头臂干，不与降主动脉相邻。若两者相邻多为迷走右锁骨下动脉变异，但teaching_note将其描述为正常解剖规律（“是识别主动脉弓分支的关键层面”），存在严重误导。",
+      "升主动脉与甲状腺的解剖关系描述违背常识：正常甲状腺位于颈部，升主动脉位于中纵隔，两者通常不在同一水平。虽然几何事实给出了毗邻（可能为胸骨后甲状腺肿或算法分割错误），但teaching_note将其作为正常解剖特征进行教学（“紧贴甲状腺后缘，是区分升主动脉与主动脉弓的关键”），属于解剖学常识错误。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 101,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2672,
+      "completion_tokens": 363,
+      "total_tokens": 5306
+     },
+     "timestamp": "2026-10-02T15:51:29+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "主动脉（aorta）空间描述错误：称其'前方为气管'违背解剖常识，主动脉弓应位于气管的左侧及前方，气管位于其右后方。",
+      "上腔静脉（superior_vena_cava）空间描述错误：称其'前方为升主动脉'错误，上腔静脉位于升主动脉的右侧，其前方通常为前纵隔脂肪或胸膜。",
+      "头臂干（brachiocephalic_trunk）解剖常识错误：描述其'起自升主动脉'，实际上头臂干起自主动脉弓。",
+      "左头臂静脉（brachiocephalic_vein_left）毗邻描述错误：称其'后方为主动脉弓与左肺动脉'，实际上左头臂静脉后方为主动脉弓三大分支，且左肺动脉位于更下方的主肺动脉窗层面，不可能与其直接相邻。",
+      "升主动脉（ascending_aorta）毗邻描述错误：称其'右前方为头臂干，左前方为左颈总动脉'，实际上这些分支起自主动脉弓并向上走行，不应位于升主动脉的前方。",
+      "左右方位表述存在混淆：如左上肺叶描述为'位于图像左上象限'，未严格遵循放射学惯例（图像右侧为解剖左侧），容易对初学者造成误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 98,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2739,
+      "completion_tokens": 380,
+      "total_tokens": 5168
+     },
+     "timestamp": "2026-10-02T15:51:50+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "主动脉(aorta)的空间描述存在严重方位错误：描述称'左侧邻头臂干，右侧邻左头臂静脉'，实际上头臂干位于解剖右侧，左头臂静脉从左向右跨越；描述称'前方为气管'严重违背解剖常识，气管应位于主动脉弓的右后方。",
+      "主动脉(aorta)的教学要点中称'凹侧邻左头臂静脉'错误，左头臂静脉位于主动脉弓的前上方（凸侧前方），主动脉弓凹侧毗邻的应是肺动脉干分叉部、动脉韧带及左主支气管等结构。",
+      "层面总结(slice_summary)中提到'三大分支（头臂干、左颈总动脉、左锁骨下动脉）起始部可见'，但实际生成的结构列表中并未包含左颈总动脉和左锁骨下动脉，前后信息不一致。",
+      "椎体(vertebrae)的空间描述称其'位于左后方'不准确，椎体应位于中线后方；教学要点称'胸椎体在此层面呈H形'错误，胸椎体横断面应为类圆形或心形，'H'形通常用于形容脊髓内部的灰质结构。",
+      "升主动脉(ascending_aorta)的空间描述称'左侧邻头臂干'不准确，头臂干作为主动脉弓的第一分支，通常位于升主动脉延续为弓部的右上方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2593,
+      "completion_tokens": 205,
+      "total_tokens": 4248
+     },
+     "timestamp": "2026-10-02T15:52:06+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "右肺下叶的教学提示中称‘其上界由水平裂界定’是严重的解剖学常识错误，右肺下叶与上、中叶的分界为斜裂，水平裂仅分隔右肺上叶与中叶。",
+      "主支气管的教学提示中描述其在CT上表现为‘条索状结构’不准确，横断面CT上主支气管通常表现为圆形或椭圆形的含气管腔。",
+      "左肺上叶的教学提示中称其与下叶‘无明显裂隙’表述不妥，左肺上、下叶之间由斜裂分隔，在薄层CT上通常可观察到线状的叶间裂或无血管区。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 61,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2344,
+      "completion_tokens": 238,
+      "total_tokens": 4495
+     },
+     "timestamp": "2026-10-02T15:52:24+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "aorta的描述存在严重自相矛盾与解剖错误：spatial_note指出其位于心脏左后方（符合降主动脉的解剖位置），而teaching_note却将其描述为“升主动脉”，升主动脉不应位于心脏左后方。",
+      "heart的spatial_note表述“被四个心腔完全包裹”存在基本概念错误，心脏本身是由四个心腔组成的器官整体，而非被心腔包裹。",
+      "违背几何事实：ventricle_right的adjacent_to列表中自行添加了lung_middle_lobe_right，这在给定的几何事实毗邻对中并不存在。",
+      "方位描述不准确：lung_middle_lobe_right的spatial_note称“上方与右下叶接触”，实际上右中叶位于右下叶的前上方，右下叶应在其后方或下方，而非右中叶的上方。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "case": "valid_1002_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 61,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1829,
+      "completion_tokens": 137,
+      "total_tokens": 3624
+     },
+     "timestamp": "2026-09-21T23:27:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "Slice summary中关于CT图像显示方位的描述（'图像上方为后背，下方为前胸，左侧为左，右侧为右'）严重违背放射学常规（标准横断面CT图像应为上方为前胸，下方为后背，图像左侧为患者右侧，图像右侧为患者左侧），且无几何事实支持，属于严重的影像学常识错误，极易误导初学者。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1751,
+      "completion_tokens": 154,
+      "total_tokens": 3605
+     },
+     "timestamp": "2026-09-21T23:27:21+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "空间描述中使用“体素”（如“约2.8个体素”、“约1.4个体素”）作为距离单位不符合临床影像学常规，建议转换为毫米(mm)或厘米(cm)以提高直观性和实用性。",
+      "结构“aorta”在描述中被直接作为“降主动脉”来与“升主动脉”对应，虽然在某些数据集中常见，但标准解剖命名应为“descending aorta”，建议在描述中进一步明确其为降主动脉段。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 98,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2007,
+      "completion_tokens": 219,
+      "total_tokens": 4059
+     },
+     "timestamp": "2026-09-21T23:27:03+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "slice_summary中出现“图像呈顺时针旋转90度显示，左侧为解剖后方，右侧为前方，上方为左侧，下方为右侧”的描述，属于严重的模型幻觉，完全违背标准CT阅片常识。",
+      "slice_summary将层面定位为“主动脉弓上方的上纵隔横断面”，但结构列表中同时包含了主动脉弓(aorta)和升主动脉(ascending_aorta)，层面定位描述自相矛盾。",
+      "结构描述中，aorta（主动脉弓）与ascending_aorta（升主动脉）及brachiocephalic_trunk（头臂干）在同一层面出现并互为前后毗邻，在标准横断面上较为罕见，可能存在对aorta具体指代的混淆。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 101,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1939,
+      "completion_tokens": 213,
+      "total_tokens": 3367
+     },
+     "timestamp": "2026-09-21T23:26:44+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "胸骨（sternum）和左头臂静脉（brachiocephalic_vein_left）的空间描述中使用了“体素”（voxel）这一图像处理的原始数据单位（如“约6个体素”、“约2.2个体素”），不符合临床影像解剖学的表述习惯，应转换为实际物理距离（毫米）或直接使用解剖方位词。",
+      "左颈总动脉（common_carotid_left）和头臂干（brachiocephalic_trunk）的描述中称其“与升主动脉相连”，解剖学常识中它们发自主动脉弓。虽然在特定层面上它们可能与升主动脉上部空间毗邻，但“相连”一词表述不严谨，易造成误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 114,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1884,
+      "completion_tokens": 36,
+      "total_tokens": 3640
+     },
+     "timestamp": "2026-09-21T23:26:29+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  }
+ ]
+}

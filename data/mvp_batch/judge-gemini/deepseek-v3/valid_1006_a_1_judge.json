@@ -1,0 +1,123 @@
+{
+ "case": "valid_1006_a_1",
+ "slices": [
+  {
+   "slice": 77,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1956,
+      "completion_tokens": 241,
+      "total_tokens": 4851
+     },
+     "timestamp": "2026-10-02T15:22:38+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "严重的解剖学常识错误：在包含甲状腺的颈部/颈胸交界轴位CT层面中，不可能同时出现心脏。根据坐标推算，心脏的y坐标(333.9)显示其位于极右侧（远超右肺的237.7），明显为分割假阳性或体外伪影，但输出文本未识别此异常，反而强行解释。",
+      "教学提示脱离实际层面：“心脏在该层面若出现，通常位于中纵隔偏左”的描述与当前层面（甲状腺水平）的实际解剖高度完全脱节，存在误导性。",
+      "空间方位描述过于机械：仅使用“x更大、y略小”等像素坐标系描述，未将其转化为临床常用的“前/后、左/右、内/外”等标准解剖方位词，不够直观，降低了教学价值。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 66,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2572,
+      "completion_tokens": 183,
+      "total_tokens": 6199
+     },
+     "timestamp": "2026-10-02T15:23:05+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "上腔静脉与升主动脉的相对位置在教学提示中描述有误：解剖学上，上腔静脉应位于升主动脉的右后方，升主动脉位于上腔静脉的左前方。但在输出中，上腔静脉的教学提示称其位于“升主动脉右前方”，升主动脉的教学提示称其位于“上腔静脉左后方”。这不仅违背了解剖学常识，也与空间备注中基于坐标得出的正确结论（升主动脉x=208大于上腔静脉x=206，即升主动脉更靠前）相矛盾。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 62,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2585,
+      "completion_tokens": 339,
+      "total_tokens": 6744
+     },
+     "timestamp": "2026-10-02T15:23:39+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "空间方位描述存在严重自相矛盾：摘要中定义“x值越大越靠前（胸骨位于图右），y值越大越靠患者右侧（图像下方）”，据此左肺上叶（x=204.6, y=129.0）应位于图像右上方，但正文却错误描述为“居图像左上方”。",
+      "解剖学常识错误（肺动脉位置）：空间描述和教学要点中称肺动脉位于“主动脉弓前外侧”及“主动脉弓前方”。实际上肺动脉干及分支位于主动脉弓下方，不可能在主动脉弓前方。",
+      "解剖学常识错误（左头臂静脉毗邻）：教学要点称“左头臂静脉横跨主动脉弓前方”，实际上左头臂静脉横跨的是主动脉弓上分支（头臂干、左颈总动脉等）的前方，位于主动脉弓的上方，而非前方。",
+      "结构定性与层面特征不符：同一层面同时识别出“主动脉（弓部）”和“升主动脉”且坐标分离（升主动脉在右前），这通常是主动脉弓下方的层面（显示升主动脉与降主动脉），将靠后的主动脉直接称为“主动脉弓部”不够准确，应为降主动脉。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 57,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3137,
+      "completion_tokens": 36,
+      "total_tokens": 5311
+     },
+     "timestamp": "2026-10-02T15:24:00+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 34,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2907,
+      "completion_tokens": 152,
+      "total_tokens": 6716
+     },
+     "timestamp": "2026-10-02T15:24:31+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "右心室(ventricle_right)的空间描述中，'与右心房(216, 192)后下方、左心房(185, 165)相距较远；与右心房及心脏判定直接接触' 存在明显的语病和逻辑矛盾。前半句似乎表达与右心房相距较远，后半句又准确指出了与右心房直接接触，表述混乱，可能是生成时的文本截断或拼接错误。"
+     ]
+    }
+   }
+  }
+ ]
+}

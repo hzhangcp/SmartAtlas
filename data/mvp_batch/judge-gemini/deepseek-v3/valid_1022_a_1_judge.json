@@ -1,0 +1,124 @@
+{
+ "case": "valid_1022_a_1",
+ "slices": [
+  {
+   "slice": 219,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1388,
+      "completion_tokens": 265,
+      "total_tokens": 3785
+     },
+     "timestamp": "2026-10-02T15:39:20+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 4,
+     "issues": [
+      "空间方位描述（如“左上方”、“右下方”）直接基于二维像素坐标系生成，未转换为标准的解剖学方位（前/后、左/右），导致描述与解剖常识严重不符（例如：气管应在食管前方，脊髓应在椎体后方，而非简单的右下方或左下方）。",
+      "左右侧颈总动脉的坐标与命名存在左右颠倒的错误。在标准轴位CT中，图像左侧为患者右侧（y值较小），图像右侧为患者左侧（y值较大）。数据中左颈总动脉y=177.0，右颈总动脉y=221.8，说明左颈总动脉被定位在了图像左侧（患者右侧），与实际解剖左右相反。",
+      "空间描述中“右颈总动脉位置较左颈总动脉偏后下（图像中）”等表述不规范，未采用标准的医学解剖术语（如腹侧/背侧）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 211,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2289,
+      "completion_tokens": 36,
+      "total_tokens": 6024
+     },
+     "timestamp": "2026-10-02T15:39:49+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 183,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3516,
+      "completion_tokens": 281,
+      "total_tokens": 6066
+     },
+     "timestamp": "2026-10-02T15:40:12+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "坐标轴方向解析系统性错误：根据左右肺上叶的y坐标（左145.4，右257.5）可知，y轴代表左右方向（y越小越偏左），但文本多次将y轴差异错误解读为“头侧”或“上方”（如气管、食管、肺动脉、左头臂静脉的 spatial_note 描述）。",
+      "严重违背解剖常识：胸骨与椎骨分别位于胸廓前后界，物理距离极远。虽然输入事实中包含了二者的毗邻关系（可能是算法包围盒重叠导致的误差），但文本直接生硬地描述两者“表面距离 0 体素”、“直接相邻”，缺乏基本的解剖学常识与纠错能力。",
+      "肺动脉位置描述矛盾：spatial_note 中称肺动脉位于气管“头侧/前方一侧（y更大）”，既混淆了y轴方向，又与 teaching_note 中“肺动脉主干位于气管/主支气管的前方偏左”的正确解剖知识自相矛盾。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 155,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3390,
+      "completion_tokens": 155,
+      "total_tokens": 7541
+     },
+     "timestamp": "2026-10-02T15:40:47+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "支气管（bronchi）的空间描述中称其“位于气管前外侧”，解剖学上主支气管由气管分叉后向外、向下及略向后方延伸，通常不会位于气管的正前方。此表述虽忠于给定的中心点坐标（支气管X=214.4大于气管X=207.2，即更靠腹侧），但直接描述为“前外侧”存在轻微的解剖学常识瑕疵。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 109,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3049,
+      "completion_tokens": 252,
+      "total_tokens": 6907
+     },
+     "timestamp": "2026-10-02T15:41:19+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "严重的空间定位幻觉与解剖常识错误：在无定位事实输入的情况下，模型虚构了所有结构的中心像素坐标，且坐标值完全违背解剖常识。例如，脊髓和椎体横坐标在126左右，严重偏离中线；左肺下叶横坐标179偏图像左侧（即患者右侧）；右肺中叶横坐标275偏图像右侧（即患者左侧）。",
+      "图像前后（上下）方位描述与解剖矛盾：例如右肺上叶被描述为“偏下”（图像后方），左肺下叶被描述为“偏上”（图像前方），与实际解剖（上叶偏前、下叶偏后）相悖。",
+      "尽管教学要点（teaching_note）内容本身准确且有临床价值，但 spatial_note 中的大量错误坐标和方位描述会导致严重的误导，使得整体解剖学准确性极低。"
+     ]
+    }
+   }
+  }
+ ]
+}

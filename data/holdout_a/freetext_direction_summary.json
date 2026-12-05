@@ -1,0 +1,104 @@
+{
+  "experiment": "Independent-holdout free-text direction audit on displayed TS slices",
+  "no_api_calls": true,
+  "no_gpu": true,
+  "definition": "Conservative explicit-direction parser with inversion handling and noun-modifier exclusion; left/right/anterior/posterior/medial/lateral verified against displayed TS centroids; +/-5 px ambiguous; superior/inferior not assessed from one axial slice.",
+  "interpretation": "Rule-detectable text/TS inconsistencies, not complete free-text validation or expert anatomical correctness.",
+  "sanity_check": {
+    "left_lung_left_of_right_lung": {
+      "pass": 238,
+      "n": 238
+    },
+    "sternum_anterior_to_spinal_cord": {
+      "pass": 318,
+      "n": 318
+    }
+  },
+  "arms": {
+    "volume": {
+      "claims": 3811,
+      "verdict_counts": {
+        "unverifiable": 1107,
+        "true": 828,
+        "non_relational_modifier": 472,
+        "not_assessed_axial": 1122,
+        "ambiguous": 71,
+        "false": 189,
+        "mask_missing": 22
+      },
+      "verifiable": 1017,
+      "errors": 189,
+      "error_rate": 0.18584070796460178,
+      "error_rate_patient_cluster_ci95": [
+        0.15799675368395355,
+        0.212876645985497
+      ],
+      "by_field": {
+        "slice_summary": {
+          "unverifiable": 1,
+          "false": 1
+        },
+        "spatial_note": {
+          "unverifiable": 694,
+          "true": 552,
+          "not_assessed_axial": 852,
+          "non_relational_modifier": 208,
+          "ambiguous": 56,
+          "false": 145,
+          "mask_missing": 1
+        },
+        "teaching_note": {
+          "true": 276,
+          "non_relational_modifier": 264,
+          "unverifiable": 412,
+          "not_assessed_axial": 270,
+          "ambiguous": 15,
+          "false": 43,
+          "mask_missing": 21
+        }
+      }
+    },
+    "shared_reference": {
+      "claims": 3956,
+      "verdict_counts": {
+        "unverifiable": 1257,
+        "non_relational_modifier": 605,
+        "true": 870,
+        "ambiguous": 73,
+        "not_assessed_axial": 990,
+        "false": 134,
+        "mask_missing": 27
+      },
+      "verifiable": 1004,
+      "errors": 134,
+      "error_rate": 0.13346613545816732,
+      "error_rate_patient_cluster_ci95": [
+        0.11240743733138489,
+        0.15451068715682362
+      ],
+      "by_field": {
+        "slice_summary": {
+          "unverifiable": 3
+        },
+        "spatial_note": {
+          "unverifiable": 836,
+          "non_relational_modifier": 204,
+          "true": 523,
+          "ambiguous": 58,
+          "not_assessed_axial": 726,
+          "false": 102
+        },
+        "teaching_note": {
+          "non_relational_modifier": 401,
+          "not_assessed_axial": 264,
+          "unverifiable": 418,
+          "true": 347,
+          "false": 32,
+          "mask_missing": 27,
+          "ambiguous": 15
+        }
+      }
+    }
+  },
+  "claims_file": "data/holdout_a/freetext_direction_audit.jsonl"
+}

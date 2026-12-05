@@ -1,0 +1,130 @@
+{
+ "case": "valid_1019_a_1",
+ "slices": [
+  {
+   "slice": 116,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2091,
+      "completion_tokens": 300,
+      "total_tokens": 4716
+     },
+     "timestamp": "2026-10-02T15:35:16+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "层面定性与解剖常识严重冲突：描述为“矢状层面”，却声称同层显示左/右锁骨下动脉、双肺上叶、左颈总动脉等左右跨度极大的结构，这在单一标准矢状面上是不可能实现的。",
+      "脊髓与椎体的前后关系错误：根据摘要中“x 增大偏前”的坐标系定义，脊髓（x≈77）的坐标大于椎体（x≈76），意味着脊髓位于椎体前方，严重违背了脊髓位于椎体后方椎管内的解剖常识。",
+      "教学要点与毗邻描述不准确：右锁骨下动脉起自头臂干，通常不与主动脉弓直接紧邻，描述其“与弓部紧邻”且中心几乎完全重合（距离0体素）不符合真实解剖结构。",
+      "双侧结构对称性描述异常：左肺上叶中心（y≈180）与右肺上叶中心（y≈243）在头足方向（y轴）相差极大，不符合正常双肺上叶相对对称的解剖位置。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 103,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2831,
+      "completion_tokens": 293,
+      "total_tokens": 6000
+     },
+     "timestamp": "2026-10-02T15:35:44+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "层面定性严重错误：该层面同时显示了左右肺上叶、左右头臂静脉等双侧对称结构，显然是一个标准的横断面（轴位）CT，但slice_summary中却错误地将其描述为“近似矢状/旁矢状”层面。",
+      "坐标轴方位解析系统性错误：根据各结构的坐标数据，x轴代表前后方向（大=前，小=后），y轴代表左右方向（小=左，大=右）。但所有的spatial_note均将y轴错误地解析为上下方向（将y较小解释为“靠上”，y较大解释为“靠下”）。",
+      "具体空间方位描述违背解剖常识：受坐标轴解析错误的影响，导致大量相对方位描述错误。例如，将主动脉描述为位于食管“偏前上”（实为前左方），气管位于食管“前下方”（实为前右方），右肺上叶位于右头臂静脉“后下方”（实为右后方），左锁骨下动脉位于主动脉“前上方”（实为前左方）等，严重误导空间认知。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 96,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2168,
+      "completion_tokens": 36,
+      "total_tokens": 3626
+     },
+     "timestamp": "2026-10-02T15:35:57+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 90,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2403,
+      "completion_tokens": 356,
+      "total_tokens": 7596
+     },
+     "timestamp": "2026-10-02T15:36:41+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "方位描述存在严重常识错误：文本将左肺上叶和下叶描述为位于‘层面左上区’和‘层面左侧’，但在标准轴位CT图像中，左肺应位于图像右侧。",
+      "食管的图像方位描述与坐标事实矛盾：食管中心坐标(86, 203)相对于气管(96, 217)，X更小（靠后/图像下方）、Y更小（靠图像右侧），应位于气管的右下方，但文本错误描述为‘左上方’。",
+      "升主动脉的图像方位描述错误：文本称升主动脉是‘纵隔血管簇中最靠右（图像方位）的结构’，但根据坐标，主动脉(aorta, Y=206)比升主动脉(Y=219)的Y值更小，即更靠图像右侧。",
+      "解剖命名与逻辑不严谨：在同一层面将‘aorta’（主动脉）与‘ascending_aorta’（升主动脉）作为并列且相贴的独立结构描述，容易引起混淆（通常该层面应明确区分为升主动脉与降主动脉或主动脉弓）。",
+      "空间概念表述不当：在单一CT层面上描述左肺上叶为‘层面内位置最高的肺组织’不符合轴位图像（同一Z轴高度）的特征。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2798,
+      "completion_tokens": 233,
+      "total_tokens": 8197
+     },
+     "timestamp": "2026-10-02T15:37:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "在轴位CT层面的空间描述（spatial_note）中，错误地使用了'偏上/偏下'来描述平面内的相对位置，放射学规范中应使用'偏前/偏后'。",
+      "存在大量与解剖学常识严重相悖的方位描述。例如：描述左心室较左心房'偏右'（实为左前），右心室较右心房'偏右'（实为左前）。",
+      "肺叶的相对左右关系描述错误：描述左肺上叶较左肺下叶'偏右'（实为偏左），右肺上叶较右肺下叶'偏左'（实为偏右）。",
+      "空间方位生成的逻辑混乱，未能正确将像素坐标映射为真实的解剖学方位（前/后、左/右），会严重误导初学者。"
+     ]
+    }
+   }
+  }
+ ]
+}

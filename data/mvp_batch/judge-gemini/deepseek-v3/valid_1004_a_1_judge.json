@@ -1,0 +1,128 @@
+{
+ "case": "valid_1004_a_1",
+ "slices": [
+  {
+   "slice": 97,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1508,
+      "completion_tokens": 85,
+      "total_tokens": 4969
+     },
+     "timestamp": "2026-10-02T15:21:34+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 4,
+     "teaching_quality": 5,
+     "issues": [
+      "未包含颈内静脉（IJV）等颈部重要血管结构的描述。",
+      "未包含胸锁乳突肌、颈前带状肌等颈部重要肌肉软组织的描述。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 82,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2774,
+      "completion_tokens": 317,
+      "total_tokens": 5637
+     },
+     "timestamp": "2026-10-02T15:22:01+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "解剖常识错误：肺动脉的教学提示中称“肺动脉主干/左肺动脉...与右肺上叶相邻”，实际上与右肺上叶相邻的应为右肺动脉或其分支，左肺动脉及肺动脉主干在解剖上不与右肺上叶相邻。",
+      "影像模态术语错误：胸骨的教学提示中提到“骨髓信号随年龄变化”，CT影像应使用“密度”而非“信号”（后者为MRI术语）。",
+      "层面解剖逻辑矛盾：概述定位为“主动脉弓上分支层面”，但结构列表中同时出现了弓上分支（头臂干、左颈总、左锁骨下动脉）与肺动脉。在标准轴位CT中，肺动脉位于主动脉弓下方，两者通常不会在同一薄层面上同时出现。",
+      "图像方位描述不符合临床习惯：概述中“左侧为背侧、右侧为腹侧，上方为患者左侧、下方为患者右侧”表明图像显示系逆时针旋转了90度。虽然这可能与底层坐标系一致，但严重偏离临床标准轴位（上腹下背、左侧为患者右侧）的阅片习惯，容易误导初学者。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 74,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2108,
+      "completion_tokens": 213,
+      "total_tokens": 4111
+     },
+     "timestamp": "2026-10-02T15:22:21+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "方位描述存在严重的系统性错误，违背基本解剖常识。例如，左肺上叶被描述为'图像右上部'，左肺下叶为'左中部'，右肺上叶为'右下部'，右肺下叶为'左下部'，左右肺叶不可能如此交错分布于图像两侧。",
+      "脊髓和椎骨被描述为'位于图像左侧'，实际上它们应位于图像的后方正中（背侧中央）。",
+      "纵隔结构的方位描述混乱，如食管被描述为'位于纵隔左侧'，实际上食管通常位于气管正后方或稍偏左；主动脉、上腔静脉等结构的相对方位描述也因坐标系解析错误而显得不合理。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 66,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2985,
+      "completion_tokens": 172,
+      "total_tokens": 6114
+     },
+     "timestamp": "2026-10-02T15:22:49+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "aorta中心坐标(200,199)位于气管(175,206)前方，teaching_note中推测其为'降主动脉起始段'存在严重的解剖学常识错误，降主动脉应位于气管左后方。",
+      "bronchi中心坐标x=189大于气管x=175，即支气管位于气管前方。虽然描述忠实于坐标数据，但未对这一略显反常的解剖位置（通常主支气管向后外侧走行）进行教学提示或解释。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 48,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3254,
+      "completion_tokens": 170,
+      "total_tokens": 6549
+     },
+     "timestamp": "2026-10-02T15:23:15+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "解剖常识错误：右肺中叶与下叶之间仅由斜裂（主裂）分隔，水平裂（次裂）是分隔右肺上叶与中叶的解剖结构。摘要及右肺中叶的描述中称中叶与下叶“以斜裂和水平裂分开”不准确。",
+      "解剖分类瑕疵：在肺静脉的教学要点中，称其“与食管、降主动脉同处后纵隔”，实际上肺静脉（及左心房）属于中纵隔结构，不属于后纵隔。"
+     ]
+    }
+   }
+  }
+ ]
+}

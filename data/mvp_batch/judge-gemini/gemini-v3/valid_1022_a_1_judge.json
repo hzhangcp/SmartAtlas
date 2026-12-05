@@ -1,0 +1,126 @@
+{
+ "case": "valid_1022_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 109,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2760,
+      "completion_tokens": 186,
+      "total_tokens": 7168
+     },
+     "timestamp": "2026-09-21T23:37:36+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "空间描述中直接引用了具体的体素距离（如“约1.4体素”、“约2.0体素”），表述过于底层和技术化，不符合临床解剖图谱的常规阅读习惯，建议改为“极近”或“间隙清晰”等定性描述。",
+      "总结中提到“图像呈逆时针旋转90度”及各结构对应的“图像右上方”等描述，虽然使得空间方位在逻辑上自洽，但常规胸部CT均为标准轴位显示。若原图并非特殊旋转图像，则此方位描述属于模型对坐标系理解的幻觉，可能会严重误导初学者。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 155,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2397,
+      "completion_tokens": 203,
+      "total_tokens": 4506
+     },
+     "timestamp": "2026-09-21T23:36:55+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "对 `aorta` 的描述存在轻微矛盾：在教学提示中将其特指为“降主动脉”，但在空间描述中又称其“前方与升主动脉相邻，右侧紧邻上腔静脉”。在标准解剖中，降主动脉与升主动脉及上腔静脉并不直接相邻，此毗邻关系更符合主动脉弓的特征。",
+      "对 `heart` 的教学提示中提到“此层面主要显示心房或心室的上部结构”。结合该层面存在气管分叉（bronchi）和肺动脉等结构，属于纵隔较高层面，通常无法观察到心室结构，主要显示的是左心房顶部或大血管根部，表述略欠严谨。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 183,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2858,
+      "completion_tokens": 244,
+      "total_tokens": 8508
+     },
+     "timestamp": "2026-09-21T23:36:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "左、右肺下叶背段的空间方位描述存在解剖学常识错误。文本称其“位于脊柱左/右后方”，但解剖上肺组织位于脊柱（椎体）的侧方或前外侧，不可能位于脊柱后方。且根据坐标数据（椎骨X=157.8，肺下叶X>163，X轴正向为前），肺下叶实际位于椎骨前方。",
+      "头臂干的方位描述（“位于气管右前方”）虽符合解剖常识，但与实际坐标数据相矛盾。根据坐标（头臂干Y=198.1，气管Y=204.6，结合左右肺坐标可知Y轴正向为右），该数据中头臂干实际位于气管左侧。系统未能像处理胸骨-椎骨毗邻那样，指出此处可能存在的空间定位偏差。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 211,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1473,
+      "completion_tokens": 142,
+      "total_tokens": 3107
+     },
+     "timestamp": "2026-09-21T23:35:44+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "描述上腔静脉（实为右头臂静脉或颈内静脉）位于右颈总动脉'后方'存在解剖学方位错误，正常情况下该静脉应位于动脉的前外侧。",
+      "椎骨位于食管'右后方'的表述略显局限，椎骨实际上位于中线正后方，是因为食管在颈胸交界处略偏左，才导致相对位置呈现右后方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 219,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1346,
+      "completion_tokens": 186,
+      "total_tokens": 3625
+     },
+     "timestamp": "2026-09-21T23:35:27+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面总结中描述‘图像经顺时针旋转90度显示...’暴露了底层算法坐标系，与临床常规轴位阅片习惯（图像上方为前、下方为后、左侧为患者右侧）相悖，易对住院医师造成视觉和空间认知上的困惑。",
+      "脊髓的空间描述中称其与椎体‘表面距离0.0体素，实际接触’不符合解剖学常识。脊髓位于硬膜囊内，周围有脑脊液环绕，并不与椎体骨质直接接触，在CT图像上也通常能分辨出脊髓周围的低密度脑脊液间隙。"
+     ]
+    }
+   }
+  }
+ ]
+}

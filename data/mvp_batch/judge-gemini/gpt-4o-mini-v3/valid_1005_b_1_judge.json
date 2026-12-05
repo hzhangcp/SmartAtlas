@@ -1,0 +1,139 @@
+{
+ "case": "valid_1005_b_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 25,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1965,
+      "completion_tokens": 223,
+      "total_tokens": 3934
+     },
+     "timestamp": "2026-09-21T23:02:48+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "解剖学常识错误：食管通常位于降主动脉的前方或右前方，输出描述为位于主动脉的后方。",
+      "解剖学常识错误：脊髓位于椎管内（椎体后方），输出描述脊髓位于椎骨的前方且椎骨位于脊髓的后方，严重违背解剖常识。",
+      "遗漏几何事实：左心房的毗邻结构遗漏了左心室，右心房的毗邻结构遗漏了右心室（给定事实中已明确提供）。",
+      "教学适切性差：所有 teaching_note 均为笼统的废话（如心脏是循环系统的核心、左上肺叶是肺部解剖的重要组成部分），缺乏影像学特征和辨认要点，对住院医师无实际帮助。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 37,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1876,
+      "completion_tokens": 260,
+      "total_tokens": 3530
+     },
+     "timestamp": "2026-09-21T23:02:32+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "毗邻关系遗漏：给定事实中明确指出了主动脉与肺动脉（aorta, pulmonary_artery）、肺动脉与右心室（pulmonary_artery, ventricle_right）的毗邻关系，但在图谱输出的相应结构中被遗漏。",
+      "解剖学描述错误：升主动脉（ascending_aorta）本身是主动脉的一部分，描述其“位于主动脉的上方”不符合解剖常识（在轴位CT上通常位于降主动脉的前方）。",
+      "包含未确认事实：气管（trachea）及其与食管的毗邻关系未在给定的几何事实中出现，属于系统自行编造。",
+      "教学内容极度空泛：所有结构的教学要点（teaching_note）均采用了“...是...的重要组成部分/一部分，常用于评估...”的模板化表述，缺乏针对CT影像辨认的具体解剖标志或影像特征，对住院医师实际阅片帮助极小。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 40,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2021,
+      "completion_tokens": 263,
+      "total_tokens": 3511
+     },
+     "timestamp": "2026-09-21T23:02:15+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "肺叶密度描述存在严重解剖常识错误：肺组织含气，在CT上应为低密度，而输出中称左右上肺叶为'较高密度区域'。",
+      "气管的教学要点存在明显的逻辑错误，称'气管...通常位于气管的前方'。",
+      "食管的解剖位置描述错误：食管通常位于气管后方、降主动脉的右前方，而非'主动脉的后方'。",
+      "升主动脉的描述不准确：称其'位于主动脉的上方'，实际上升主动脉是主动脉的起始部分，不能简单说位于主动脉上方。",
+      "无中生有（幻觉）：输出了几何事实中未提供的结构及其毗邻关系（如trachea, esophagus）。",
+      "教学要点表述过于笼统且缺乏信息量：如心脏'呈现为不规则的形状'、主动脉'较大的管状结构'，对住院医师辨认结构毫无帮助。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 44,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1749,
+      "completion_tokens": 228,
+      "total_tokens": 3134
+     },
+     "timestamp": "2026-09-21T23:02:00+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管(trachea)的空间描述出现明显的自我指代错误：'位于气管的前方'，应为'位于食管的前方'。",
+      "胸骨(sternum)被描述为'位于右侧'，违背了解剖学常识，胸骨应位于前正中线。",
+      "脊椎(vertebrae)被描述为'位于脊髓的后方'不够准确，脊椎（椎管）包绕脊髓，椎体位于脊髓前方，椎弓和棘突位于后方。",
+      "所有结构的教学说明(teaching_note)均非常笼统（如'是重要组成部分'、'需注意其位置'、'需关注其病变'），缺乏针对CT影像特征、密度或具体解剖标志的辨认指导，对住院医师的实际帮助极小。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 50,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1172,
+      "completion_tokens": 288,
+      "total_tokens": 2571
+     },
+     "timestamp": "2026-09-21T23:01:46+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "严重的解剖学常识错误：同一横断面不可能同时显示甲状腺、颈总动脉（颈部结构）与心脏、右中肺叶（胸部中下部结构），层面空间跨度存在逻辑矛盾。",
+      "空间方位描述不准确：脊髓位于椎管内，被椎骨环绕，不能简单描述为'椎骨位于脊髓后方'（椎体在前方，附件在后方）。",
+      "空间方位描述不准确：锁骨下动脉通常位于肺尖内侧或上方，描述为'位于左上肺叶的左侧'不符合解剖常识。",
+      "教学提示毫无价值：所有 teaching_note 均为'通过其相对位置和形状特征来进行'的模板化废话，缺乏具体的影像学密度、形态特征或关键解剖标志，对住院医师无指导意义。",
+      "解剖逻辑存疑：气管与右中肺叶直接接触在真实解剖中极不合理（气管在隆突处已分支为主支气管），虽为给定几何事实，但提示底层数据或分割可能存在严重偏差。"
+     ]
+    }
+   }
+  }
+ ]
+}

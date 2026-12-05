@@ -1,0 +1,128 @@
+{
+ "case": "valid_1009_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 59,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2508,
+      "completion_tokens": 182,
+      "total_tokens": 4930
+     },
+     "timestamp": "2026-09-21T23:30:05+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "slice_summary中错误地声称‘图像呈顺时针90度旋转显示，脊柱位于左侧，胸骨位于右侧’，这违背了标准轴位CT的阅片常识（标准显示应为前方在上，脊柱在下），且与正文中各结构正确的方位描述（如右心室在最前方、左心房在后部）相矛盾，属于明显的常识性错误。",
+      "aorta的spatial_note中出现了‘表面距离约1.4体素’的表述，直接暴露了底层几何计算数据，不符合临床解剖图谱的自然语言表达习惯。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 78,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2130,
+      "completion_tokens": 276,
+      "total_tokens": 6290
+     },
+     "timestamp": "2026-09-21T23:29:42+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "图像旋转的几何描述存在逻辑矛盾：总结中称图像'顺时针旋转90度'，但给出的方位映射（左侧为背侧，右侧为腹侧，上方为左侧，下方为右侧）在几何上等同于转置（镜像翻转），而非单纯的顺时针旋转。",
+      "结构命名与解剖关系混淆：将'主动脉'与'升主动脉'并列，且描述'主动脉'位于脊柱左前方（符合降主动脉特征），但又称其右侧毗邻上腔静脉及升主动脉（符合主动脉弓特征）。在气管隆突水平，应明确区分为'降主动脉'，且降主动脉通常不与上腔静脉直接毗邻。",
+      "教学说明表述不准确：支气管的教学说明中描述左主支气管'倾斜'易引起误解。解剖学上左主支气管走向较水平，而右主支气管较陡直，因此异物不易进入左侧。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1698,
+      "completion_tokens": 213,
+      "total_tokens": 3212
+     },
+     "timestamp": "2026-09-21T23:29:06+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "当'aorta'与'ascending_aorta'作为独立结构同时出现时，'aorta'的具体指代（如主动脉弓或降主动脉）未在描述中明确界定。",
+      "'aorta'被描述为'位于纵隔左前部，右侧毗邻上腔静脉'空间关系略显生硬，因为上腔静脉通常位于升主动脉的右侧，若aorta指代主动脉弓，其与上腔静脉的毗邻关系表述不够精准。",
+      "'pulmonary_artery'被描述为'位于纵隔右侧偏后'，实际上主肺动脉干位于左侧，此处可能特指右肺动脉，但命名上未区分左右，可能会给初学者带来轻微混淆。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 91,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2148,
+      "completion_tokens": 176,
+      "total_tokens": 4052
+     },
+     "timestamp": "2026-09-21T23:28:51+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面总结中出现“注意图像呈顺时针旋转90度显示，左侧为背侧，右侧为腹侧”的表述，严重违背标准CT轴位图像的显示常规（标准应为上方为腹侧，下方为背侧，左侧为右，右侧为左），属于严重的常识性错误和模型幻觉。",
+      "主动脉（aorta）的空间描述“位于气管左后方”不够准确。在发出左颈总和左锁骨下动脉的层面，主动脉弓通常位于气管的左侧或左前方，随后向后走行。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 103,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1287,
+      "completion_tokens": 70,
+      "total_tokens": 2563
+     },
+     "timestamp": "2026-09-21T23:28:31+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 4,
+     "teaching_quality": 5,
+     "issues": [
+      "图谱中未包含颈内静脉（Internal jugular vein）这一颈部同层面的重要结构，略有遗漏。",
+      "甲状腺的描述中提及了峡部，但结构列表中未对其进行细化区分。"
+     ]
+    }
+   }
+  }
+ ]
+}

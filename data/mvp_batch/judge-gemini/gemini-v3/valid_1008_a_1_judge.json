@@ -1,0 +1,126 @@
+{
+ "case": "valid_1008_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 39,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2569,
+      "completion_tokens": 152,
+      "total_tokens": 5136
+     },
+     "timestamp": "2026-09-21T23:29:34+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "空间描述中频繁出现“距离0体素”、“距离1个体素”等底层算法术语，不符合临床影像学常规描述习惯，略显生硬。",
+      "部分整体与局部包含关系的表述略显机械，例如在描述心房和心室时使用“属于心脏结构的一部分（最近邻，距离0体素）”，以及描述心脏时称“内部最靠近右心房（距离0体素）”，建议直接自然地表述为“为心脏的组成部分”。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 61,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2058,
+      "completion_tokens": 128,
+      "total_tokens": 3501
+     },
+     "timestamp": "2026-09-21T23:29:11+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "肺动脉（pulmonary_artery）的空间描述'位于主动脉左前方'不够准确，肺动脉主干通常位于升主动脉的左侧偏后方。",
+      "主动脉（aorta）的空间描述'位于纵隔左前方'略显笼统，主动脉弓实际上从右前向左后跨越纵隔，升主动脉位于纵隔前部偏右。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2447,
+      "completion_tokens": 122,
+      "total_tokens": 4550
+     },
+     "timestamp": "2026-09-21T23:28:58+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "层面总结中将其命名为‘主动脉弓上层面（三大分支层面）’，但同时又指出展示了‘主动脉弓及其三大分支’以及‘升主动脉’，表述存在轻微自相矛盾。既然层面中出现了主动脉弓和升主动脉，该层面更准确地应描述为主动脉弓层面或其上缘移行部。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2046,
+      "completion_tokens": 183,
+      "total_tokens": 4030
+     },
+     "timestamp": "2026-09-21T23:28:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "slice_summary中无端声称‘该图像的显示方位与常规CT不同（图像上方为解剖背侧，下方为腹侧）’，输入中并无此几何事实，属于严重的幻觉（Hallucination）。",
+      "上腔静脉与右颈总动脉的左右毗邻关系描述错误。正常解剖中，上腔静脉（或右头臂静脉）应位于右颈总动脉的右侧（外侧），但输出中描述上腔静脉‘右侧紧邻右颈总动脉’、右颈总动脉‘左侧毗邻上腔静脉’，方位完全颠倒。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 87,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1763,
+      "completion_tokens": 222,
+      "total_tokens": 3589
+     },
+     "timestamp": "2026-09-21T23:28:18+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 4,
+     "issues": [
+      "几何事实中'升主动脉与甲状腺毗邻'且空间描述为'升主动脉位于最前方，后方紧邻甲状腺'严重违背解剖学常识。正常情况下升主动脉位于中纵隔，不可能在胸廓入口层面位于甲状腺前方。这极大概率是上游分割或命名错误，虽然教学笔记中提示了特异性识别，但仍易造成误导。",
+      "层面总结中提到'图像呈90度旋转显示'，标准CT图像应遵循统一的显示规范（上腹下背，左右交叉），旋转90度不符合临床阅片习惯，需检查图像预处理流程。",
+      "胸廓入口层面的重要血管颈内静脉未被提及（可能受限于输入数据未包含），略有遗漏。"
+     ]
+    }
+   }
+  }
+ ]
+}

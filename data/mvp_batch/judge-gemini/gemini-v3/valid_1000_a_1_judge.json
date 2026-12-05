@@ -1,0 +1,123 @@
+{
+ "case": "valid_1000_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 35,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2670,
+      "completion_tokens": 186,
+      "total_tokens": 5529
+     },
+     "timestamp": "2026-09-21T22:58:44+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "无中生有：输出中捏造了给定几何事实中完全不存在的结构 `aorta`（主动脉）。",
+      "常识错误：`slice_summary` 中无端捏造了“图像左侧为患者背侧，右侧为腹侧”的非常规方位描述，严重违背标准CT阅片常识，极易误导初学者。",
+      "表述不当：在主动脉、食管、脊髓等结构的空间描述中，出现了“1.4体素”、“1.0体素”等底层数据表述，不符合临床解剖图谱的自然语言习惯，缺乏实际教学意义。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 55,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2171,
+      "completion_tokens": 110,
+      "total_tokens": 4737
+     },
+     "timestamp": "2026-09-21T22:58:17+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "食管和脊髓的spatial_note中出现了“约1个体素”的表述。这是底层几何计算的伪影（直接暴露了算法参数），不符合影像解剖学的规范描述语言，应替换为“紧密贴合”或“脂肪间隙极小”等临床常用表述。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1838,
+      "completion_tokens": 223,
+      "total_tokens": 3407
+     },
+     "timestamp": "2026-09-21T22:57:53+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "slice_summary 中关于图像旋转（“注意图像呈逆时针旋转90度显示，左侧为背侧，右侧为腹侧，上方为患者左侧，下方为患者右侧”）的描述属于底层数据数组的特定存储排列方式，不符合标准临床放射学阅片习惯（标准轴位图象应为上方为腹侧，下方为背侧，左侧为患者右侧，右侧为患者左侧），在面向医生的解剖图谱中加入此描述会引起严重误导。",
+      "胸骨（sternum）与椎骨（vertebrae）在真实解剖中并不直接相邻。虽然空间注释中通过“可能包含肋骨环”来合理化几何引擎的输出，但这种妥协性描述在严格的解剖学教学中略显生硬。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2045,
+      "completion_tokens": 182,
+      "total_tokens": 4471
+     },
+     "timestamp": "2026-09-21T22:57:38+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "针对'aorta'与'subclavian_artery_right'毗邻的几何事实，生成器使用'主动脉（分支）'进行妥协解释，虽合理但解剖学命名略显不严谨（正常情况下应为头臂干，除非存在迷走右锁骨下动脉变异）。",
+      "同层面同时出现'superior_vena_cava'和'brachiocephalic_vein_right'标签，生成器在描述上腔静脉时提及'或其属支右头臂静脉'，导致与独立的右头臂静脉条目存在概念上的轻微重叠。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1364,
+      "completion_tokens": 36,
+      "total_tokens": 2519
+     },
+     "timestamp": "2026-09-21T22:57:14+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  }
+ ]
+}

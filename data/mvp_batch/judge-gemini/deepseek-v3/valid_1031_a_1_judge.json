@@ -1,0 +1,103 @@
+{
+ "case": "valid_1031_a_1",
+ "slices": [
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2417,
+      "completion_tokens": 236,
+      "total_tokens": 6493
+     },
+     "timestamp": "2026-10-02T15:47:43+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "右颈总动脉的教学笔记中称其“位置较左颈总动脉更靠前外”，但根据坐标数据（右颈总X=171.9，左颈总X=181.6，X越大越靠前），实际上左颈总动脉更靠前。该表述不仅与坐标事实矛盾，也与胸廓入口处左颈总动脉通常更靠前的解剖常识不符。",
+      "心脏的坐标(165,309)显示其位于极度偏右的位置（远在右肺上叶Y=204的右侧），这显然是严重的分割错误（可能是右侧胸壁或肩部结构被误认）。虽然教学笔记试图将其解释为“上纵隔大血管及部分容积效应”，但纵隔血管不可能出现在如此靠右的区域，该解释在解剖学上不合理。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2127,
+      "completion_tokens": 230,
+      "total_tokens": 5174
+     },
+     "timestamp": "2026-10-02T15:48:10+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "严重违背解剖学常识：描述中多次出现大血管位于气管后方的表述，如上腔静脉“位于气管右侧偏后”、左颈总动脉“位于气管左侧偏后”、右颈总动脉“位于气管右侧偏后”。正常解剖中，这些大血管均位于气管的前方或前外侧。此错误源于系统机械依赖异常的坐标数据（气管x坐标大于血管x坐标）而未结合解剖常识进行修正。",
+      "解剖层次存疑：在右颈总动脉和右锁骨下动脉（胸廓入口/颈根部层面）出现的同一高度，通常上腔静脉尚未形成（应为左右头臂静脉），尽管这是源数据标签的问题，但结合前述的前后方位错误，进一步降低了空间描述的准确性。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 77,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2733,
+      "completion_tokens": 259,
+      "total_tokens": 5703
+     },
+     "timestamp": "2026-10-02T15:48:37+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：Slice summary定性为“上纵隔/胸廓入口层面”（且存在颈总动脉、锁骨下动脉、头臂静脉等标志性血管），但同时却描述出现了“右肺中叶”和“右肺下叶”。在正常解剖中，肺中叶和下叶位于肺门及更低层面，绝不可能与胸廓入口层面的大血管在同一轴位层面出现。",
+      "空间描述与解剖事实冲突：将上纵隔层面右肺偏后的部分错误定性为“右肺下叶”，偏外的部分定性为“右肺中叶”，这实际上应均为右肺上叶（尖段或后段）的组成部分。",
+      "教学要点严重误导：在右肺中叶和下叶的teaching_note中，提示住院医师在该层面观察“水平裂”和“斜裂”，这在胸廓入口层面是完全不可能看到的，会严重误导初学者。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 37,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2260,
+      "completion_tokens": 293,
+      "total_tokens": 5777
+     },
+     "timestamp": "2026-10-02T15:49:09+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "毗邻关系遗漏：根据给定的几何事实，左心房与右心房相邻，但在右心房（atrium_right）的 `adjacent_to` 列表中遗漏了左心房（atrium_left）。",
+      "空间定位与解剖常识严重矛盾：右肺下叶（x≈104）被描述为位于“图像左下部”，与左肺下叶（x≈92）的坐标异常接近；而同属右侧的右肺中叶（x≈179）却位于“图像右下部”。两者在X轴上相距甚远，却又被描述为“直接接触，最近邻距离0体素”，存在明显的逻辑与解剖学错误。",
+      "图像左右方位规律混乱：心脏结构中，左心房/室的X坐标（130/152）小于右心房/室的X坐标（169/195），表明图像左侧对应人体左侧（非标准放射学体位）；但右肺下叶（x≈104）又出现在图像左侧，整体方位描述自相矛盾。"
+     ]
+    }
+   }
+  }
+ ]
+}

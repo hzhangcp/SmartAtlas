@@ -1,0 +1,122 @@
+{
+ "case": "valid_1018_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 60,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2591,
+      "completion_tokens": 202,
+      "total_tokens": 5213
+     },
+     "timestamp": "2026-09-22T17:04:38+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "slice_summary中无端捏造了“图像方向已顺时针旋转90度（图像左侧为背侧，右侧为腹侧，上方为患者左侧，下方为患者右侧）”的描述，严重违背标准CT阅片习惯（标准显示应为上方为腹侧，下方为背侧，图像左侧为患者右侧，图像右侧为患者左侧），且无任何输入事实依据，属于严重的幻觉。",
+      "左心房、左心室、右心室的空间描述中均出现了“作为心脏一部分与整体心脏结构最近”的表述。这是由于局部与整体的包含关系导致的同义反复，表述生硬且缺乏实际的解剖定位信息。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1911,
+      "completion_tokens": 179,
+      "total_tokens": 3523
+     },
+     "timestamp": "2026-09-21T23:33:28+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间描述中出现“约1.4体素”、“约5.0体素”等表述，直接暴露了底层数据单位，不符合临床解剖学描述习惯，应转换为实际物理距离或定性描述。",
+      "层面总结中定位为“主动脉弓下/肺动脉干水平”，但主动脉和升主动脉的描述中又称“向前与升主动脉相连（主动脉弓水平）”，存在轻微的自相矛盾。若升主动脉与降主动脉相连，应为主动脉弓层面；若为肺动脉干水平，升、降主动脉通常已分离。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 86,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1695,
+      "completion_tokens": 97,
+      "total_tokens": 3339
+     },
+     "timestamp": "2026-09-21T23:33:14+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "升主动脉（ascending_aorta）的空间描述中称其'位于纵隔前部偏左'存在解剖学常识错误，升主动脉应位于纵隔前部偏右或正中，偏左的通常为肺动脉干。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 89,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1971,
+      "completion_tokens": 154,
+      "total_tokens": 3370
+     },
+     "timestamp": "2026-09-21T23:32:58+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "主动脉(aorta)的教学说明中提到'主动脉弓在此层面跨越左主支气管上方'，但本层面存在气管(trachea)且有头臂干等结构，说明层面位于气管分叉上方，左主支气管尚未出现，存在明显的解剖学常识与层面定位矛盾。",
+      "层面总结中描述'头臂干位于气管左前方'不够准确，解剖上头臂干通常位于气管前方并向右侧走行。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 108,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1477,
+      "completion_tokens": 36,
+      "total_tokens": 2724
+     },
+     "timestamp": "2026-09-21T23:32:44+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  }
+ ]
+}

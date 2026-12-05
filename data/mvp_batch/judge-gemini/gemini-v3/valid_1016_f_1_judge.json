@@ -1,0 +1,129 @@
+{
+ "case": "valid_1016_f_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 39,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2349,
+      "completion_tokens": 120,
+      "total_tokens": 6517
+     },
+     "timestamp": "2026-09-21T23:33:43+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "右心房的spatial_note中，图像方位'右下方'依据图谱设定的坐标系（右侧为前，下方为右）应对应解剖上的'右前'，但括号内解剖描述为'心脏右侧偏后'，存在轻微的方位映射矛盾（若为右后，图像上应偏左下）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 60,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1539,
+      "completion_tokens": 183,
+      "total_tokens": 2960
+     },
+     "timestamp": "2026-09-21T23:33:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 4,
+     "issues": [
+      "左肺上叶的空间描述中称'最近邻为右肺上叶'，严重违背解剖学常识，两者之间隔着纵隔，不可能为最近邻。",
+      "层面总结中提到'双侧肺野可见上叶与下叶的分界（斜裂）'，但正文中左肺上叶与下叶并未毗邻，存在前后矛盾。",
+      "'aorta'与'ascending_aorta'同时出现且毗邻，虽然可能源于底层分割标签的定义，但在解剖学命名上易引起混淆，建议明确aorta的具体节段（如主动脉弓或降主动脉）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 65,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1379,
+      "completion_tokens": 216,
+      "total_tokens": 3430
+     },
+     "timestamp": "2026-09-21T23:32:50+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "升主动脉（ascending_aorta）空间定位错误：描述为位于'纵隔左前方'违背解剖常识，正常情况下升主动脉位于纵隔中线或偏右前方，肺动脉干才位于左前方。",
+      "层面定性与解剖特征存在矛盾：层面总结中称其为'主动脉弓下区域'，但在弓下层面升主动脉与降主动脉通常不直接毗邻；若两者如几何事实所述直接毗邻，该层面应更接近主动脉弓层面。",
+      "椎骨（vertebrae）的空间描述片面：'与后方的脊髓直接毗邻'仅描述了椎体与脊髓的前后关系，忽略了椎弓在脊髓后方及两侧包绕脊髓的整体解剖事实。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2131,
+      "completion_tokens": 203,
+      "total_tokens": 4101
+     },
+     "timestamp": "2026-09-21T23:32:29+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "层面总结（slice_summary）中臆造了“双侧肺野存在广泛的实变与磨玻璃密度影”等病理表现，在正常解剖图谱生成中属于严重的无中生有（幻觉）。",
+      "空间描述中多次直接使用“体素”（如1.4体素、6.3体素）作为距离单位，不符合临床影像学和解剖学的常规表述，应转换为实际物理距离（如毫米）或仅作定性描述。",
+      "对 aorta（结合毗邻关系此处应指主动脉弓）的空间描述“位于气管左后方”不准确，主动脉弓主要位于气管前方及左侧，降主动脉才位于左后方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1404,
+      "completion_tokens": 145,
+      "total_tokens": 2840
+     },
+     "timestamp": "2026-09-21T23:32:05+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 4,
+     "teaching_quality": 5,
+     "issues": [
+      "脊髓与椎骨'紧贴并包绕（表面距离0.0体素）'的描述在真实解剖中不够准确，两者之间存在硬膜囊、脑脊液及硬膜外间隙，此为分割掩膜简化导致的表述瑕疵。",
+      "层面结构中缺失了颈内静脉等重要静脉结构，颈内静脉是颈动脉鞘的重要组成部分，建议补充。",
+      "空间描述中直接使用'表面距离约X.X体素'略显生硬，建议在最终展示时转化为更自然的解剖学描述语言。"
+     ]
+    }
+   }
+  }
+ ]
+}

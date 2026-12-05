@@ -1,0 +1,126 @@
+{
+ "case": "valid_1019_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2236,
+      "completion_tokens": 173,
+      "total_tokens": 4339
+     },
+     "timestamp": "2026-09-21T23:34:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "解剖常识错误：右肺上叶（lung_upper_lobe_right）的空间描述“位于右肺下叶背侧”错误。在横断面上，右肺下叶（如背段）通常位于右肺上叶的背侧，而非相反。",
+      "严重误导性表述：层面总结（slice_summary）中无端捏造了“图像显示为非标准体位（背侧位于图像左侧，腹侧位于图像右侧）”的描述。这违背了标准CT的显示习惯，且无事实依据，会严重误导住院医师。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 90,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1974,
+      "completion_tokens": 279,
+      "total_tokens": 4145
+     },
+     "timestamp": "2026-09-21T23:34:15+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "解剖学常识错误：描述'心脏位于肺动脉后方'及'肺动脉位于心脏前方'不准确。实际上右心室位于胸腔最前方，肺动脉干位于左心房前方、右心室流出道的后上方。",
+      "结构概念混淆：对`aorta`的空间描述'位于升主动脉后方'符合降主动脉的解剖位置，但其教学要点却描述为'主动脉弓'，前后矛盾。",
+      "图像方向描述严重违背常规：层面总结中称'左侧为背侧，右侧为腹侧，上方为患者左侧，下方为患者右侧'，这完全违背了标准轴位CT的显示惯例（上方为腹侧，下方为背侧，左侧为患者右侧，右侧为患者左侧），极易误导住院医师。",
+      "层面结构存在空间矛盾：在单一标准横断面上，不可能同时出现主动脉弓（上纵隔）、气管分叉下方的主支气管以及心脏主体结构（中下纵隔）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 96,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1546,
+      "completion_tokens": 118,
+      "total_tokens": 3043
+     },
+     "timestamp": "2026-09-21T23:33:52+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面总结中对CT图像方位的描述（'上方为后、下方为前、左侧为左'）严重违背放射学标准惯例。标准轴位CT图像应为上方为前（Anterior）、下方为后（Posterior）、图像左侧为患者右侧（Right）、图像右侧为患者左侧（Left）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 103,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2147,
+      "completion_tokens": 103,
+      "total_tokens": 3756
+     },
+     "timestamp": "2026-09-21T23:33:36+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "层面总结中称该层面为'主动脉弓上层面'，但结构列表中同时包含了主动脉（aorta），说明此层面切到了主动脉弓的顶部。更准确的描述应为'主动脉弓顶部层面'或'主动脉弓发出三大分支层面'。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 116,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1802,
+      "completion_tokens": 250,
+      "total_tokens": 4002
+     },
+     "timestamp": "2026-09-21T23:33:20+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "空间描述中多次使用“x坐标”来论证前后方位关系（如“位于食管前方（中心x坐标124.7 vs 109.6）”）。在标准医学影像坐标系（如DICOM或NIfTI）中，X轴通常代表左右（LR）方向，Y轴代表前后（AP）方向。此处存在坐标轴名称的混淆，尽管最终得出的解剖前后关系是正确的。",
+      "主动脉（aorta）与右锁骨下动脉紧密毗邻在正常解剖中不成立（右锁骨下动脉通常起自头臂干）。虽然教学提示中机智地指出了可能是解剖变异（如迷走右锁骨下动脉）或分支起始部，但在常规CT图谱中，这更可能是上游AI模型的分割或命名错误（例如将头臂干误识别为主动脉），建议在备注中更明确地提示模型识别错误的可能。"
+     ]
+    }
+   }
+  }
+ ]
+}

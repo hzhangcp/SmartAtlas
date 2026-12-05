@@ -1,0 +1,128 @@
+{
+ "case": "valid_1019_c_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 41,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2086,
+      "completion_tokens": 124,
+      "total_tokens": 3469
+     },
+     "timestamp": "2026-09-21T23:34:59+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "slice_summary中提到'图像显示逆时针旋转90度，左侧为背侧，上方为左侧'，不符合标准临床医学影像的阅片习惯（标准横断面应为上方为前/腹侧，下方为后/背侧，左侧为右，右侧为左），此类表述易对住院医师造成空间定位上的误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 63,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2030,
+      "completion_tokens": 201,
+      "total_tokens": 3673
+     },
+     "timestamp": "2026-09-21T23:34:44+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间描述中多次出现'体素'作为距离单位（如'约2.8体素'、'约1.4体素'），这属于算法内部计算单位，不符合临床解剖学常规表述，应转换为实际物理距离（如毫米）或使用定性描述。",
+      "心脏的空间描述'后方与肺动脉直接毗邻'略显笼统，未准确反映右心室流出道与肺动脉干的延续及三维空间关系。",
+      "aorta与ascending_aorta同时出现时，aorta的指代（主动脉弓或降主动脉）不够明确，虽然描述了'向前与升主动脉相连'，但最好直接明确命名为主动脉弓。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 69,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1481,
+      "completion_tokens": 259,
+      "total_tokens": 3268
+     },
+     "timestamp": "2026-09-21T23:34:27+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "层面总结中臆造了'图像呈非标准方位显示，右侧为腹侧/前，左侧为背侧/后'等描述，严重违背临床CT阅片常识且无几何事实依据，会严重误导初学者。",
+      "空间描述中多次出现'相距约x.x体素'的表述（如气管与食管、主动脉弓与上腔静脉等），体素距离缺乏临床实际意义，不适合作为解剖图谱的教学内容。",
+      "教学笔记中提到'主动脉弓跨越左主支气管'，但在主动脉弓水平的横断面上通常尚未出现左主支气管（位于更下方的层面），解剖层次描述不准确。",
+      "在同一标准横断面上，通常难以同时观察到典型的主动脉弓和升主动脉并呈现'向后外侧与主动脉弓直接相邻'的关系，存在三维空间与二维断层解剖关系的混淆。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 75,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2286,
+      "completion_tokens": 116,
+      "total_tokens": 4762
+     },
+     "timestamp": "2026-09-21T23:34:06+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "总结部分提到的“‘三支血管’征”通常是胎儿超声心动图中的专有名词（指肺动脉、主动脉和上腔静脉），在成人胸部CT中描述主动脉弓上三大分支时较少使用该词，建议直接表述为“主动脉弓上三大分支”更为严谨。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 88,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1167,
+      "completion_tokens": 205,
+      "total_tokens": 2774
+     },
+     "timestamp": "2026-09-21T23:33:34+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 3,
+     "teaching_quality": 4,
+     "issues": [
+      "解剖学描述不够严谨：脊髓与椎骨在真实解剖中并不直接接触，其间存在硬膜外间隙、硬膜囊及脑脊液，即使在分割掩码上距离为0，教学描述中也应指出这一解剖常识。",
+      "方位描述略有偏差：颈总动脉通常位于气管及甲状腺的外侧（颈动脉鞘内），描述为'气管背外侧'不够准确。",
+      "结构遗漏明显：作为颈胸交界区/颈根部层面，完全遗漏了颈内静脉（或头臂静脉）这一极重要的血管结构，同时也未提及胸锁乳突肌、前斜角肌等关键的肌肉解剖标志。"
+     ]
+    }
+   }
+  }
+ ]
+}

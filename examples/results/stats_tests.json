@@ -1,0 +1,581 @@
+{
+ "meta": {
+  "date": "2026-09-16",
+  "n_bootstrap": 10000,
+  "seed": 42,
+  "script": "tools/stats_tests.py"
+ },
+ "A1_unconstrained_vs_constrained": {
+  "p1": 0.9964,
+  "p2": 0.657,
+  "diff": 0.3393,
+  "diff_ci95": [
+   0.3288,
+   0.3498
+  ],
+  "z": 89.318,
+  "p": 0.0,
+  "test": "two-proportion z-test (independent)",
+  "pairing": "不可配对：无约束臂无逐对缓存，且两臂声称对集合不同（非同一批对）",
+  "n_constrained": 22200,
+  "k_constrained": 22119,
+  "n_unconstrained": 7916,
+  "k_unconstrained": 5201,
+  "note": "无约束臂 k 由论文聚合 65.7%×7916 反推；逐对明细缓存不存在",
+  "source": "无约束: 论文 Table 2 / 肺癌gpt项目/SmartAtlas_论文1_MVP结果汇总.md; 约束: data/mvp_batch/gpt-4o-mini/*_B3.json adjacency_eval"
+ },
+ "A2_video_vs_volume": {
+  "p1": 0.8933,
+  "p2": 0.9023,
+  "diff": -0.009,
+  "diff_ci95": [
+   -0.0299,
+   0.0119
+  ],
+  "z": -0.85,
+  "p": 0.39510787840595074,
+  "diff_ci95_case_bootstrap": [
+   -0.0446,
+   0.0245
+  ],
+  "test": "two-proportion z-test (independent) + case-cluster bootstrap CI",
+  "pairing": "声称对不可一一对应（不同输入/选层/掩码）-> 独立样本为主；视频臂 20 例 ⊂ 容积臂 50 例，另做病例级配对敏感性",
+  "n_video_pairs": 1256,
+  "n_volume_pairs": 2323,
+  "source": "data/mvp_batch/gpt-4o-mini-{videomask,tsmask}/*_B3.json adjacency_eval_silver",
+  "sensitivity_paired_20cases": {
+   "mean_case_precision_video": 0.8904,
+   "mean_case_precision_volume": 0.9086,
+   "mean_diff": -0.0182,
+   "diff_ci95_paired_bootstrap": [
+    -0.0384,
+    0.0015
+   ],
+   "wilcoxon_p": 0.15364646911621094,
+   "note": "病例级精确率配对（同一患者两臂），Wilcoxon 符号秩 + 配对 bootstrap"
+  }
+ },
+ "A3_videomask_ts_vs_silver": {
+  "b": 112,
+  "c": 24,
+  "n_discordant": 136,
+  "p": 8.676026674232843e-15,
+  "group": "gpt-4o-mini-videomask",
+  "test": "McNemar exact (paired, same claimed pairs verified under two mask sets)",
+  "pairing": "天然配对：同一批 LLM 声称对分别在 TS 掩码与 RadGenome 银标准掩码上核验",
+  "n_aligned_pairs": 1256,
+  "n_agree": 1120,
+  "n_only_in_ts_eval": 0,
+  "n_only_in_silver_eval": 0,
+  "b_ts_pass_silver_fail": 112,
+  "c_silver_pass_ts_fail": 24,
+  "precision_ts": 0.9634,
+  "precision_silver": 0.8933,
+  "source": "data/mvp_batch/gpt-4o-mini-videomask/*_B3.json adjacency_eval_ts/_silver"
+ },
+ "A4_tsmask_ts_vs_silver": {
+  "b": 197,
+  "c": 6,
+  "n_discordant": 203,
+  "p": 1.4470795786170462e-50,
+  "group": "gpt-4o-mini-tsmask",
+  "test": "McNemar exact (paired, same claimed pairs verified under two mask sets)",
+  "pairing": "天然配对：同一批 LLM 声称对分别在 TS 掩码与 RadGenome 银标准掩码上核验",
+  "n_aligned_pairs": 2323,
+  "n_agree": 2120,
+  "n_only_in_ts_eval": 0,
+  "n_only_in_silver_eval": 0,
+  "b_ts_pass_silver_fail": 197,
+  "c_silver_pass_ts_fail": 6,
+  "precision_ts": 0.9845,
+  "precision_silver": 0.9023,
+  "source": "data/mvp_batch/gpt-4o-mini-tsmask/*_B3.json adjacency_eval_ts/_silver"
+ },
+ "B_drift": {
+  "p1": 0.933,
+  "p2": 0.887,
+  "diff": 0.046,
+  "diff_ci95": [
+   0.034,
+   0.058
+  ],
+  "z": 7.495,
+  "p": 6.611427361332735e-14,
+  "test_rate": "two-proportion z-test on drift rate (independent)",
+  "pairing": "不同病例集、逐点预测不共享 -> 独立样本",
+  "drift_rate_mini": 0.933,
+  "n_mini": 4344,
+  "drift_rate_4o": 0.887,
+  "n_4o": 4364,
+  "median_drift_mini": 28.0,
+  "median_drift_4o": 44.8,
+  "median_diff": -16.8,
+  "median_diff_ci95_bootstrap": [
+   -18.5,
+   -14.9
+  ],
+  "mannwhitney_U": 5835730.0,
+  "mannwhitney_p": 9.376918885509683e-87,
+  "note": "origin_top_left 口径（论文主口径）；漂移距离仅取未命中点，封顶 522 体素",
+  "source": "data/mvp_batch/gpt-4o-mini/*_B1.json, data/mvp_batch/gpt-4o/*_B1.json b1_eval"
+ },
+ "C_judge_v1_v2": {
+  "pairing": "v1 与 v2 的 (case,slice) 键完全相同（各 229 个层面）",
+  "paired": true,
+  "source": "data/mvp_batch/gpt-4o-mini/judge/, data/mvp_batch/gpt-4o-mini-v2/judge/",
+  "n_paired_slices": 229,
+  "accuracy": {
+   "pct_ge4_v1": 0.4498,
+   "pct_ge4_v2": 0.8253,
+   "mean_v1": 3.459,
+   "mean_v2": 4.0,
+   "mcnemar_b_v2improved": 102,
+   "mcnemar_c_v2worse": 16,
+   "mcnemar_p": 1.6554428099502255e-16,
+   "wilcoxon_p_raw_scores": 5.728340837002123e-19,
+   "mean_diff": 0.541,
+   "mean_diff_ci95_paired_bootstrap": [
+    0.441,
+    0.6376
+   ]
+  },
+  "completeness": {
+   "pct_ge4_v1": 0.4105,
+   "pct_ge4_v2": 0.8297,
+   "mean_v1": 3.419,
+   "mean_v2": 4.009,
+   "mcnemar_b_v2improved": 112,
+   "mcnemar_c_v2worse": 16,
+   "mcnemar_p": 6.379225013648829e-19,
+   "wilcoxon_p_raw_scores": 4.978909225677388e-21,
+   "mean_diff": 0.59,
+   "mean_diff_ci95_paired_bootstrap": [
+    0.4891,
+    0.6856
+   ]
+  },
+  "teaching_quality": {
+   "pct_ge4_v1": 0.9651,
+   "pct_ge4_v2": 1.0,
+   "mean_v1": 3.996,
+   "mean_v2": 4.231,
+   "mcnemar_b_v2improved": 8,
+   "mcnemar_c_v2worse": 0,
+   "mcnemar_p": 0.0078125,
+   "wilcoxon_p_raw_scores": 6.933479952741918e-08,
+   "mean_diff": 0.236,
+   "mean_diff_ci95_paired_bootstrap": [
+    0.1703,
+    0.3013
+   ]
+  }
+ },
+ "D_case_level_success": {
+  "external_ts_638": {
+   "n": 638,
+   "all_five_anchors": {
+    "k": 630,
+    "rate": 0.9875,
+    "wilson_ci95": [
+     0.9755,
+     0.9936
+    ]
+   },
+   "all_five_and_monotonic": {
+    "k": 624,
+    "rate": 0.9781,
+    "wilson_ci95": [
+     0.9635,
+     0.9869
+    ]
+   },
+   "per_anchor": {
+    "thoracic_inlet": {
+     "k": 638,
+     "rate": 1.0
+    },
+    "aortic_arch": {
+     "k": 638,
+     "rate": 1.0
+    },
+    "ap_window": {
+     "k": 630,
+     "rate": 0.9875
+    },
+    "carina": {
+     "k": 638,
+     "rate": 1.0
+    },
+    "hilum_heart": {
+     "k": 638,
+     "rate": 1.0
+    }
+   },
+   "source": "data/ts_external/per_case.csv"
+  },
+  "tsmask_50_endtoend": {
+   "n": 50,
+   "all_five_anchors": {
+    "k": 49,
+    "rate": 0.98,
+    "wilson_ci95": [
+     0.895,
+     0.9965
+    ]
+   },
+   "all_five_and_monotonic": {
+    "k": 48,
+    "rate": 0.96,
+    "wilson_ci95": [
+     0.8654,
+     0.989
+    ]
+   },
+   "per_anchor": {
+    "thoracic_inlet": 1.0,
+    "aortic_arch": 1.0,
+    "ap_window": 0.98,
+    "carina": 1.0,
+    "hilum_heart": 1.0
+   },
+   "source": "data/mvp_batch/gpt-4o-mini-tsmask/*_B3.json slices[].anchor（缓存的几何选层）"
+  },
+  "videomask_20_endtoend": {
+   "n": 20,
+   "all_five_anchors": {
+    "k": 19,
+    "rate": 0.95,
+    "wilson_ci95": [
+     0.7639,
+     0.9911
+    ]
+   },
+   "all_five_and_monotonic": {
+    "k": 19,
+    "rate": 0.95,
+    "wilson_ci95": [
+     0.7639,
+     0.9911
+    ]
+   },
+   "per_anchor": {
+    "thoracic_inlet": 0.95,
+    "aortic_arch": 1.0,
+    "ap_window": 0.95,
+    "carina": 0.95,
+    "hilum_heart": 1.0
+   },
+   "source": "data/mvp_batch/gpt-4o-mini-videomask/*_B3.json slices[].anchor（缓存的几何选层）"
+  },
+  "radgenome_300_main_batch": {
+   "available": false,
+   "reason": "300 例主批次运行于 v1 锚点定义（aorta_max/pulmonary_art_max/carina/rml_max/heart_max），并非经典五层面；缓存中没有该批次的经典五层面逐例几何输出，无法获得'五锚点全检出+单调'指标。v1 锚点检出率见 stratified 部分。"
+  }
+ },
+ "E_stratified_by_anchor": {
+  "tsmask_50_silver": {
+   "aortic_arch": {
+    "n": 358,
+    "k": 327,
+    "precision": 0.9134,
+    "wilson_ci95": [
+     0.8797,
+     0.9383
+    ]
+   },
+   "ap_window": {
+    "n": 585,
+    "k": 538,
+    "precision": 0.9197,
+    "wilson_ci95": [
+     0.8948,
+     0.939
+    ]
+   },
+   "carina": {
+    "n": 723,
+    "k": 655,
+    "precision": 0.9059,
+    "wilson_ci95": [
+     0.8825,
+     0.9251
+    ]
+   },
+   "hilum_heart": {
+    "n": 577,
+    "k": 504,
+    "precision": 0.8735,
+    "wilson_ci95": [
+     0.8439,
+     0.8982
+    ]
+   },
+   "thoracic_inlet": {
+    "n": 80,
+    "k": 72,
+    "precision": 0.9,
+    "wilson_ci95": [
+     0.8149,
+     0.9485
+    ]
+   },
+   "_source": "data/mvp_batch/gpt-4o-mini-tsmask/*_B3.json adjacency_eval_silver，按 slices[].anchor 分组"
+  },
+  "tsmask_50_ts_masks_ref": {
+   "aortic_arch": {
+    "n": 358,
+    "k": 355,
+    "precision": 0.9916,
+    "wilson_ci95": [
+     0.9757,
+     0.9971
+    ]
+   },
+   "ap_window": {
+    "n": 585,
+    "k": 584,
+    "precision": 0.9983,
+    "wilson_ci95": [
+     0.9904,
+     0.9997
+    ]
+   },
+   "carina": {
+    "n": 723,
+    "k": 720,
+    "precision": 0.9959,
+    "wilson_ci95": [
+     0.9879,
+     0.9986
+    ]
+   },
+   "hilum_heart": {
+    "n": 577,
+    "k": 556,
+    "precision": 0.9636,
+    "wilson_ci95": [
+     0.945,
+     0.9761
+    ]
+   },
+   "thoracic_inlet": {
+    "n": 80,
+    "k": 72,
+    "precision": 0.9,
+    "wilson_ci95": [
+     0.8149,
+     0.9485
+    ]
+   },
+   "_source": "data/mvp_batch/gpt-4o-mini-tsmask/*_B3.json adjacency_eval_ts，按 slices[].anchor 分组"
+  },
+  "videomask_20_silver": {
+   "aortic_arch": {
+    "n": 258,
+    "k": 226,
+    "precision": 0.876,
+    "wilson_ci95": [
+     0.8301,
+     0.9108
+    ]
+   },
+   "ap_window": {
+    "n": 233,
+    "k": 222,
+    "precision": 0.9528,
+    "wilson_ci95": [
+     0.9175,
+     0.9734
+    ]
+   },
+   "carina": {
+    "n": 332,
+    "k": 298,
+    "precision": 0.8976,
+    "wilson_ci95": [
+     0.8603,
+     0.9258
+    ]
+   },
+   "hilum_heart": {
+    "n": 308,
+    "k": 273,
+    "precision": 0.8864,
+    "wilson_ci95": [
+     0.8461,
+     0.9171
+    ]
+   },
+   "thoracic_inlet": {
+    "n": 125,
+    "k": 103,
+    "precision": 0.824,
+    "wilson_ci95": [
+     0.7479,
+     0.8808
+    ]
+   },
+   "_source": "data/mvp_batch/gpt-4o-mini-videomask/*_B3.json adjacency_eval_silver，按 slices[].anchor 分组"
+  },
+  "main300_silver_v1_anchors": {
+   "aorta_max": {
+    "n": 3541,
+    "k": 3519,
+    "precision": 0.9938,
+    "wilson_ci95": [
+     0.9906,
+     0.9959
+    ]
+   },
+   "carina": {
+    "n": 5325,
+    "k": 5307,
+    "precision": 0.9966,
+    "wilson_ci95": [
+     0.9947,
+     0.9979
+    ]
+   },
+   "heart_max": {
+    "n": 4174,
+    "k": 4159,
+    "precision": 0.9964,
+    "wilson_ci95": [
+     0.9941,
+     0.9978
+    ]
+   },
+   "pulmonary_art_max": {
+    "n": 5932,
+    "k": 5915,
+    "precision": 0.9971,
+    "wilson_ci95": [
+     0.9954,
+     0.9982
+    ]
+   },
+   "rml_max": {
+    "n": 6500,
+    "k": 6475,
+    "precision": 0.9962,
+    "wilson_ci95": [
+     0.9943,
+     0.9974
+    ]
+   },
+   "_source": "data/mvp_batch/gpt-4o-mini/*_B3.json adjacency_eval，按 slices[].anchor 分组",
+   "_caveat": "主批次为 v1 锚点（aorta_max/pulmonary_art_max/carina/rml_max/heart_max），与经典五层面定义不同，不可直接对比"
+  }
+ },
+ "F_fallback": {
+  "recorded_in_cache": false,
+  "derivation": "fallback 由 SVC 掩码缺失/为空唯一触发（select_key_slices 代码路径），故以掩码存在性回推；逐例 method 标志未记录，若需直接记录需插桩重跑",
+  "external_638": {
+   "fallback_cases": 0,
+   "n": 638,
+   "note": "638 例入组条件即 SVC 掩码非零（coverage.csv），fallback 按构造不触发",
+   "source": "data/coverage.csv + tools/run_ts_external.py"
+  },
+  "geometry_out_full_ts": {
+   "n": 1228,
+   "no_svc_file": 0,
+   "source": "data/geometry_out/s*.json structures_found"
+  },
+  "tsmask_50": {
+   "n": 50,
+   "fallback_cases": 0,
+   "non_present_cases": [],
+   "source": "data/ts_infer/<case>/superior_vena_cava.nii.gz 存在性与非空检验"
+  },
+  "videomask_20": {
+   "n": 20,
+   "fallback_cases": 0,
+   "non_present_cases": [],
+   "source": "data/ts_video_recon/<case>/superior_vena_cava.nii.gz 存在性与非空检验"
+  },
+  "radgenome_silver_300": {
+   "n": 300,
+   "svc_file_missing": 0,
+   "note": "RadGenome 银标准掩码含 SVC（300/300 文件存在，抽查非空），且主批次使用 v1 锚点（aorta_max 即主动脉最大截面，为主定义而非回退），未经过 SVC->fallback 分支。",
+   "source": "data/RadGenome/dataset/valid_anatomy_mask/seg_*/"
+  },
+  "fallback_vs_nonfallback_comparison": "所有已跑经典五层面定义的缓存队列（638/50/20 例）中 fallback 触发数为 0，无法比较 fallback 例与非 fallback 例的五层面全检出率差异；若需该比较，需在没有 SVC 的队列上插桩重跑。"
+ },
+ "G_error_decomposition": {
+  "group": "gpt-4o-mini-tsmask（90.2% 臂，银标准核验）",
+  "n_pairs_total": 2323,
+  "n_fail": 227,
+  "fail_rate": 0.0977,
+  "name_resolution_asymmetric": {
+   "only_in_ts_eval": 0,
+   "only_in_silver_eval": 0,
+   "note": "声称对只在一套掩码核验中出现 = 结构名在另一掩码集中不存在（c 类）"
+  },
+  "categories": {
+   "b_boundary_le3vox": {
+    "n": 153,
+    "pct_of_failures": 0.674
+   },
+   "b_gap_gt3vox": {
+    "n": 21,
+    "pct_of_failures": 0.0925
+   },
+   "b_seg_dice_lt_0.5": {
+    "n": 4,
+    "pct_of_failures": 0.0176
+   },
+   "d_llm_overclaim": {
+    "n": 49,
+    "pct_of_failures": 0.2159
+   }
+  },
+  "llm_overclaim_beyond_engine_facts": {
+   "n": 49,
+   "fabricated_even_in_ts": 30,
+   "note": "不在该层 geometry_touching_pairs 清单内的声称 = LLM 违反约束；其中连 TS 3D 核验也不通过者记 fabricated_even_in_ts"
+  },
+  "taxonomy_note": "优先级：d_llm_overclaim > a_2d_not_3d > b_missing > b_seg(Dice<0.5) > b_boundary(间隙<=3体素) > b_gap_gt3。c_name=0；b_missing=0；a_2d_not_3d=0（引擎 2D 事实导出的声称在 TS 3D 中全部延续）。b_gap_gt3 共 21 对，其中 17 对 Dice 0.50-0.70（sternum/heart 等小结构中度分割不一致），4 对为 valid_1029_a_1 的左右肺上叶（Dice=0.849，TS 掩码纵隔侧桥接、银标准分离）。",
+  "source": "data/mvp_batch/gpt-4o-mini-tsmask/*_B3.json + RadGenome/ts_infer 掩码重算；明细 results/decomp_failures_detail.json"
+ },
+ "paired_b1_arms": {
+  "question": "Table 1 两臂病例是否重叠；若重叠，共享逐点记录的配对检验",
+  "case_overlap": {
+   "n_case_files_mini": 300,
+   "n_case_files_4o": 198,
+   "n_case_files_overlap": 198,
+   "n_cases_with_matched_points_mini": 299,
+   "n_cases_with_matched_points_4o": 197,
+   "n_overlap_with_matched_points": 197,
+   "verdict": "gpt-4o 臂全部病例 ⊂ gpt-4o-mini 臂（完全重叠，gpt-4o 臂是 mini 臂的子集）",
+   "note": "stats_tests.json 原 B_drift 按'不同病例集'独立样本处理，对重叠部分不成立；此处补配对检验（两臂各自的全部点仍见 B_drift）"
+  },
+  "matching": {
+   "key": "(case, slice_z, name, candidates)",
+   "n_points_mini": 4344,
+   "n_points_4o": 4358,
+   "n_paired_points": 2297,
+   "n_dup_keys_dropped_mini": 0,
+   "n_dup_keys_dropped_4o": 3,
+   "coverage_of_4o_points": 0.5271,
+   "coverage_note": "两臂 B1 点由各自 LLM 自由列出结构产生，结构清单/点名不同，仅同 (name, candidates) 键的点可配对；未配对的点为一臂独有输出，不存在对应的另一臂观测"
+  },
+  "mcnemar_in_mask": {
+   "test": "McNemar exact (paired, per-point)",
+   "in_mask_rate_mini": 0.0727,
+   "in_mask_rate_4o": 0.1476,
+   "b_mini_hit_only": 105,
+   "c_4o_hit_only": 277,
+   "n_discordant": 382,
+   "p": 5.341968122782445e-19
+  },
+  "wilcoxon_drift": {
+   "test": "Wilcoxon signed-rank on drift_voxels diff (4o - mini); 命中点 drift=0，未命中封顶 522 体素",
+   "median_drift_mini": 25.5,
+   "median_drift_4o": 31.1,
+   "mean_diff_4o_minus_mini": 13.502,
+   "statistic": 1012590.0,
+   "p": 4.46554575840822e-22
+  },
+  "source": "data/mvp_batch/gpt-4o-mini/*_B1.json 与 data/mvp_batch/gpt-4o/*_B1.json 的 b1_eval 逐点记录"
+ }
+}

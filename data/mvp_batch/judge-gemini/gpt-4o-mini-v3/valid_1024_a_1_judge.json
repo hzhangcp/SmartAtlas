@@ -1,0 +1,142 @@
+{
+ "case": "valid_1024_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2178,
+      "completion_tokens": 273,
+      "total_tokens": 3679
+     },
+     "timestamp": "2026-09-21T23:10:57+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "解剖常识严重错误：脊髓位于椎管内，被脊椎包绕，描述为'位于脊椎的前方'完全违背解剖学常识。",
+      "整体与部分关系逻辑错误：心房和心室是心脏的组成部分，将其描述为'位于心脏的左/右/下方，直接接触心脏'不符合解剖学逻辑。",
+      "语病与逻辑错误：左肺上叶的描述中称'位于左肺上叶的上方'，存在明显的自我指代语病。",
+      "遗漏给定几何事实：给定的几何事实中明确包含'atrium_left'与'ventricle_left'、'atrium_right'与'ventricle_right'的毗邻关系，但在图谱输出中完全遗漏了这些心腔间的毗邻描述。",
+      "教学表述生硬：使用'距离约为0体素'、'距离约为1.4体素'等底层图像处理术语，不符合临床影像解剖教学的规范表述。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 89,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1811,
+      "completion_tokens": 256,
+      "total_tokens": 3871
+     },
+     "timestamp": "2026-09-21T23:10:43+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管的空间描述出现“位于气管上方”的明显逻辑错误。",
+      "多处空间描述使用“距离约1个体素”、“1.4个体素”等底层算法数据表述，不符合临床影像解剖学常规描述，属于严重的不当表述。",
+      "升主动脉被描述为“位于主动脉上方，直接接触主动脉”，违背解剖学常识（升主动脉本身即是主动脉的一部分）。",
+      "上腔静脉（superior_vena_cava）的毗邻结构列表为空，遗漏了给定几何事实中与右上肺叶（lung_upper_lobe_right）的毗邻关系。",
+      "教学要点（teaching_note）表述高度模板化且笼统（如“X的识别可通过其与Y的直接接触来确认”），缺乏实际的影像解剖学辨认要点（如密度、形态、特定层面标志等），对住院医师的实际帮助非常有限。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 98,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1480,
+      "completion_tokens": 288,
+      "total_tokens": 2994
+     },
+     "timestamp": "2026-09-21T23:10:23+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "空间描述存在大量同义反复，如用“位于左肺上叶”来描述左肺上叶，用“位于主动脉”描述主动脉，表述生硬。",
+      "直接暴露了底层算法的原始数据（如“距离约0体素”、“距离约1.4体素”），这种表述在医学影像解剖图谱中极不专业且不可用。",
+      "捏造了给定几何事实中不存在的毗邻关系：输出中称右肺下叶与肺动脉相邻，但事实中并未提供。",
+      "遗漏了给定几何事实中的毗邻关系：在肺动脉的毗邻描述中，遗漏了事实中已给出的左肺下叶。",
+      "主动脉（aorta）与升主动脉（ascending_aorta）属于整体与部分的关系，描述为“升主动脉靠近主动脉”在解剖学逻辑上不恰当。",
+      "教学要点极其笼统且模板化（如“可通过其位置和与肺动脉的相对关系识别”），没有提供任何实质性的影像学辨认特征，对住院医师毫无帮助。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 107,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2153,
+      "completion_tokens": 268,
+      "total_tokens": 3685
+     },
+     "timestamp": "2026-09-21T23:10:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "严重的解剖命名错误：在右上肺叶和上腔静脉的描述中，将'brachiocephalic_vein_right'（右头臂静脉）错误地翻译和描述为'右侧头臂干'。",
+      "遗漏给定的几何事实：未在右上肺叶或肺动脉的描述中体现两者之间的毗邻关系。",
+      "教学适切性极差：空间描述中大量使用'距离约X体素'，直接暴露底层数据，对临床影像读片毫无意义。",
+      "语言表达生硬：空间描述中反复使用'位于左侧上肺叶'、'位于气管'、'位于主动脉'等句式，不符合中文医学描述习惯。",
+      "教学要点空泛：如'胸腺的识别可通过其在胸腔内的特定位置和形状来确认'、'气管的识别可通过其在胸腔中纵向走行的特征来确认'，缺乏具体的CT影像学特征（如密度、具体解剖标志）指导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 120,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1393,
+      "completion_tokens": 295,
+      "total_tokens": 2584
+     },
+     "timestamp": "2026-09-21T23:09:53+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "气管的空间描述存在语病：'位于气管的前方'，应为'位于食管的前方'。",
+      "脊髓与椎骨的空间关系描述严重错误：脊髓位于椎管内，被椎骨包绕，而非'位于椎骨的前方'；椎体实际上位于脊髓的前方。",
+      "升主动脉与甲状腺的毗邻关系违背解剖常识：正常情况下甲状腺位于颈部，升主动脉位于胸腔中纵隔，两者不相邻，升主动脉更不可能'位于甲状腺的后方'（可能是将头臂干或其他血管误认，或存在巨大的胸骨后甲状腺肿，但作为常规图谱描述不妥）。",
+      "锁骨下动脉与肺上叶的空间关系描述错误：锁骨下动脉通常位于胸膜顶（肺尖）的上方或前内侧，而不是'位于上肺叶的下方'。",
+      "教学要点表述过于笼统，缺乏实质性信息，例如多次重复'注意其与大血管的关系'、'注意其与肺的关系'，对住院医师辨认结构帮助有限。"
+     ]
+    }
+   }
+  }
+ ]
+}

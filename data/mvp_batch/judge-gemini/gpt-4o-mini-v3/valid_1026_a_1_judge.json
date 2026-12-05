@@ -1,0 +1,139 @@
+{
+ "case": "valid_1026_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 51,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1958,
+      "completion_tokens": 252,
+      "total_tokens": 3957
+     },
+     "timestamp": "2026-09-21T23:11:23+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "空间方位描述存在解剖学错误：主动脉（降主动脉）通常位于左下肺叶的内侧或后方，而非前方；脊椎整体包绕脊髓（椎体在前方，附件在后方），不能简单描述为“位于脊髓的后方”。",
+      "语言表述生硬且存在明显语病：多次出现“距离下叶接触”、“距离心脏接触”等机器模板生成的错误表述。",
+      "毗邻关系遗漏：输出的 adjacent_to 列表遗漏了给定几何事实中的部分关系，例如左心房与左心室、右心房与下腔静脉、右心房与右下肺叶的毗邻。",
+      "教学要点过于笼统且缺乏信息量：如“心脏是循环系统的核心”、“左上肺叶是左肺的主要部分”，全是缺乏实际指导意义的废话，未能提供有助于住院医师在CT上辨认结构的影像解剖标志。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 76,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1669,
+      "completion_tokens": 225,
+      "total_tokens": 2879
+     },
+     "timestamp": "2026-09-21T23:11:02+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "空间描述存在大量同义反复（如“位于气管”、“位于心脏”、“位于左肺上叶”），缺乏实际的方位和解剖关系信息。",
+      "教学提示高度模板化且空洞（如“X的识别可通过其与Y的相对位置”或“X与Y直接接触，易于识别”），对住院医师毫无实际指导价值。",
+      "支气管（bronchi）的空间描述逻辑混乱（“位于左肺上叶，靠近左肺上叶”），且教学提示“支气管通常位于肺的上方”存在严重的解剖学常识错误。",
+      "升主动脉（ascending_aorta）本身是主动脉（aorta）的一部分，将其描述为“靠近主动脉”虽然符合给定的几何事实，但表述生硬，未解释具体的解剖分段关系。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 89,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1567,
+      "completion_tokens": 360,
+      "total_tokens": 3042
+     },
+     "timestamp": "2026-09-21T23:10:50+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "脊髓的 spatial_note 描述为'位于脊椎的前方'是严重的解剖学常识错误，脊髓应位于椎管内，被脊椎（椎弓根和椎板）包绕。",
+      "头臂干和左颈总动脉的 spatial_note 描述为'位于左侧头臂干静脉的前方'是解剖学错误，正常情况下左头臂静脉横跨主动脉弓三大分支（包括头臂干和左颈总动脉）的前方。",
+      "空间方位描述存在自相矛盾：在 brachiocephalic_trunk 中称其位于左头臂静脉前方，而在 brachiocephalic_vein_left 中又称左头臂静脉位于头臂干前方。",
+      "气管的 spatial_note 存在明显语病：'位于气管的前方'，应为'位于食管的前方'。",
+      "胸骨的 spatial_note 存在明显语病：'位于胸骨的前方'。",
+      "静脉命名不规范：'头臂干静脉'通常应称为'头臂静脉'或'无名静脉'，'头臂干'一词专指动脉。",
+      "所有的 teaching_note 表述极其笼统（如'对于...至关重要'、'对于...非常重要'），缺乏具体的影像学辨认要点（如密度、形态、关键毗邻标志等），毫无实际教学价值。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 102,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1456,
+      "completion_tokens": 246,
+      "total_tokens": 2630
+     },
+     "timestamp": "2026-09-21T23:10:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管的空间描述存在明显语病和逻辑错误：'位于气管的前方'，应为'位于食管的前方'。",
+      "空间描述中大量保留了'接触距离为0体素'、'距离约1.4体素'等底层机器数据表达，未转化为符合人类阅读习惯的解剖学方位术语（如'紧邻'、'前外侧'等）。",
+      "脊椎的空间描述'位于脊髓的外侧'不够准确，脊椎（椎管）是环绕/包绕脊髓的骨性结构，不仅限于'外侧'。",
+      "教学提示（teaching_note）内容极度笼统，如'左上肺叶是肺的主要部分'、'左颈总动脉是重要的血管'等，缺乏针对CT影像的形态、密度或关键毗邻等实质性辨认要点，对住院医师的实际阅片帮助极小。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 108,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1203,
+      "completion_tokens": 238,
+      "total_tokens": 2522
+     },
+     "timestamp": "2026-09-21T23:10:18+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "严重解剖常识错误：描述'升主动脉位于甲状腺的上方且直接接触'完全违背解剖学常识，正常情况下升主动脉位于中纵隔，在甲状腺的下方较远处。即使存在胸骨后甲状腺，也是甲状腺位于主动脉上方。",
+      "文本逻辑错误：气管的spatial_note中描述'位于气管的前方'，存在明显的语病，应为'位于食管的前方'。",
+      "空间描述不准确：椎骨的spatial_note描述'位于脊髓的外侧'不够准确，椎骨实际上是自前方（椎体）及后外侧（椎弓）环绕包绕脊髓的。",
+      "教学要点过于笼统：大部分teaching_note（如'左侧颈总动脉的识别可通过其与甲状腺的相对位置'）缺乏具体的CT影像学特征（如密度、强化特征、具体方位等），属于无效的废话，对住院医师实际阅片帮助有限。"
+     ]
+    }
+   }
+  }
+ ]
+}

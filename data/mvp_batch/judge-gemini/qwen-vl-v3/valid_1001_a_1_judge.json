@@ -1,0 +1,139 @@
+{
+ "case": "valid_1001_a_1",
+ "slices": [
+  {
+   "slice": 97,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1837,
+      "completion_tokens": 327,
+      "total_tokens": 4535
+     },
+     "timestamp": "2026-10-02T15:51:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "空间方位描述违背放射学惯例且存在错误：将左肺上叶描述为“图像左上方”，右肺上叶描述为“图像右上方”；将位于中线的椎体描述为“图像左侧中线”。",
+      "气管与食管的毗邻关系描述矛盾且不准确：气管条目中称“紧邻食管左侧”又称“后方为食管”，实际上食管通常位于气管正后方或偏左后方，而非气管在食管左侧。",
+      "包含单层CT无法体现的跨层描述：颈总动脉描述中出现“上方约2 cm处走行”、“位置较左侧动脉更低”等三维空间特征，不符合单层图谱的设定。",
+      "严重的解剖学常识错误：右上肺叶教学提示称“此层面常因右主支气管走行而形态不规则”，但该层面（甲状腺/胸廓入口水平）远高于气管隆突，不可能出现右主支气管。",
+      "影像学常识错误：将脊髓描述为“高密度影”，脊髓实为软组织密度，仅在低密度脑脊液（水密度）衬托下相对可见，在CT上不应称为高密度影。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 91,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2513,
+      "completion_tokens": 279,
+      "total_tokens": 4671
+     },
+     "timestamp": "2026-10-02T15:51:29+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "严重解剖常识错误：右锁骨下动脉的描述中出现'位于右下肺内侧'，胸廓入口/上纵隔层面不可能出现下叶肺，且锁骨下动脉应位于肺尖（上叶）内侧。",
+      "严重解剖常识错误：左、右头臂静脉被描述为'位于左/右上肺外侧'，头臂静脉作为纵隔大血管，绝对应该位于肺的内侧而非外侧。",
+      "方位描述严重违背解剖常识：脊柱（vertebrae）被描述为'位于图像左后方'，正常脊柱应位于中线后方。",
+      "Slice summary中'左侧结构偏前，右侧结构偏后，符合正常解剖方位'表述荒谬，正常人体胸部结构大体左右对称，不存在这种所谓的正常解剖方位。",
+      "整体空间方位描述混乱：例如将左上肺描述为'左上方'，右上肺描述为'右下方'，完全不符合CT横断面的正常解剖分布。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2648,
+      "completion_tokens": 355,
+      "total_tokens": 4887
+     },
+     "timestamp": "2026-10-02T15:51:51+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管与食管的相对位置描述反转：正常解剖中食管位于气管的后方偏左，而输出中称气管“紧贴食管左侧”、食管“紧贴气管右侧”，属于严重的解剖常识错误。",
+      "主肺动脉（pulmonary_artery）位置严重错误：主肺动脉干应位于升主动脉的左侧或左后方，输出中却描述为“位于升主动脉右前方”及“左侧邻升主动脉”。",
+      "右肺下叶（lung_lower_lobe_right）毗邻错误：右肺下叶位于右侧胸腔，其内侧不可能邻接位于左侧后纵隔的降主动脉。",
+      "层面与结构描述存在逻辑矛盾：Summary称“位于主动脉弓水平”，但结构列表中将升主动脉与降主动脉分开描述且称两者“距离0体素”连续。若为主动脉弓层面，通常表现为单一的弓形结构；若能分别辨认升、降主动脉（弓下层面），两者应是分离的。",
+      "左头臂静脉（brachiocephalic_vein_left）描述不准确：左头臂静脉应向右下斜行跨越主动脉弓上方三大分支（头臂干、左颈总动脉、左锁骨下动脉）的前方，而非“主动脉弓前方”。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2821,
+      "completion_tokens": 324,
+      "total_tokens": 6483
+     },
+     "timestamp": "2026-10-02T15:52:23+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "支气管（bronchi）空间描述存在严重解剖常识错误：描述称“位置高于气管分叉，为左主支气管起始段”，实际上主支气管必然位于气管分叉下方。",
+      "主动脉（aorta/降主动脉）方位描述错误：描述称“位于肺动脉后方偏右”，实际上降主动脉位于脊柱左侧，应为偏左。",
+      "椎骨（vertebrae）方位描述错误：描述称“位于图像左侧后方”，正常标准轴位图像中椎骨应位于中线正后方。",
+      "心脏（heart）毗邻描述有误：描述称“前方为升主动脉”，实际上心脏（尤其是右心室）通常是胸腔最前方的结构，升主动脉应位于其上方或后上方。",
+      "脊髓（spinal_cord）影像术语使用不当：CT图像应使用“密度”进行描述，但文本中使用了MRI专属术语“脑脊液高信号”。",
+      "左肺下叶（lung_lower_lobe_left）毗邻描述不准确：描述称“远离纵隔结构；其内侧无直接毗邻大血管”，实际上左肺下叶内侧面通常与降主动脉紧密相邻。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 43,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2874,
+      "completion_tokens": 214,
+      "total_tokens": 4562
+     },
+     "timestamp": "2026-10-02T15:52:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "层面定位自相矛盾：slice_summary中称'位于主动脉弓水平稍下方'，但又描述'心脏四腔结构可见'。四腔心层面远低于主动脉弓水平，两者不可能在同一横断面出现。",
+      "心脏腔室空间方位描述严重违背解剖常识：正常解剖中，右心室是最靠前的结构，左心室位于左后方。但输出中（heart及各心室的spatial_note）将左心室描述为'左前部'，右心室描述为'右后部'。",
+      "右心室空间描述自相矛盾：ventricle_right的spatial_note中既称其'位于心脏右后部'，又称其'包绕左心室前缘'。"
+     ]
+    }
+   }
+  }
+ ]
+}

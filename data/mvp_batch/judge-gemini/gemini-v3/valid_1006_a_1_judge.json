@@ -1,0 +1,125 @@
+{
+ "case": "valid_1006_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 34,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2128,
+      "completion_tokens": 252,
+      "total_tokens": 4097
+     },
+     "timestamp": "2026-09-21T23:29:13+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "左肺上叶（lung_upper_lobe_left）的空间描述有误：描述其“位于左心室左后方”不符合解剖常识。在四腔心层面，左肺上叶（舌段）应位于左心室的左前方或外侧，而左肺下叶才位于后方。",
+      "层面总结（slice_summary）中包含了“图像显示方位已顺时针旋转90度，即左侧为背侧...”的非标准阅片视角描述。这属于底层图像处理的特殊状态，不应直接输出到解剖学图谱的总结中，严重违背标准放射学阅片习惯，易造成误导。",
+      "肺静脉（pulmonary_vein）受限于输入几何事实的缺失，被描述为“未与其他结构直接接触”，虽然符合给定事实，但违背了肺静脉汇入左心房的解剖学常识，表述过于机械。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 57,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2195,
+      "completion_tokens": 36,
+      "total_tokens": 3527
+     },
+     "timestamp": "2026-09-21T23:28:56+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 62,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1810,
+      "completion_tokens": 260,
+      "total_tokens": 4150
+     },
+     "timestamp": "2026-09-21T23:28:41+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "解剖学常识错误：右肺上叶的教学要点中称'右肺上叶支气管较短且直'，实际上较短、粗、直且易发生吸入性病变的是'右主支气管'。",
+      "命名不够精确：结构中同时出现了'aorta'和'ascending_aorta'，且描述'aorta前方毗邻升主动脉'，此处的'aorta'在解剖上应明确指代为'主动脉弓'（Aortic arch）或'降主动脉'（Descending aorta），直接使用笼统的'aorta'容易引起混淆。",
+      "方位描述不妥：层面总结中提到'图像显示呈顺时针旋转90度，左侧为后背，右侧为前胸'。标准医学影像应遵循统一的解剖方位展示（上方为前，下方为后），这种异常的坐标系描述会严重干扰住院医师的方位认知，不适合直接用于教学。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 66,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1848,
+      "completion_tokens": 170,
+      "total_tokens": 4280
+     },
+     "timestamp": "2026-09-21T23:28:17+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "气管和胸骨的空间描述中使用了“2.2体素”、“4.5体素”等底层算法单位，不符合医学影像解剖的规范表述，应改为实际物理距离（如毫米）或直接进行定性描述。",
+      "结构命名中同时出现了“主动脉”和“升主动脉”，结合毗邻关系，此处的“主动脉”应指代主动脉弓或降主动脉。但在命名和描述中未作明确区分（如直接命名为主动脉弓/降主动脉），略显含糊，易造成初学者混淆。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 77,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1530,
+      "completion_tokens": 130,
+      "total_tokens": 2745
+     },
+     "timestamp": "2026-09-21T23:27:52+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 3,
+     "teaching_quality": 3,
+     "issues": [
+      "心脏不应出现在颈胸交界区（胸廓入口）层面的结构列表中，且教学提示称'在此偏高层面可能仅显示心底部或大血管根部边缘'属于严重的解剖学常识错误，该层面距离心脏尚有较大距离。",
+      "遗漏了颈内静脉或头臂静脉等该区域重要的静脉血管结构，完整性存在明显不足。"
+     ]
+    }
+   }
+  }
+ ]
+}

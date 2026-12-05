@@ -1,0 +1,107 @@
+{
+  "experiment": "A conservative sensitivity counting unresolved/undecidable claims as failures",
+  "date": "2026-11-17",
+  "no_api_calls": true,
+  "rule": "all raw claims in denominator; true 2D/3D contacts in numerator",
+  "arms": {
+    "2d": {
+      "volume": {
+        "precision_all_claims_fail_if_unverifiable": 0.5673,
+        "case_cluster_ci95": [
+          0.5169,
+          0.6134
+        ]
+      },
+      "video": {
+        "precision_all_claims_fail_if_unverifiable": 0.5358,
+        "case_cluster_ci95": [
+          0.5011,
+          0.5677
+        ]
+      },
+      "e5": {
+        "precision_all_claims_fail_if_unverifiable": 0.194,
+        "case_cluster_ci95": [
+          0.1551,
+          0.2325
+        ]
+      },
+      "e6": {
+        "precision_all_claims_fail_if_unverifiable": 0.1394,
+        "case_cluster_ci95": [
+          0.0809,
+          0.2132
+        ]
+      }
+    },
+    "3d": {
+      "volume": {
+        "precision_all_claims_fail_if_unverifiable": 0.9079,
+        "case_cluster_ci95": [
+          0.8769,
+          0.9326
+        ]
+      },
+      "video": {
+        "precision_all_claims_fail_if_unverifiable": 0.8933,
+        "case_cluster_ci95": [
+          0.8621,
+          0.9198
+        ]
+      },
+      "e5": {
+        "precision_all_claims_fail_if_unverifiable": 0.5251,
+        "case_cluster_ci95": [
+          0.49,
+          0.5578
+        ]
+      },
+      "e6": {
+        "precision_all_claims_fail_if_unverifiable": 0.7115,
+        "case_cluster_ci95": [
+          0.6584,
+          0.7617
+        ]
+      }
+    }
+  },
+  "paired": {
+    "2d": {
+      "volume_minus_e5": {
+        "paired_diff_a_minus_b_pp": 37.33,
+        "diff_ci95_pp": [
+          32.41,
+          42.1
+        ]
+      },
+      "volume_minus_e6": {
+        "paired_diff_a_minus_b_pp": 42.79,
+        "diff_ci95_pp": [
+          34.12,
+          50.52
+        ]
+      }
+    },
+    "3d": {
+      "volume_minus_e5": {
+        "paired_diff_a_minus_b_pp": 38.28,
+        "diff_ci95_pp": [
+          34.19,
+          42.39
+        ]
+      },
+      "volume_minus_e6": {
+        "paired_diff_a_minus_b_pp": 19.63,
+        "diff_ci95_pp": [
+          13.12,
+          25.81
+        ]
+      }
+    }
+  },
+  "bootstrap": {
+    "unit": "case",
+    "n_boot": 10000,
+    "seed": 42
+  }
+}

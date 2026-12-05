@@ -1,0 +1,119 @@
+{
+ "case": "valid_100_a_1",
+ "slices": [
+  {
+   "slice": 101,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1745,
+      "completion_tokens": 36,
+      "total_tokens": 3996
+     },
+     "timestamp": "2026-10-02T15:26:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 96,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2094,
+      "completion_tokens": 243,
+      "total_tokens": 4700
+     },
+     "timestamp": "2026-10-02T15:26:58+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "解剖学常识冲突：描述中指出'右颈总动脉位于上腔静脉的前外侧偏右'。在真实解剖中，静脉系统（如头臂静脉、上腔静脉）通常位于动脉系统（如颈总动脉、头臂干）的前方。此处的坐标关系（右颈总动脉x=205.0，上腔静脉x=201.0）与正常解剖相悖，可能源于底层分割错误或标签误判。",
+      "解剖学常识冲突：在包含甲状腺的胸廓入口/上纵隔较高层面，上腔静脉通常尚未形成（其由左右头臂静脉在第一右侧胸肋关节后方汇合而成）。图谱中同时出现上腔静脉和右头臂静脉，且上腔静脉位置异常靠后，存在明显的标签定义或分割不合理。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2306,
+      "completion_tokens": 36,
+      "total_tokens": 5627
+     },
+     "timestamp": "2026-10-02T15:27:24+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 71,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2457,
+      "completion_tokens": 107,
+      "total_tokens": 5918
+     },
+     "timestamp": "2026-10-02T15:27:54+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "心脏与右心室、主动脉与升主动脉在解剖学上属于包含关系，受限于底层分割标签的独立性，空间描述中将其表述为‘接触/毗邻’关系略显生硬，但教学提示中已做了很好的弥补，不影响整体准确性。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 49,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2958,
+      "completion_tokens": 218,
+      "total_tokens": 4713
+     },
+     "timestamp": "2026-10-02T15:28:11+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：Slice summary中描述'脊柱/脊髓位于左侧，心脏及房室位于右侧'，在胸部轴位CT中脊柱应位于后方（背侧），心脏位于前方（腹侧）。",
+      "空间方位描述机械依赖图像坐标的数值比较，未转换为正确的解剖学方位（前后左右）。例如将左上叶描述为位于左下叶的'右上方'，右中叶位于右下叶的'右下方'，心腔之间的方位描述也完全混乱，不符合真实解剖毗邻。",
+      "尽管在方位描述前加了'在图像坐标中'的定语，但这种表述在影像解剖教学中毫无意义，且会严重误导住院医师对三维解剖结构的认知。"
+     ]
+    }
+   }
+  }
+ ]
+}

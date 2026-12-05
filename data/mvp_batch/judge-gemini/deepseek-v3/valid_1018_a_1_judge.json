@@ -1,0 +1,122 @@
+{
+ "case": "valid_1018_a_1",
+ "slices": [
+  {
+   "slice": 108,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1826,
+      "completion_tokens": 243,
+      "total_tokens": 3806
+     },
+     "timestamp": "2026-10-02T15:34:29+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "严重的解剖学常识错误：下腔静脉（inferior_vena_cava）不可能出现在下颈部/上纵隔层面。结合其位于右颈总动脉右后方的空间位置，该结构应为右颈内静脉或右头臂静脉，属于严重的命名与识别错误。",
+      "解剖学常识错误：升主动脉（ascending_aorta）通常位于中纵隔，正常情况下不会与颈部的甲状腺直接相邻。结合其位于气管右侧、右颈总动脉内侧的坐标关系，该结构极可能是头臂干（brachiocephalic trunk）被错误命名。",
+      "教学提示存在误导：针对下腔静脉和升主动脉的教学提示试图强行合理化错误的解剖定位（如提示“确认变异”或“胸骨后甲状腺”），这会给住院医师的认知带来严重误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 89,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2634,
+      "completion_tokens": 36,
+      "total_tokens": 4562
+     },
+     "timestamp": "2026-10-02T15:34:47+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 86,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2262,
+      "completion_tokens": 93,
+      "total_tokens": 4345
+     },
+     "timestamp": "2026-10-02T15:35:05+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "将与升主动脉相连的主动脉部分称为'主动脉（纵隔段/降部）'略显不准确，在解剖学上，同一层面内与升主动脉相连的结构应为主动脉弓。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2612,
+      "completion_tokens": 298,
+      "total_tokens": 5496
+     },
+     "timestamp": "2026-10-02T15:35:32+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "图像方位描述与坐标事实严重矛盾：Slice summary 称“图像右侧为患者前方、上方为患者左侧”，并在胸骨和椎体描述中称其位于“本图右缘”和“本图左缘”。但根据坐标（胸骨 y=217, x=178；椎体 y=130, x=181），y轴代表前后（下方为前），x轴代表左右（左侧为患者左侧），胸骨和椎体均在图像的水平居中位置，并非在左右边缘。",
+      "解剖学常识冲突：在主动脉弓与升主动脉相连的层面（上纵隔），通常不会同时出现“心脏”（heart）实体。此处可能是右室流出道或心包内大血管根部被分割模型标为心脏，图谱未作合理鉴别或解释，直接称其为心脏易引起解剖学概念混淆。",
+      "空间关系描述不准确：食管通常位于气管后方略偏左，描述为气管的“后内方”不妥，因为气管本身已居中线，无“内”可言。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 60,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3353,
+      "completion_tokens": 99,
+      "total_tokens": 5795
+     },
+     "timestamp": "2026-10-02T15:35:53+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "右心房的 spatial_note 中描述其位于右心室的'内后方'，解剖上右心房构成心脏的最右缘，位于右心室的右后方（相对右心室而言偏外侧及后方）更为准确。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "case": "valid_1017_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 25,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1953,
+      "completion_tokens": 306,
+      "total_tokens": 3908
+     },
+     "timestamp": "2026-09-21T23:08:11+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "主动脉与食管的相对位置描述严重错误：在包含心室和下腔静脉的下胸部层面，可见的应为降主动脉。降主动脉位于食管的左后方，而输出中称'主动脉通常位于食管的前方'、'食管通常位于主动脉的后方'，违背解剖常识。",
+      "主动脉与左下肺叶的空间关系描述错误：降主动脉应位于左下肺叶的内侧，而非'上方'。",
+      "食管与左下肺叶的空间关系描述错误：食管应位于左下肺叶的内侧，而非'后方'。",
+      "心腔的方位描述不够准确：右心室是心脏最靠前的心腔（紧贴胸骨），描述为'右下方'不够精确；左心房是最靠后的心腔，描述为'左侧'也略显笼统。",
+      "教学提示（teaching_note）大量使用同义反复（如'左心房的识别可通过其在心脏左侧的位置'），表述过于笼统，缺乏CT影像中真实的辨识要点（如形态、密度及关键的三维毗邻特征）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 38,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2009,
+      "completion_tokens": 284,
+      "total_tokens": 3809
+     },
+     "timestamp": "2026-09-21T23:07:50+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "严重的解剖学常识错误：在CT横断面影像中，上腔静脉、食管、脊髓等垂直走行的管状结构应呈圆形或椭圆形，而非描述中的“直线状”。",
+      "解剖定位错误：左右上肺叶主要位于气管分叉上方及前方，而非描述中的“通常在气管分叉下方”。",
+      "遗漏了多个系统给定的几何事实（毗邻关系）：例如未提及左下肺叶与主动脉相邻、肺动脉与升主动脉相邻、上腔静脉与升主动脉相邻等。",
+      "空间描述存在普遍的语病：所有结构的 spatial_note 均以“位于[结构名]”开头（如“位于左侧上肺叶”、“位于心脏”），表述极其生硬且不符合中文习惯。",
+      "教学要点和空间描述过于模板化且缺乏信息量：大量使用“与其他结构相对较远”等无意义表述，缺乏真实的三维解剖方位（如前、后、内、外）指导，对住院医师阅片无实际帮助。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 44,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2239,
+      "completion_tokens": 242,
+      "total_tokens": 3976
+     },
+     "timestamp": "2026-09-21T23:07:33+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "所有结构的 spatial_note 均存在严重的自指逻辑错误（如描述气管时称“位于气管的前方”，描述主动脉时称“位于主动脉的上方”），导致空间描述毫无意义。",
+      "解剖方位描述存在常识性错误，例如称左侧锁骨下动脉在左侧上肺叶下方（实际应在内侧/上方），称椎骨在脊髓后方（椎骨实际上包绕脊髓，椎体在前方）。",
+      "teaching_note 极其模板化和笼统（如“通过其与某结构的紧密接触来确认”），缺乏具体的影像学特征（如形态、密度、强化特点），对住院医师的实际教学价值极低。",
+      "空间距离使用“1个体素”、“5.8个体素”等算法单位进行描述，不符合临床医学和解剖学常规表述，在教学中毫无参考价值。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 50,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1540,
+      "completion_tokens": 321,
+      "total_tokens": 3036
+     },
+     "timestamp": "2026-09-21T23:07:15+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识冲突：上腔静脉通常由左右头臂静脉在第一右侧肋软骨后方汇合而成，而右颈总动脉和右锁骨下动脉由头臂干分出，位置较高。上腔静脉与右颈总动脉、右锁骨下动脉通常不会在同一层面直接接触（可能是上游结构识别错误，但描述照单全收）。",
+      "遗漏给定的几何事实：在右颈总动脉（common_carotid_right）的描述中，遗漏了与右锁骨下动脉（subclavian_artery_right）的毗邻关系。",
+      "空间描述语言生硬且存在语病：如'位于左侧肺上叶'、'位于气管'，应直接表述为'左侧肺上叶'、'气管'等。",
+      "教学要点极其笼统且无信息量：如'左侧头臂静脉的识别可通过其在胸部的解剖位置'，缺乏具体的方位（前、后、内、外）指导。",
+      "使用了'体素'作为距离单位（如'距离食管约1.0体素'），不符合临床影像解剖的教学习惯，对住院医师毫无意义。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 54,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1205,
+      "completion_tokens": 174,
+      "total_tokens": 2677
+     },
+     "timestamp": "2026-09-21T23:06:59+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "胸骨(sternum)与椎骨(vertebrae)被描述为距离0个体素直接接触，存在严重的解剖学常识错误，两者分别位于胸廓前后。",
+      "升主动脉(ascending_aorta)被描述为位于甲状腺(thyroid)上方且直接接触，严重违背解剖学常识，升主动脉位于胸腔，在甲状腺下方较远处。",
+      "气管(trachea)被描述为位于甲状腺下方，实际上甲状腺包绕气管前方及两侧。",
+      "输出了未在几何事实中提供的毗邻关系（如心脏与椎骨），且心脏与椎骨距离106体素不应视为毗邻。"
+     ]
+    }
+   }
+  }
+ ]
+}

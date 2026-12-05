@@ -1,0 +1,136 @@
+{
+ "case": "valid_1029_a_1",
+ "slices": [
+  {
+   "slice": 49,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1208,
+      "completion_tokens": 244,
+      "total_tokens": 2636
+     },
+     "timestamp": "2026-10-02T16:11:51+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：在脊髓和椎体的teaching_note中，称'脊髓与椎体直接接触是正常解剖，若出现间隙提示椎管占位'。实际上，脊髓位于硬膜囊内，周围有脑脊液（蛛网膜下腔）及硬膜外间隙缓冲，绝不会与椎体骨质直接接触。",
+      "空间方位描述不准确：脊髓和椎体被描述为'位于图像左侧中线'，正常解剖中脊柱和脊髓应位于中线正中偏后方。",
+      "解剖对称性描述存疑：正常情况下，在甲状腺水平双侧颈总动脉相对对称地位于甲状腺侧后方的颈动脉鞘内。描述中右颈总动脉'远离甲状腺'且'位置较左侧更低、更靠后'，不符合典型的正常解剖规律。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 40,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2497,
+      "completion_tokens": 290,
+      "total_tokens": 5048
+     },
+     "timestamp": "2026-10-02T16:12:14+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "解剖常识严重错误：右上肺叶（lung_upper_lobe_right）教学提示称“因心脏遮挡而显示不全”，但在主动脉弓/上纵隔层面不应显示心脏。",
+      "方位描述错误：右上肺叶空间描述称“位于右中下部...更低、更靠后”，实际上右肺上叶应位于前上部。",
+      "术语编造：主动脉（aorta）教学提示中生造了“双环征（主动脉弓+左头臂静脉环）”，无此标准影像学征象，极易误导住院医师。",
+      "毗邻关系错误：气管（trachea）空间描述称“前方为升主动脉”，实际上在主动脉弓层面，气管前方主要为主动脉弓或头臂干，升主动脉位于更低层面且偏右前。",
+      "形态描述不准确：胸骨（sternum）教学提示称“横断面呈‘Y’形或倒三角形”，实际上胸骨（柄或体）在轴位CT上多呈扁平或略呈梯形的板状结构。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 36,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2729,
+      "completion_tokens": 290,
+      "total_tokens": 5272
+     },
+     "timestamp": "2026-10-02T16:12:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "层面定位存在解剖常识错误与自相矛盾：Slice summary中称该层面‘位于主动脉弓水平’，但输出中同时包含了右肺中叶（lung_middle_lobe_right）。正常解剖中，右肺中叶位于更低的心脏水平，不可能与主动脉弓同处一个横断面。",
+      "气管（trachea）的空间描述‘紧邻食管左侧’错误，正常解剖中气管应位于食管的正前方或略偏右。",
+      "肺动脉（pulmonary_artery）的空间描述‘位于主动脉右前方’错误，且与其自身的教学提示（‘位于升主动脉左前方’）自相矛盾。肺动脉干应位于升主动脉的左前方。",
+      "升主动脉（ascending_aorta）的空间描述‘紧邻……肺动脉干左侧’错误，升主动脉应位于肺动脉干的右侧。",
+      "食管（esophagus）的空间描述‘位于主动脉后方偏左’错误，食管通常位于降主动脉的右前方或主动脉弓的右侧，而非左后方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2805,
+      "completion_tokens": 289,
+      "total_tokens": 5482
+     },
+     "timestamp": "2026-10-02T16:17:16+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "层面定位严重错误：概述中称该横断面“位于主动脉弓水平”，但结构中却包含了右心室、右肺中叶（偏下部结构）以及气管（隆突上结构），这些结构在单一正常CT横断面上不可能同时出现。",
+      "空间毗邻描述违背解剖常识：在heart的描述中称心脏“被升主动脉、主动脉弓、肺动脉干及右心室环绕”，右心室本身是心脏的一部分，且大血管发自心脏而非环绕心脏。",
+      "影像学基础术语错误：在spinal_cord的教学提示中，称“周围脑脊液呈环形高信号”，CT成像应使用“密度”（低密度），“高信号”为MRI术语。",
+      "强行解释毗邻导致解剖矛盾：aorta被描述为“降主动脉起始段”，却又同时与上腔静脉、升主动脉、心脏紧密接触，这在真实三维解剖中是不可能的（降主动脉位于后纵隔，而升主动脉和上腔静脉位于中前纵隔）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 23,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3002,
+      "completion_tokens": 288,
+      "total_tokens": 5461
+     },
+     "timestamp": "2026-10-02T16:17:38+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "解剖常识错误：右中叶教学提示中称“右中叶是唯一不与膈肌直接接触的肺叶”完全错误，实际上右中叶（前部）与膈肌直接接触，右上叶才不与膈肌接触。",
+      "病理征象张冠李戴：右下叶教学提示中将“典型‘S’形支气管影”作为正常解剖定位标志，实际上“反S征”（Golden S sign）是右上叶中心型肺癌伴肺不张的典型病理影像征象，并非右下叶的正常解剖标志。",
+      "方位描述矛盾：左心室空间描述中正确指出了“位于心脏左前部”，但随后又称“紧邻左心房后方”，实际上左心室位于左心房的前方（左前下），表述存在明显矛盾。",
+      "教学提示过于低级：左上叶教学提示中让住院医师通过“肺组织密度低、含气体”来与“软组织密度”的心肌区分，这属于极其基础的常识，对住院医师级别的受众缺乏实际教学价值。"
+     ]
+    }
+   }
+  }
+ ]
+}

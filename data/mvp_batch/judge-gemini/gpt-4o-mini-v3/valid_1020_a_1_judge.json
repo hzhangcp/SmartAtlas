@@ -1,0 +1,140 @@
+{
+ "case": "valid_1020_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 51,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2200,
+      "completion_tokens": 278,
+      "total_tokens": 3418
+     },
+     "timestamp": "2026-09-21T23:09:46+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "左肺上叶的教学提示称其在CT中'呈现为较高的密度区域'是严重的影像学常识错误，正常含气肺组织在CT上均为极低密度。",
+      "主动脉的空间描述'位于心脏上方'错误。在同时显示心室、心房和下腔静脉的偏下胸部层面，此处的主动脉必然是降主动脉，应位于心脏后方、脊柱的左前方。",
+      "椎骨的教学提示称其'通常位于脊髓外侧'表述不准确，椎骨（椎体和椎弓）是环绕并包绕脊髓的，而非仅仅在侧方。",
+      "下腔静脉的空间描述'位于心脏下方'不准确，在当前层面它正与右心房毗邻（汇入右心房），应位于心脏的右后方。",
+      "教学提示高度模板化且缺乏实际辨认价值，例如将心房和心室仅笼统描述为'心脏的上部/下部结构'，未提及室间隔、房间隔等关键解剖标志。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 74,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2080,
+      "completion_tokens": 226,
+      "total_tokens": 3367
+     },
+     "timestamp": "2026-09-21T23:09:32+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：气管的spatial_note中描述'前方邻近食管'，实际上食管位于气管的后方。这与食管的teaching_note（'在气管后方'）自相矛盾。",
+      "语言表达生硬且不符合中文习惯：大量使用'位于气管'、'位于心脏'、'位于主动脉'等表述，应改为'该结构为气管'或直接描述结构本身的位置。",
+      "教学要点（teaching_note）过于笼统，缺乏CT影像学特征（如CT值密度、具体解剖形态）：例如'椎骨...呈现出特定的形状'、'心脏...呈心形'、'气管...呈管状结构'，这些描述缺乏实质性信息，对住院医师实际阅片辨认帮助有限。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 80,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1564,
+      "completion_tokens": 308,
+      "total_tokens": 3156
+     },
+     "timestamp": "2026-09-21T23:09:19+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 1,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "空间描述存在严重的逻辑错误，所有结构的 spatial_note 均荒谬地表述为“位于[自身]的下方”（如“位于气管的下方”、“位于主动脉的下方”），属于严重的生成模板错误。",
+      "空间距离直接使用“0体素”、“1.4体素”等底层算法数据，未转化为临床医生可理解的解剖学描述（如“紧密贴合”、“相邻”），不符合医学表达习惯。",
+      "输出了未在几何事实中确认的结构及其毗邻关系，如胸腺（thymus）、气管（trachea），存在幻觉。",
+      "教学要点（teaching_note）极其笼统且缺乏信息量，如“呈现为下方的肺组织”、“呈现为大血管”，缺乏具体的影像学特征（如密度、形态、具体层面标志），对住院医师毫无实质性教学价值。",
+      "主动脉（aorta）与升主动脉（ascending_aorta）的命名和关系表述不清。在CT解剖中，若同时出现升主动脉，另一结构应明确标注为降主动脉（descending aorta）或主动脉弓（aortic arch），笼统使用 aorta 容易引起混淆。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 87,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2300,
+      "completion_tokens": 346,
+      "total_tokens": 4205
+     },
+     "timestamp": "2026-09-21T23:09:03+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "解剖常识严重错误：描述脊髓'位于椎骨的前方'，实际上脊髓位于椎骨的椎管内，被椎骨包绕。",
+      "解剖常识错误：描述上腔静脉'位于右侧头臂静脉的前方'，实际上上腔静脉由左右头臂静脉汇合而成，位于其下方。",
+      "解剖常识错误：描述左侧锁骨下动脉'位于左上肺叶的下方'，实际上它通常位于左肺尖的内侧或上方。",
+      "概念重叠与描述混乱：将'主动脉 (aorta)'与'升主动脉 (ascending_aorta)'作为两个独立结构并列，且描述'升主动脉位于主动脉的上方'，在解剖学上不严谨。",
+      "毗邻关系遗漏：未完全反映提供的几何事实。例如，左颈总动脉遗漏了与头臂干的毗邻；右头臂静脉遗漏了与右上肺叶、左头臂静脉的毗邻；升主动脉遗漏了与头臂干的毗邻。",
+      "教学提示毫无价值：所有的 teaching_note 均使用了'是...的重要组成部分，了解其位置对...至关重要'的废话模板，完全没有提供任何有助于住院医师在CT上辨认该结构的影像学特征或解剖标志。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 100,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1123,
+      "completion_tokens": 273,
+      "total_tokens": 2307
+     },
+     "timestamp": "2026-09-21T23:08:46+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖方位错误：右颈总动脉应位于甲状腺的右侧（外侧），而非左侧；右上肺叶应位于右锁骨下动脉的右侧（外侧），而非左侧。",
+      "解剖方位描述不准确：甲状腺通常位于颈总动脉的内侧，而非上方。",
+      "幻觉输出：图谱中生成了大量未在给定几何事实中确认的毗邻关系（如甲状腺与右颈总动脉、右锁骨下动脉与右上肺叶等）。",
+      "教学提示毫无价值：所有结构的 teaching_note 均套用“XX的识别可通过其与YY的相对位置来确认”的模板，缺乏对CT影像学特征（如密度、形态、强化等）的实质性描述。",
+      "重要结构遗漏：该层面同时出现甲状腺和肺上叶，提示为颈胸交界/胸廓入口层面，但遗漏了左锁骨下动脉、头臂静脉/颈内静脉等该区域的关键血管结构。"
+     ]
+    }
+   }
+  }
+ ]
+}

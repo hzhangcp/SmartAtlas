@@ -1,0 +1,139 @@
+{
+ "case": "valid_1016_e_1",
+ "slices": [
+  {
+   "slice": 85,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1495,
+      "completion_tokens": 268,
+      "total_tokens": 3030
+     },
+     "timestamp": "2026-10-02T16:01:46+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "严重的解剖学常识错误：左颈总动脉（common_carotid_left）的教学提示中称其发自头臂干（brachiocephalic trunk），实际上左颈总动脉通常直接发自主动脉弓。",
+      "解剖学常识错误：右肺上叶（lung_upper_lobe_right）的空间描述中提到由于“心脏偏移（cardiac offset）”导致其位置更靠后。在胸廓入口（T1-T2）层面，心脏尚未出现，此表述不合理。",
+      "空间描述自相矛盾：左肺上叶（lung_upper_lobe_left）在同一句中既被描述为位于左锁骨下动脉的“前外侧（anterolateral）”，又被描述为“内上方（superior and slightly medial）”。",
+      "轻微方位不准确：气管（trachea）被描述为“略偏向脊柱左侧”，但在该层面气管通常居中或略偏右，而食管偏左。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 69,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2539,
+      "completion_tokens": 303,
+      "total_tokens": 5298
+     },
+     "timestamp": "2026-10-02T16:02:10+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的影像方位认知错误：将左肺上叶描述为“位于图像左上象限”（即患者右前），右肺上叶描述为“右上象限”（即患者左前），完全违背了医学影像“左图右侧”的基本惯例。",
+      "毗邻关系错误：描述脊髓“前方为食管与主动脉”，实际上脊髓前方紧邻的是椎体（或硬膜囊前缘及后纵韧带）；描述左锁骨下动脉“上方为左颈总动脉”，实际上左颈总动脉位于其前方偏内侧，而非上方。",
+      "层面解剖常识错误：该层面（头臂静脉汇合、主动脉弓上缘）胸骨后方应为前纵隔脂肪及胸腺残余，不应出现“心包”（心包位于更低的层面）；升主动脉在此层面左侧不应是“肺动脉主干”（肺动脉主干位于更低层面）。",
+      "空间描述不准确：食管位于气管的正后方或稍偏左，描述其“前方为主动脉弓”不准确，主动脉弓主要位于气管和食管的左侧及左前方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 62,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1849,
+      "completion_tokens": 351,
+      "total_tokens": 6288
+     },
+     "timestamp": "2026-10-02T16:02:45+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "图像左右方位描述错误（严重）：在标准轴位CT图像中，左肺应位于图像右侧，右肺位于图像左侧。输出中将左肺上、下叶描述为“位于图像左上/下象限”，右肺上叶描述为“位于图像右下象限”，违背了放射学基本常识。",
+      "气管与食管的左右毗邻关系错误（严重）：气管的spatial_note称“紧邻食管左侧”，食管的spatial_note称“左侧为气管”。实际上气管通常位于食管的正前或右前方，食管位于气管的左后方。",
+      "解剖学常识错误（严重）：右肺上叶的teaching_note称“其后外侧为右肺中叶起始部”。在主动脉弓层面，右肺中叶尚未出现（中叶位于肺门及以下水平），该层面右肺后方应为右肺下叶（背段）或仍是上叶。",
+      "椎体位置描述不准确（轻微）：椎体（vertebrae）被描述为“位于图像左后方”，实际上脊柱应位于中线正后方。",
+      "生造解剖术语（轻微）：上腔静脉的teaching_note中提到的“纵隔三角”并非标准公认的解剖学名词，可能对初学者造成误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 55,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2429,
+      "completion_tokens": 347,
+      "total_tokens": 5513
+     },
+     "timestamp": "2026-10-02T16:03:12+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "层面定位自相矛盾：slice_summary中称“位于主动脉弓水平”，但同时描述了心脏、肺动脉主干、升主动脉等结构，这些结构通常在主肺动脉窗或更低的心室水平才能同时清晰显示。",
+      "肺动脉与升主动脉位置关系错误且自相矛盾：pulmonary_artery描述“左侧为升主动脉”，而ascending_aorta描述“左侧为肺动脉主干”，实际上肺动脉干应位于升主动脉的左侧。",
+      "心脏毗邻关系存在严重解剖常识错误：描述心脏“前方为升主动脉”、“右侧紧贴肺动脉主干”，实际上升主动脉起源于左心室，位于心脏上方/后方，不可能在心脏前方；肺动脉主干应在心脏（右心室流出道）的左上方。",
+      "空间坐标与方位描述混乱：例如左下肺叶坐标（108,89）与左上肺叶（191,91）在X轴（左右方向）上偏差极大，且右上肺叶坐标（164,220）显示其偏向左侧，与实际解剖位置严重相悖。",
+      "气管毗邻描述不准确：描述气管“右侧为升主动脉起始部”，实际上升主动脉起始部位置较低，通常不与气管直接相邻。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2668,
+      "completion_tokens": 358,
+      "total_tokens": 4967
+     },
+     "timestamp": "2026-10-02T16:03:33+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 3,
+     "issues": [
+      "层面定位自相矛盾：slice_summary中称该层面为'中上纵隔水平'，但同时指出显示'心脏四腔'，四腔心层面应属于下纵隔。",
+      "aorta（主动脉）描述存在严重解剖错误与矛盾：spatial_note描述其位于'左肺下叶内侧后方...后方邻脊柱'（符合降主动脉位置），但teaching_note却称其为'升主动脉...位于左心房前方'，两者相互矛盾且在四腔心层面通常显示的是降主动脉和主动脉根部/左室流出道。",
+      "vertebrae（椎体）方位描述严重错误：spatial_note称其'位于图像最左侧后方'，实际上椎体应位于图像中线（正中）后方。",
+      "esophagus（食管）毗邻描述违背解剖常识：spatial_note称其'右侧邻左心耳'，左心耳位于心脏左侧，不可能位于食管的右侧。",
+      "heart（心脏）表述不当：spatial_note称心脏'被四个心腔完全包裹'，实际上心脏是由这四个心腔构成的，而非被其包裹。",
+      "遗漏给定的几何事实：atrium_left的adjacent_to列表中遗漏了ventricle_left；atrium_right的adjacent_to列表中遗漏了ventricle_right。"
+     ]
+    }
+   }
+  }
+ ]
+}

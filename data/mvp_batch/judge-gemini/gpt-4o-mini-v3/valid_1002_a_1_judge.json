@@ -1,0 +1,140 @@
+{
+ "case": "valid_1002_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 61,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1665,
+      "completion_tokens": 284,
+      "total_tokens": 2937
+     },
+     "timestamp": "2026-09-21T23:02:36+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "严重解剖常识错误：脊髓位于椎管内，被椎骨（椎体和椎弓）包绕，描述为'位于椎骨的前方'是完全错误的。",
+      "严重影像常识错误：正常肺叶在CT上均呈现为含气的极低密度，输出中将左上肺叶描述为'较高密度'、右中肺叶描述为'中等密度'是荒谬的。",
+      "逻辑与概念错误：心脏是包含心房和心室的整体器官，将其空间位置描述为'位于左右心房之间'存在整体与部分的逻辑矛盾。",
+      "空间方位错误：在同时显示四个心腔的层面，主动脉（通常为降主动脉）应位于心脏（左心房）的后方，而非'心脏的上方'。",
+      "教学提示毫无信息量且同义反复：例如'左心室的识别要点是其位于心脏的下部，通常在影像中呈现为心脏的下部结构'，缺乏真正的影像解剖辨认要点（如室间隔、心肌厚度等特征）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1464,
+      "completion_tokens": 275,
+      "total_tokens": 2707
+     },
+     "timestamp": "2026-09-21T23:02:21+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "气管和上腔静脉的教学提示称其“位于肺叶上方”，存在严重的解剖常识错误，两者均位于纵隔内。",
+      "食管的空间描述称“位于气管下方”，而教学提示称“在气管后方”，前后矛盾且空间描述错误（应为后方）。",
+      "胸腺的空间描述称“位于胸腺上方”，存在明显的逻辑错误。",
+      "升主动脉的空间描述称“位于主动脉上方”，解剖关系描述不准确（升主动脉本身就是主动脉的一部分，横断面上通常与降主动脉前后对应，或显示为主动脉弓）。",
+      "空间描述中大量使用“约1体素”、“约2.8体素”等图像处理术语，不符合临床影像解剖学规范，对住院医师毫无教学意义。",
+      "教学提示过于机械和笼统（如“左上肺叶的识别可通过其与左下肺叶的直接接触来确认”），缺乏如叶间裂（斜裂）等关键影像学特征的描述。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 98,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1883,
+      "completion_tokens": 260,
+      "total_tokens": 3858
+     },
+     "timestamp": "2026-09-21T23:02:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "解剖学常识错误：主动脉的描述中出现了“左头臂干”，人体正常解剖中仅有（右）头臂干，无左头臂干。",
+      "解剖学常识错误：描述脊椎“位于脊髓的后方”不准确，脊髓位于椎管内，椎体在脊髓前方，附件在后方。",
+      "解剖学常识错误：描述升主动脉“位于主动脉的上方”错误，正常解剖中主动脉弓位于升主动脉的上方。",
+      "与给定事实矛盾：右上肺叶（lung_upper_lobe_right）的毗邻结构中包含了上腔静脉，但这并未在给定的几何事实中出现。",
+      "表述笼统无信息：所有的教学提示（teaching_note）均采用了“X的识别可通过其与Y的关系/位置来确认”的模板化表述，缺乏具体的影像学特征或解剖学标志，对住院医师毫无实际帮助。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 101,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2001,
+      "completion_tokens": 265,
+      "total_tokens": 3608
+     },
+     "timestamp": "2026-09-21T23:01:50+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "脊髓（spinal_cord）方位描述严重错误，称其'位于椎骨的前方'，实际上脊髓位于椎管内，在椎体的后方。",
+      "遗漏了给定的几何事实：左颈总动脉（common_carotid_left）遗漏了与升主动脉（ascending_aorta）的毗邻；右头臂静脉（brachiocephalic_vein_right）遗漏了与上腔静脉（superior_vena_cava）的毗邻；升主动脉遗漏了与头臂干和左颈总动脉的毗邻。",
+      "升主动脉（ascending_aorta）方位描述为'位于主动脉的上方'不符合解剖常识，升主动脉通常位于主动脉弓的前下方。",
+      "教学提示（teaching_note）高度模板化且表述笼统，全部为'XX的识别可通过其与YY的直接接触来确认'，缺乏具体的形态、密度或影像学特征描述，无实际教学价值。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 114,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1464,
+      "completion_tokens": 181,
+      "total_tokens": 3079
+     },
+     "timestamp": "2026-09-21T23:01:36+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "空间描述存在严重的逻辑错误（主语混淆），如气管'位于气管的前方'，主动脉'位于主动脉的右侧'，甲状腺'位于甲状腺的前方'。",
+      "存在解剖学常识严重错误：描述升主动脉与甲状腺直接接触（违背基本解剖常识，极可能是上游分割错误）。",
+      "存在无中生有的毗邻关系：输出中右上肺叶的 adjacent_to 包含 aorta，但给定的几何事实中并无此毗邻对。",
+      "教学提示过于笼统，缺乏CT影像学特征（如密度、具体毗邻），如'通过其位置和形状'，对住院医师无实际指导意义。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "case": "valid_1023_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 50,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2101,
+      "completion_tokens": 203,
+      "total_tokens": 3912
+     },
+     "timestamp": "2026-09-21T23:37:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "slice_summary中描述'左侧在左，右侧在右'违背了医学影像常规的放射学显示惯例（常规情况下，无论仰卧还是俯卧，图像左侧通常为患者右侧），容易对初学者造成严重误导。",
+      "降主动脉的spatial_note中出现了'表面距离1.4体素'的底层算法计算细节，机器生成痕迹明显，不适合直接作为解剖教学内容。",
+      "将'心脏'与具体的'左心房'、'右心室'等心腔并列描述毗邻关系，虽然符合底层几何事实，但在临床解剖学表述上略显冗余和不自然（心腔本就是心脏的组成部分）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 71,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1909,
+      "completion_tokens": 99,
+      "total_tokens": 4947
+     },
+     "timestamp": "2026-09-21T23:37:14+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "层面总结中将其定位为‘主肺动脉窗/主动脉弓下层面’，但该层面已出现‘心脏(heart)’结构，通常提示层面更低（如肺动脉干分叉或主动脉根部层面），层面整体定位略有偏差。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 83,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1907,
+      "completion_tokens": 150,
+      "total_tokens": 4476
+     },
+     "timestamp": "2026-09-21T23:36:44+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 4,
+     "issues": [
+      "左肺下叶的教学提示中提到“在此层面，左肺下叶主要位于脊柱旁及后肋膈角区域”，但在主动脉弓/上纵隔层面远高于肺底，不可能显示后肋膈角，属于明显的解剖学常识错误。",
+      "层面总结及结构列表中仅提及左肺下叶及左肺斜裂，未提及右肺下叶（通常在此层面双侧肺下叶背段均可显示），存在轻微的结构遗漏。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 95,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2195,
+      "completion_tokens": 214,
+      "total_tokens": 4446
+     },
+     "timestamp": "2026-09-21T23:36:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "椎骨（vertebrae）的空间描述中称“与胸骨最近表面距离0.0体素”，存在严重的解剖学常识错误（正常情况下两者之间隔着整个纵隔），且与胸骨（sternum）描述中的“距离2.0体素”自相矛盾。",
+      "上腔静脉（superior_vena_cava）被描述为位于右颈总动脉的“后外侧”。在解剖上，右头臂静脉/上腔静脉通常位于动脉系统的前外侧，方位描述错误。",
+      "主动脉（aorta）被描述为位于左锁骨下动脉的“后内侧”。实际上左锁骨下动脉是主动脉弓最靠后的分支，主动脉（弓）应位于其前内侧。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 100,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1563,
+      "completion_tokens": 136,
+      "total_tokens": 2968
+     },
+     "timestamp": "2026-09-21T23:36:03+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 4,
+     "teaching_quality": 5,
+     "issues": [
+      "未提及颈内静脉或锁骨下静脉等该层面重要的静脉结构（可能受限于原始分割数据）。",
+      "左锁骨下动脉的教学说明中举例'迷走左锁骨下动脉'，虽然解剖上存在（常伴右位主动脉弓），但临床上'迷走右锁骨下动脉'更为常见，作为大血管变异的举例略显生僻。"
+     ]
+    }
+   }
+  }
+ ]
+}

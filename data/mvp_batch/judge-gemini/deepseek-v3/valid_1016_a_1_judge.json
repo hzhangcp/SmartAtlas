@@ -1,0 +1,126 @@
+{
+ "case": "valid_1016_a_1",
+ "slices": [
+  {
+   "slice": 107,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1787,
+      "completion_tokens": 163,
+      "total_tokens": 3523
+     },
+     "timestamp": "2026-10-02T15:29:57+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "描述中直接暴露了像素坐标和坐标轴方向（如'中心位于像素(175.8, 162.5)'、'y 值较小侧'），在面向临床医师的最终图谱中略显生硬，建议将其转化为纯解剖学方位描述（如'前中线'、'左侧'等）。",
+      "颈部大血管中未提及颈内静脉（可能受限于输入数据），若能加入颈内静脉与颈总动脉的毗邻关系，图谱将更加完美。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 90,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3270,
+      "completion_tokens": 177,
+      "total_tokens": 8412
+     },
+     "timestamp": "2026-10-02T15:30:39+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "右锁骨下动脉的空间坐标（x≈96）显示其位于极度靠后的位置（靠近脊柱 x≈86），与头臂干（x≈175）在前后方向上相距甚远。在主动脉弓层面出现如此靠后的右锁骨下动脉，强烈提示为迷走右锁骨下动脉（变异）。但教学笔记中仍按正常解剖描述其‘起自头臂干’，未察觉空间坐标与正常解剖的严重冲突（注：虽然系统给定了头臂干的标签，但描述时应指出此空间位置的异常）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1594,
+      "completion_tokens": 243,
+      "total_tokens": 3350
+     },
+     "timestamp": "2026-10-02T15:30:56+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 3,
+     "teaching_quality": 4,
+     "issues": [
+      "完整性遗漏：该层面出现了左肺下叶和升主动脉，但未提及右肺下叶和降主动脉。在正常胸部CT解剖中，这些结构通常会在同一层面出现，属于明显遗漏。",
+      "空间坐标表述生硬：在空间描述中使用“x较大、y较小”等图像坐标系表述对临床医生和住院医师的教学意义不大，且不同软件坐标系定义不同易引起混淆，建议直接使用解剖方位（前/后、左/右）。",
+      "解剖细节瑕疵：受限于底层几何事实（分割精度），描述脊髓与椎体“直接接触，表面距离0.0体素”。解剖学上两者之间存在硬膜外间隙、硬膜囊及脑脊液，虽然教学要点中补充了“周围为脑脊液”，但空间描述的绝对化表述略显机械。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 77,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2245,
+      "completion_tokens": 150,
+      "total_tokens": 4570
+     },
+     "timestamp": "2026-10-02T15:31:18+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "主动脉（aorta）的空间描述中称其位于‘食管前方’不符合正常解剖常识。在气管分叉水平，降主动脉通常位于食管的左后方，主动脉弓则位于气管和食管的左侧。",
+      "多处 spatial_note 中直接输出了‘距离约 x voxel’、‘被判定相邻’等底层算法信息，表述较为生硬，建议转化为更自然的解剖学毗邻描述以提升阅读体验。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 54,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2806,
+      "completion_tokens": 205,
+      "total_tokens": 5372
+     },
+     "timestamp": "2026-10-02T15:31:40+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "方位描述存在严重的左右矛盾与解剖常识错误：左肺上叶被描述为位于图像‘右上部’，而左肺下叶位于‘左上部’；右肺中叶位于‘右下部’，而右肺下叶位于‘左下部’。同一侧的肺叶不可能分居图像的左右两侧。",
+      "脊髓和椎骨的方位描述错误：被描述为位于‘图像左中部’，实际上脊柱和脊髓应位于图像的中后部（背侧正中）。",
+      "左心室的方位描述不准确：被描述为位于‘心脏偏前上部’，实际上左心室主要位于心脏的左后方，右心室才是心脏最靠前的结构。"
+     ]
+    }
+   }
+  }
+ ]
+}

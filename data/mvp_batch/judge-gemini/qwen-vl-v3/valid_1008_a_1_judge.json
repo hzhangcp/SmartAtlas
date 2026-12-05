@@ -1,0 +1,138 @@
+{
+ "case": "valid_1008_a_1",
+ "slices": [
+  {
+   "slice": 87,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1891,
+      "completion_tokens": 208,
+      "total_tokens": 4240
+     },
+     "timestamp": "2026-10-02T15:55:14+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "升主动脉与甲状腺毗邻的描述存在严重解剖学常识错误。正常情况下升主动脉位于中纵隔，不可能在胸廓入口（T1水平）与甲状腺直接接触。将两者'零间隙接触'称为'正常解剖特征'会严重误导住院医师（可能是底层分割将头臂干等误认为升主动脉，但文本强行合理化）。",
+      "脊髓的空间方位描述错误：脊髓位于椎管内，解剖上应在椎体的后方，而文本描述其位于椎体'前方'。",
+      "左颈总动脉的空间方位描述不准确：颈总动脉通常位于甲状腺的后外侧（颈动脉鞘内），而非'左前方'。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2355,
+      "completion_tokens": 288,
+      "total_tokens": 4747
+     },
+     "timestamp": "2026-10-02T15:55:36+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "气管与食管的相对位置描述错误：气管应位于食管的右前方，而 spatial_note 中称气管'紧邻食管左侧'，违背解剖常识。",
+      "左头臂静脉的解剖特征描述错误：teaching_note 中称'左头臂静脉行程短'，实际上左头臂静脉需跨越中线汇入上腔静脉，行程较长；右头臂静脉行程才较短。",
+      "图像方位描述混乱且违背对称性：称左肺上叶位于'图像左上象限'，右肺上叶位于'图像右下象限'，未正确对应CT图像的左右关系（图像左侧为患者右侧），且双侧肺上叶在横断面上应大致左右对称，不可能呈对角线分布。",
+      "脊髓的定位描述不准确：teaching_note 中称脊髓'位置恒定于椎体后缘内1/3处'表述生造且不准确，脊髓应位于椎管中央，被脑脊液及硬膜囊包绕。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3240,
+      "completion_tokens": 340,
+      "total_tokens": 8933
+     },
+     "timestamp": "2026-10-02T15:56:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "图像左右方位与放射学惯例混淆：文本将左上肺叶描述为“位于图像左上象限”，但在标准CT图像中，患者左侧应位于图像右侧。",
+      "相对位置推断与坐标数据矛盾：例如食管Y坐标(172.8)小于气管(182.5)，说明食管在气管左侧，但文本描述为“略偏右”；胸骨Y坐标(176.0)小于气管，文本却称“中线偏右”；左下肺叶Y坐标大于左上肺叶（偏内侧/右侧），文本却称“偏左下方”。",
+      "解剖学常识错误：文本描述椎骨（vertebrae）“构成椎管后壁”，实际上该层面与脊髓前方接触的主要是椎体，构成的是椎管前壁（后壁由椎弓板和棘突构成）。",
+      "教学要点不准确：上腔静脉教学要点称“直径>2.5 cm需警惕上腔静脉综合征”，实际上腔静脉综合征多由管腔狭窄、阻塞或外部压迫引起，单纯扩张更多提示右心负荷增加；气管内含气体，应描述为“极低密度”或“含气影”，而非一般的“低密度影”。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 61,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2698,
+      "completion_tokens": 286,
+      "total_tokens": 6047
+     },
+     "timestamp": "2026-10-02T15:56:51+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "层面定位自相矛盾：slice_summary 称位于主动脉弓水平，但 bronchi 的教学提示称“本层面已过carina”，主动脉弓位于隆突上方，两者不可能在同一标准横断面同时出现。",
+      "结构共存错误：同一横断面不可能同时显示完整的气管（trachea）和气管分叉下方的主支气管（bronchi）。",
+      "方位描述与坐标矛盾：ascending_aorta 描述为“中线偏右前”，但其X坐标（171.8）与 aorta（171.1）几乎相同，并未体现出明显的偏右关系。",
+      "毗邻描述错误：pulmonary_artery 描述为“后方邻气管”，实际上左肺动脉后方应为左主支气管或降主动脉，气管位于中线偏右。",
+      "概念混淆：若层面显示典型“C”形主动脉弓，则升、降主动脉已移行于弓部，不应再将 ascending_aorta 作为独立结构并称“与主动脉弓无缝衔接”。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 39,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2928,
+      "completion_tokens": 300,
+      "total_tokens": 5906
+     },
+     "timestamp": "2026-10-02T15:57:16+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "肺静脉教学提示中称CT上呈低密度是‘因含氧血’，CT密度取决于X线衰减系数而非血液含氧量，属于严重的影像学物理常识错误。",
+      "椎体空间描述称‘前方为脊髓’，实际上椎体位于脊髓（椎管）的前方，解剖前后方位完全颠倒。",
+      "左心房教学提示称‘位于主动脉后方’，实际上左心房位于降主动脉的前方。",
+      "心脏及心室描述称‘左心室位于前下方、右心室位于前上方’，实际上右心室是心脏最靠前的结构，左心室偏左后方。",
+      "右心室空间描述称‘前方邻升主动脉’，实际上右心室位于升主动脉的前方（胸骨后方）。",
+      "食管教学提示称位于‘主动脉右后方’，实际上食管通常位于降主动脉的右前方。",
+      "脊髓教学提示称‘呈小圆形低密度影’，实际上在CT上脊髓为软组织密度，高于周围的脑脊液，不应单纯描述为低密度影。"
+     ]
+    }
+   }
+  }
+ ]
+}

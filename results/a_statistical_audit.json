@@ -1,0 +1,84 @@
+{
+  "dice": {
+    "structures": [
+      "aorta",
+      "esophagus",
+      "heart",
+      "lung_lower_lobe_left",
+      "lung_lower_lobe_right",
+      "lung_middle_lobe_right",
+      "lung_upper_lobe_left",
+      "lung_upper_lobe_right",
+      "pulmonary_vein",
+      "spinal_cord",
+      "sternum",
+      "superior_vena_cava",
+      "trachea"
+    ],
+    "n_structures": 13,
+    "native": {
+      "n_volumes": 100,
+      "n_patients": 78,
+      "volume_micro_mean": 0.8446543076923078,
+      "patient_cluster_ci95": [
+        0.8272808988294313,
+        0.8589697028537805
+      ],
+      "patient_macro_mean": 0.8475339332675872
+    },
+    "paired_video": {
+      "n_volumes": 20,
+      "n_patients": 17,
+      "native_mean_shared": 0.8549234615384614,
+      "video_mean_shared": 0.7496057692307692,
+      "native_minus_video": 0.10531769230769232,
+      "patient_cluster_ci95": [
+        0.06960116264742124,
+        0.1511497813765182
+      ]
+    },
+    "empty_empty_rule": "Existing dice_report returns 0 when both masks are empty (denominator floored at 1), not 1 or excluded; retained as conservative scoring.",
+    "bootstrap": {
+      "unit": "patient",
+      "n_boot": 10000,
+      "seed": 42
+    }
+  },
+  "external_cohort": {
+    "source_cases": 1228,
+    "included_complete_core": 638,
+    "excluded_incomplete_core": 590,
+    "excluded_reason": "At least one of ten prespecified core masks absent/empty in coverage.csv; these cases were not processed, not observed pipeline failures.",
+    "missing_core_counts_among_excluded": {
+      "lung_upper_lobe_left": 204,
+      "lung_lower_lobe_left": 222,
+      "lung_upper_lobe_right": 334,
+      "lung_middle_lobe_right": 347,
+      "lung_lower_lobe_right": 237,
+      "trachea": 436,
+      "heart": 304,
+      "aorta": 124,
+      "esophagus": 195,
+      "superior_vena_cava": 451
+    },
+    "processed_status": {
+      "ok": 638
+    },
+    "interpretation": "External computational consistency only. The 2D-to-3D adjacency implication is mathematically guaranteed by nested masks and is not independent anatomical validation or a binomial accuracy experiment."
+  },
+  "drift_calibers": {
+    "gpt-4o-mini": {
+      "cdf_median_including_hits_excluding_out_of_image": 24.0,
+      "n_cdf": 3933,
+      "out_of_image_rate": 0.09461325966850828,
+      "source": "results/a_b1_cdf_ontology.json"
+    },
+    "gpt-4o": {
+      "cdf_median_including_hits_excluding_out_of_image": 35.8,
+      "n_cdf": 3986,
+      "out_of_image_rate": 0.08661778185151238,
+      "source": "results/a_b1_cdf_ontology.json"
+    },
+    "explanation": "Table 1 reports failure-only medians with out-of-image distances capped; the ontology-corrected CDF includes hits as zero and excludes out-of-image points."
+  }
+}

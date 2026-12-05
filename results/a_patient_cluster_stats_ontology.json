@@ -1,0 +1,162 @@
+{
+  "experiment": "A patient-cluster bootstrap using numeric CT-RATE patient folders",
+  "date": "2026-11-18",
+  "no_api_calls": true,
+  "patient_rule": "valid_<patient>_<volume>_1 and directory valid_<patient>/valid_<patient><volume>/",
+  "arms20": {
+    "2d": {
+      "volume": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.5937,
+        "patient_cluster_ci95": [
+          0.5446,
+          0.6356
+        ]
+      },
+      "video": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.5618,
+        "patient_cluster_ci95": [
+          0.5321,
+          0.5921
+        ]
+      },
+      "e5": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.2584,
+        "patient_cluster_ci95": [
+          0.2135,
+          0.3119
+        ]
+      },
+      "e6": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.2,
+        "patient_cluster_ci95": [
+          0.1048,
+          0.3398
+        ]
+      }
+    },
+    "3d": {
+      "volume": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.9079,
+        "patient_cluster_ci95": [
+          0.8761,
+          0.9326
+        ]
+      },
+      "video": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.8933,
+        "patient_cluster_ci95": [
+          0.8617,
+          0.9213
+        ]
+      },
+      "e5": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.6623,
+        "patient_cluster_ci95": [
+          0.6185,
+          0.7036
+        ]
+      },
+      "e6": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.6458,
+        "patient_cluster_ci95": [
+          0.5704,
+          0.7143
+        ]
+      }
+    }
+  },
+  "paired20": {
+    "2d": {
+      "volume_minus_e5": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "paired_diff_a_minus_b_pp": 33.53,
+        "diff_ci95_pp": [
+          28.33,
+          37.91
+        ]
+      },
+      "volume_minus_e6": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "paired_diff_a_minus_b_pp": 39.37,
+        "diff_ci95_pp": [
+          23.93,
+          50.61
+        ]
+      }
+    },
+    "3d": {
+      "volume_minus_e5": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "paired_diff_a_minus_b_pp": 24.56,
+        "diff_ci95_pp": [
+          19.28,
+          29.85
+        ]
+      },
+      "volume_minus_e6": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "paired_diff_a_minus_b_pp": 26.2,
+        "diff_ci95_pp": [
+          18.03,
+          34.38
+        ]
+      }
+    }
+  },
+  "secondary50_3d": {
+    "volume": {
+      "n_volumes": 50,
+      "n_patients": 36,
+      "micro_precision": 0.9023,
+      "patient_cluster_ci95": [
+        0.8838,
+        0.9191
+      ]
+    },
+    "e5": {
+      "n_volumes": 50,
+      "n_patients": 36,
+      "micro_precision": 0.6041,
+      "patient_cluster_ci95": [
+        0.5656,
+        0.651
+      ]
+    },
+    "volume_minus_e5": {
+      "n_volumes": 50,
+      "n_patients": 36,
+      "paired_diff_a_minus_b_pp": 29.82,
+      "diff_ci95_pp": [
+        25.25,
+        33.48
+      ]
+    }
+  },
+  "bootstrap": {
+    "unit": "patient",
+    "n_boot": 10000,
+    "seed": 42
+  },
+  "ontology_revision": "canonical keys resolve exactly; left/right main bronchi and ascending aorta map to specific canonical classes",
+  "historical_results_preserved": true
+}

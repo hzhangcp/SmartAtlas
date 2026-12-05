@@ -1,0 +1,124 @@
+{
+ "case": "valid_1029_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 23,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2378,
+      "completion_tokens": 102,
+      "total_tokens": 4148
+     },
+     "timestamp": "2026-09-21T23:40:17+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "slice_summary中出现了关于图像旋转的无端推测（'该图像显示方向已逆时针旋转90度，图像左侧为患者背侧...'），在缺乏几何事实支持的情况下属于严重的幻觉，且容易对阅片者造成严重误导。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1965,
+      "completion_tokens": 250,
+      "total_tokens": 4186
+     },
+     "timestamp": "2026-09-21T23:39:59+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "解剖常识错误：右肺上叶的教学要点中称“右肺上叶支气管较陡直”，实际上较陡直、粗短的是“右主支气管”。",
+      "幻觉与常识错误：层面总结中出现“图像逆时针旋转90度显示”，完全不符合标准CT横断面的常规阅片习惯，属于无端捏造。",
+      "表述生硬/暴露底层数据：多处空间描述（如左肺上叶、气管、食管）直接使用了“0.0体素”、“2.0体素”、“1.4体素”等底层算法数据字眼，不符合医学影像图谱的专业表达习惯，影响教学体验。",
+      "无中生有：几何事实中并未提供气管（trachea）和食管（esophagus）的毗邻对，但输出中却捏造了它们与其他结构之间的具体体素距离。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 36,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2019,
+      "completion_tokens": 36,
+      "total_tokens": 4710
+     },
+     "timestamp": "2026-09-21T23:39:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 40,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1656,
+      "completion_tokens": 295,
+      "total_tokens": 4201
+     },
+     "timestamp": "2026-09-21T23:39:12+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "解剖常识错误：在“右肺上叶”的教学提示中，描述“右肺上叶支气管较短且陡直”。实际上，“短、粗、陡直”是右主支气管的典型解剖特征，而非右肺上叶支气管，此处存在概念混淆。",
+      "命名与语境的精准度：几何事实中区分了 `aorta` 和 `ascending_aorta`。在当前头臂静脉汇合的层面，`aorta` 标签实际对应的是“主动脉弓”。输出中将其宽泛地命名为“主动脉”，但在描述中又称其与“升主动脉”相邻，可能会让初学者对主动脉各分段的界限产生困惑，建议明确指出此处的“主动脉”指代主动脉弓。",
+      "教学提示与当前层面的契合度：“主动脉”的教学提示中提到“主动脉弓跨越左主支气管”，该知识点本身正确，但左主支气管位于更下方的气管隆突下方层面。在当前的弓上/弓水平层面提及，缺乏直接的视觉对应关系。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 49,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1052,
+      "completion_tokens": 121,
+      "total_tokens": 2196
+     },
+     "timestamp": "2026-09-21T23:38:49+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 4,
+     "issues": [
+      "slice_summary中'左侧为背侧，右侧为腹侧'的描述严重违背标准轴位CT的显示规范（标准轴位图像应为上方为腹侧/前，下方为背侧/后），且与文中'两侧可见颈总动脉'的轴位解剖特征相矛盾，属于明显的放射解剖学常识错误。"
+     ]
+    }
+   }
+  }
+ ]
+}

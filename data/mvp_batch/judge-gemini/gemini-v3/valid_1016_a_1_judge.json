@@ -1,0 +1,125 @@
+{
+ "case": "valid_1016_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 54,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2325,
+      "completion_tokens": 100,
+      "total_tokens": 4122
+     },
+     "timestamp": "2026-09-21T23:32:23+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "slice_summary中声称'图像呈非标准旋转显示，左侧为后，右侧为前'，在缺乏图像输入和几何事实依据的情况下属于无端猜测（幻觉），且不符合标准CT影像的显示习惯，容易误导初学者。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 77,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1940,
+      "completion_tokens": 242,
+      "total_tokens": 4377
+     },
+     "timestamp": "2026-09-21T23:32:05+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "主动脉（aorta，结合升主动脉标签，此处应指降主动脉）与食管（esophagus）的前后毗邻关系描述错误。解剖上降主动脉应位于食管的左后方，而文本描述主动脉“紧邻其后方的食管”、食管“紧邻前方的……主动脉”，违背了解剖常识。",
+      "肺动脉（pulmonary_artery）与心脏的空间关系描述不够准确。肺动脉干起自右心室（靠前），向左后上方走行，笼统描述为“位于心脏后方”不符合实际三维解剖。",
+      "层面总结中同时将“气管分叉区域”与“心脏”作为该层面的主要特征。在标准横断面上，气管分叉（隆突层面）通常明显高于心脏主体显示层面，此处的总结描述在断层解剖上略显矛盾。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1332,
+      "completion_tokens": 214,
+      "total_tokens": 3116
+     },
+     "timestamp": "2026-09-21T23:31:41+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "层面定位的表述略有矛盾：总结中称'该层面为主动脉弓层面'，但结构列表中将 aorta 与 ascending_aorta 分开描述且直接毗邻。标准的主动脉弓层面通常显示完整的弓部（呈香肠状），若横断面同时独立显示升主动脉和降主动脉（或主动脉弓远端），更准确的解剖定位应为'主动脉弓下层面'或'主肺动脉窗层面'。",
+      "结构 'aorta' 的命名较为笼统，结合其与升主动脉毗邻、位于纵隔左侧及靠近食管的描述，此处实际指代的应是主动脉弓远端或降主动脉。建议在空间描述中予以明确区分，以免初学者将其与升主动脉混淆。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 90,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2254,
+      "completion_tokens": 172,
+      "total_tokens": 4476
+     },
+     "timestamp": "2026-09-21T23:31:24+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "上腔静脉（superior_vena_cava）的空间描述中‘向上与右头臂静脉相延续’表述略有不妥，静脉回流方向为向下，建议改为‘由上方的右头臂静脉向下汇合/延续而成’更符合解剖学与血流动力学常识。",
+      "主动脉（aorta）的教学提示中提到‘注意其与左锁骨下动脉的延续关系’，左锁骨下动脉是主动脉弓的分支，使用‘分支关系’或‘起源关系’比‘延续关系’更为准确。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 107,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1159,
+      "completion_tokens": 83,
+      "total_tokens": 2241
+     },
+     "timestamp": "2026-09-21T23:31:01+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 4,
+     "teaching_quality": 5,
+     "issues": [
+      "图谱中未包含该区域重要的静脉结构（如颈内静脉或头臂静脉）的描述，略微影响了颈胸交界区解剖的完整性。"
+     ]
+    }
+   }
+  }
+ ]
+}

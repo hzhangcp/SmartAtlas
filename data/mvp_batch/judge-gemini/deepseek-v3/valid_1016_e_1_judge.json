@@ -1,0 +1,122 @@
+{
+ "case": "valid_1016_e_1",
+ "slices": [
+  {
+   "slice": 85,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1823,
+      "completion_tokens": 154,
+      "total_tokens": 3783
+     },
+     "timestamp": "2026-10-02T15:32:09+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "将'vertebrae'统一翻译为'椎体'不够准确。从几何中心数据（脊髓中心与vertebrae中心几乎重合）来看，此处的vertebrae实际代表整个'脊椎'（包含椎体及后方附件）。解剖学上脊髓位于椎体（vertebral body）后方的椎管内，因此spatial_note中'与椎体中心几乎重合'的表述存在轻微的解剖学概念混淆，建议译为'脊椎'。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 69,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3215,
+      "completion_tokens": 36,
+      "total_tokens": 6523
+     },
+     "timestamp": "2026-10-02T15:32:35+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 62,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1741,
+      "completion_tokens": 234,
+      "total_tokens": 4484
+     },
+     "timestamp": "2026-10-02T15:32:59+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "层面定位描述存在矛盾：摘要中称“主动脉弓/气管分叉水平”，但主动脉弓水平通常高于气管分叉水平。若本层显示主动脉弓与升主动脉相续，则应为主动脉弓层面，此时尚未到达气管分叉。",
+      "aorta（主动脉弓）的教学提示中提到“跨越左主支气管，此层面可见弓部与升主动脉连续”，但在主动脉弓与升主动脉连续的较高层面，左主支气管尚未出现（其位于主动脉弓下方），该表述易引起空间认知误解。",
+      "ascending_aorta（升主动脉）的空间描述称其位于主动脉弓轮廓的“前方偏左”，但在正常解剖中，升主动脉应位于主动脉弓后部/降主动脉的右前方，而非偏左。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 55,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2376,
+      "completion_tokens": 36,
+      "total_tokens": 8483
+     },
+     "timestamp": "2026-10-02T15:33:47+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2922,
+      "completion_tokens": 343,
+      "total_tokens": 5580
+     },
+     "timestamp": "2026-10-02T15:34:11+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 1,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "左右肺各叶的坐标位置完全违背解剖常识：左肺上叶(x≈214)与左肺下叶(x≈128)分居图像左右两侧，右肺中叶(x≈218)与右肺下叶(x≈124)也分居两侧，同一侧肺的不同肺叶不可能横跨左右胸腔。",
+      "心脏各房室位置左右颠倒：右心房(x≈189)和右心室(x≈219)的x坐标大于左心房(x≈164)和左心室(x≈198)，在图像上表现为右心系统比左心系统更偏向患者左侧（图像右侧）。",
+      "脊柱结构位置错误：脊髓(x≈83)和椎骨(x≈89)偏向图像左侧（患者右侧），未处于正常的后正中位置。",
+      "前后位置错乱：右肺中叶的y坐标(y≈242)显示其位于后方，而正常解剖中右肺中叶应位于前方。",
+      "空间方位描述荒谬：由于底层坐标严重错误，导致生成的方位描述（如“左肺上叶位于左肺下叶右侧”）完全违背解剖学常识，具有严重的误导性。"
+     ]
+    }
+   }
+  }
+ ]
+}

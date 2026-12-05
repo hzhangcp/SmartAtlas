@@ -1,0 +1,132 @@
+{
+  "experiment": "Post-freeze E5 strict-adjacency and dual-window sensitivity",
+  "post_freeze_sensitivity": true,
+  "not_primary_endpoint": true,
+  "model": "gemini-3.1-pro-preview",
+  "n_patients": 50,
+  "definition": "Contact or approximately one pixel/mm in the displayed axial slice; no generic proximity beyond that rule.",
+  "strict_dual_input": "Side-by-side lung W1500/L-600 and mediastinum W400/L40 panels of the identical reference slice.",
+  "arms": {
+    "strict_lung": {
+      "micro": {
+        "structure_recall": 0.46348143639683503,
+        "relation_precision": 0.23150565709312446,
+        "relation_recall": 0.10718789407313997,
+        "relation_f1": 0.1465313039730657,
+        "target_structures": 3286,
+        "predicted_structures": 1883,
+        "covered_structures": 1523,
+        "target_pairs": 2379,
+        "predicted_pairs": 1149,
+        "true_positive_claims": 266,
+        "covered_target_pairs": 255,
+        "unresolved_claims": 144
+      },
+      "micro_ci95": {
+        "structure_recall": [
+          0.44731232145191274,
+          0.4806933525633573
+        ],
+        "relation_precision": [
+          0.20497912855953254,
+          0.2580926382345906
+        ],
+        "relation_recall": [
+          0.09316478407844944,
+          0.12143221887063396
+        ],
+        "relation_f1": [
+          0.12940063252905026,
+          0.16298875372542124
+        ]
+      }
+    },
+    "strict_dual": {
+      "micro": {
+        "structure_recall": 0.46652465003043214,
+        "relation_precision": 0.25696594427244585,
+        "relation_recall": 0.16813787305590586,
+        "relation_f1": 0.20327132129420158,
+        "target_structures": 3286,
+        "predicted_structures": 1818,
+        "covered_structures": 1533,
+        "target_pairs": 2379,
+        "predicted_pairs": 1615,
+        "true_positive_claims": 415,
+        "covered_target_pairs": 400,
+        "unresolved_claims": 195
+      },
+      "micro_ci95": {
+        "structure_recall": [
+          0.4484820196706278,
+          0.4840881792871514
+        ],
+        "relation_precision": [
+          0.2355421686746988,
+          0.2803874487609231
+        ],
+        "relation_recall": [
+          0.1553538226261394,
+          0.18066166109007367
+        ],
+        "relation_f1": [
+          0.1881340515673448,
+          0.2183856350551612
+        ]
+      }
+    }
+  },
+  "paired": {
+    "strict_lung_minus_original_e5": {
+      "relation_precision_diff_pp": -2.1644400180644148,
+      "relation_recall_diff_pp": -8.196721311475411,
+      "relation_f1_diff_pp": -6.999172160147143,
+      "relation_precision_diff_ci95_pp": [
+        -4.21132488317421,
+        -0.11079375742192071
+      ],
+      "relation_recall_diff_ci95_pp": [
+        -9.877551881875586,
+        -6.558772540225714
+      ],
+      "relation_f1_diff_ci95_pp": [
+        -8.75046032149573,
+        -5.281478346327445
+      ]
+    },
+    "strict_dual_minus_original_e5": {
+      "relation_precision_diff_pp": 0.38158869986772426,
+      "relation_recall_diff_pp": -2.101723413198822,
+      "relation_f1_diff_pp": -1.3251704280335563,
+      "relation_precision_diff_ci95_pp": [
+        -2.007994469129208,
+        2.8034426975827724
+      ],
+      "relation_recall_diff_ci95_pp": [
+        -3.943559535881774,
+        -0.25771539501232277
+      ],
+      "relation_f1_diff_ci95_pp": [
+        -3.279552645341166,
+        0.6644255620462437
+      ]
+    },
+    "strict_dual_minus_strict_lung": {
+      "relation_precision_diff_pp": 2.546028717932139,
+      "relation_recall_diff_pp": 6.094997898276588,
+      "relation_f1_diff_pp": 5.674001732113587,
+      "relation_precision_diff_ci95_pp": [
+        0.18067242349838272,
+        4.825390206368342
+      ],
+      "relation_recall_diff_ci95_pp": [
+        4.560492700536516,
+        7.611460049063166
+      ],
+      "relation_f1_diff_ci95_pp": [
+        4.039089067147444,
+        7.378872962553598
+      ]
+    }
+  }
+}

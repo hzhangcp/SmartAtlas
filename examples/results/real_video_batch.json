@@ -1,0 +1,371 @@
+{
+ "cases": [
+  {
+   "id": 154,
+   "frames": 140,
+   "dedup_ratio": 0.496,
+   "unique_frames_est": 71,
+   "runtime_min": 4.08,
+   "failure_mode": null,
+   "recon_slices": 140,
+   "anchors_found": 5,
+   "anchors": [
+    "thoracic_inlet",
+    "aortic_arch",
+    "ap_window",
+    "carina",
+    "hilum_heart"
+   ],
+   "order_ok": true,
+   "merged_anchors": false,
+   "slices": [
+    114,
+    102,
+    95,
+    88,
+    67
+   ],
+   "atlas_pngs": 5,
+   "anat_order_ok": true,
+   "anat_z": {
+    "thoracic_inlet": 114,
+    "aortic_arch": 102,
+    "ap_window": 95,
+    "carina": 88,
+    "hilum_heart": 67
+   },
+   "note": "ok (demo 复现参照)"
+  },
+  {
+   "id": 467,
+   "frames": 112,
+   "dedup_ratio": 0.306,
+   "unique_frames_est": 78,
+   "runtime_min": 3.35,
+   "failure_mode": null,
+   "recon_slices": 112,
+   "anchors_found": 5,
+   "anchors": [
+    "thoracic_inlet",
+    "aortic_arch",
+    "ap_window",
+    "carina",
+    "hilum_heart"
+   ],
+   "order_ok": true,
+   "merged_anchors": false,
+   "slices": [
+    92,
+    80,
+    78,
+    75,
+    42
+   ],
+   "atlas_pngs": 5,
+   "anat_order_ok": true,
+   "anat_z": {
+    "thoracic_inlet": 92,
+    "aortic_arch": 80,
+    "ap_window": 78,
+    "carina": 75,
+    "hilum_heart": 42
+   },
+   "note": "ok"
+  },
+  {
+   "id": 197,
+   "frames": 134,
+   "dedup_ratio": 0.195,
+   "unique_frames_est": 108,
+   "runtime_min": 4.08,
+   "failure_mode": null,
+   "recon_slices": 134,
+   "anchors_found": 5,
+   "anchors": [
+    "thoracic_inlet",
+    "aortic_arch",
+    "ap_window",
+    "carina",
+    "hilum_heart"
+   ],
+   "order_ok": true,
+   "merged_anchors": false,
+   "slices": [
+    116,
+    106,
+    100,
+    93,
+    66
+   ],
+   "atlas_pngs": 5,
+   "anat_order_ok": true,
+   "anat_z": {
+    "thoracic_inlet": 116,
+    "aortic_arch": 106,
+    "ap_window": 100,
+    "carina": 93,
+    "hilum_heart": 66
+   },
+   "note": "ok"
+  },
+  {
+   "id": 152,
+   "frames": 252,
+   "dedup_ratio": 0.0,
+   "unique_frames_est": 252,
+   "runtime_min": 5.73,
+   "failure_mode": "anchor_missing",
+   "recon_slices": 252,
+   "anchors_found": 2,
+   "anchors": [
+    "thoracic_inlet+carina",
+    "hilum_heart"
+   ],
+   "order_ok": true,
+   "merged_anchors": true,
+   "slices": [
+    226,
+    111
+   ],
+   "atlas_pngs": 2,
+   "anat_order_ok": false,
+   "anat_z": {
+    "thoracic_inlet": 226,
+    "aortic_arch": null,
+    "ap_window": null,
+    "carina": 226,
+    "hilum_heart": 111
+   },
+   "note": "SVC 掩码 0 体素; trachea 掩码误检遍布 z4-226 -> aortic_arch/ap_window 缺失, carina 错误合并至入口层"
+  },
+  {
+   "id": 280,
+   "frames": 720,
+   "dedup_ratio": 0.0,
+   "unique_frames_est": 720,
+   "runtime_min": 18.93,
+   "failure_mode": "order_error",
+   "recon_slices": 720,
+   "anchors_found": 5,
+   "anchors": [
+    "carina",
+    "thoracic_inlet",
+    "ap_window",
+    "hilum_heart",
+    "aortic_arch"
+   ],
+   "order_ok": true,
+   "merged_anchors": false,
+   "slices": [
+    610,
+    598,
+    459,
+    413,
+    308
+   ],
+   "atlas_pngs": 5,
+   "anat_order_ok": false,
+   "anat_z": {
+    "thoracic_inlet": 598,
+    "aortic_arch": 308,
+    "ap_window": 459,
+    "carina": 610,
+    "hilum_heart": 413
+   },
+   "note": "720 帧长视频; trachea 仅 z609-648 (40 层), SVC 仅 3 层 -> 锚点顺序错乱"
+  },
+  {
+   "id": 265,
+   "frames": 375,
+   "dedup_ratio": 0.0,
+   "unique_frames_est": 375,
+   "runtime_min": 11.52,
+   "failure_mode": "order_error",
+   "recon_slices": 375,
+   "anchors_found": 5,
+   "anchors": [
+    "thoracic_inlet",
+    "carina",
+    "ap_window",
+    "aortic_arch",
+    "hilum_heart"
+   ],
+   "order_ok": true,
+   "merged_anchors": false,
+   "slices": [
+    349,
+    327,
+    262,
+    197,
+    163
+   ],
+   "atlas_pngs": 5,
+   "anat_order_ok": false,
+   "anat_z": {
+    "thoracic_inlet": 349,
+    "aortic_arch": 197,
+    "ap_window": 262,
+    "carina": 327,
+    "hilum_heart": 163
+   },
+   "note": "SVC 仅 3 层 + trachea 假分裂 -> 假隆突(z327) 高于主动脉弓(z197), 锚点解剖顺序不可能"
+  },
+  {
+   "id": 254,
+   "frames": 407,
+   "dedup_ratio": 0.0,
+   "unique_frames_est": 407,
+   "runtime_min": 12.3,
+   "failure_mode": "order_error",
+   "recon_slices": 407,
+   "anchors_found": 5,
+   "anchors": [
+    "thoracic_inlet",
+    "carina",
+    "ap_window",
+    "aortic_arch",
+    "hilum_heart"
+   ],
+   "order_ok": true,
+   "merged_anchors": false,
+   "slices": [
+    373,
+    264,
+    254,
+    244,
+    206
+   ],
+   "atlas_pngs": 5,
+   "anat_order_ok": false,
+   "anat_z": {
+    "thoracic_inlet": 373,
+    "aortic_arch": 244,
+    "ap_window": 254,
+    "carina": 264,
+    "hilum_heart": 206
+   },
+   "note": "trachea 假分裂 -> 隆突(z264) 略高于主动脉弓(z244), 顺序轻度错乱"
+  },
+  {
+   "id": 211,
+   "frames": 489,
+   "dedup_ratio": 0.0,
+   "unique_frames_est": 489,
+   "runtime_min": 10.95,
+   "failure_mode": "order_error",
+   "recon_slices": 489,
+   "anchors_found": 5,
+   "anchors": [
+    "thoracic_inlet",
+    "carina",
+    "ap_window",
+    "aortic_arch",
+    "hilum_heart"
+   ],
+   "order_ok": true,
+   "merged_anchors": false,
+   "slices": [
+    429,
+    409,
+    362,
+    316,
+    247
+   ],
+   "atlas_pngs": 5,
+   "anat_order_ok": false,
+   "anat_z": {
+    "thoracic_inlet": 429,
+    "aortic_arch": 316,
+    "ap_window": 362,
+    "carina": 409,
+    "hilum_heart": 247
+   },
+   "note": "trachea 假分裂 -> 假隆突(z409) 贴近入口(z429), 高于主动脉弓(z316)"
+  },
+  {
+   "id": 192,
+   "frames": 391,
+   "dedup_ratio": 0.0,
+   "unique_frames_est": 391,
+   "runtime_min": 8.13,
+   "failure_mode": null,
+   "recon_slices": 391,
+   "anchors_found": 5,
+   "anchors": [
+    "thoracic_inlet",
+    "aortic_arch",
+    "ap_window",
+    "carina",
+    "hilum_heart"
+   ],
+   "order_ok": true,
+   "merged_anchors": false,
+   "slices": [
+    365,
+    292,
+    260,
+    228,
+    211
+   ],
+   "atlas_pngs": 5,
+   "anat_order_ok": true,
+   "anat_z": {
+    "thoracic_inlet": 365,
+    "aortic_arch": 292,
+    "ap_window": 260,
+    "carina": 228,
+    "hilum_heart": 211
+   },
+   "note": "ok"
+  },
+  {
+   "id": 486,
+   "frames": 370,
+   "dedup_ratio": 0.911,
+   "unique_frames_est": 34,
+   "runtime_min": 6.98,
+   "failure_mode": "anchor_missing",
+   "recon_slices": 370,
+   "anchors_found": 3,
+   "anchors": [
+    "thoracic_inlet",
+    "hilum_heart",
+    "aortic_arch+carina"
+   ],
+   "order_ok": true,
+   "merged_anchors": true,
+   "slices": [
+    311,
+    276,
+    259
+   ],
+   "atlas_pngs": 3,
+   "anat_order_ok": false,
+   "anat_z": {
+    "thoracic_inlet": 311,
+    "aortic_arch": 259,
+    "ap_window": null,
+    "carina": 259,
+    "hilum_heart": 276
+   },
+   "note": "相邻帧重复率 91% (仅 ~34 有效层); SVC 掩码为空 -> aortic_arch+carina 合并, ap_window 缺失"
+  }
+ ],
+ "summary": {
+  "n": 10,
+  "full_success_n": 4,
+  "anchor_missing_n": 2,
+  "ts_fail_n": 0,
+  "order_error_n": 4,
+  "runtime_min_mean": 8.6,
+  "runtime_min_max": 18.93,
+  "note": "real screen recordings, MP4_MIA subset (376 ids in zip); sample: random.Random(42).sample(sorted_ids,9)+154",
+  "failure_mode_dist": {
+   "anchor_missing": 2,
+   "order_error": 4,
+   "ts_inference_failed": 0
+  },
+  "root_cause": "全部 6 例失败均可追溯至真实录屏上 TS(CPU, 8-bit 肺窗, 固定 3mm z 间距假设) 掩码退化: SVC 空/残缺、trachea 假阳性连通域导致假隆突; 无 TS 崩溃, 选层逻辑本身在掩码正常时无误",
+  "zip_note": "zip 内 .mp4 条目 1672 = 836 真实 + 836 __MACOSX AppleDouble; MP4_MIA/ 实际 376 个 id, 抽样基于这 376 个"
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "case": "valid_1014_a_1",
+ "slices": [
+  {
+   "slice": 120,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1832,
+      "completion_tokens": 36,
+      "total_tokens": 4978
+     },
+     "timestamp": "2026-10-02T15:29:46+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 100,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2754,
+      "completion_tokens": 186,
+      "total_tokens": 5693
+     },
+     "timestamp": "2026-10-02T15:30:11+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "左头臂静脉通常横跨主动脉弓三大分支的前方，描述为'位于主动脉弓前方'略欠严谨。",
+      "同一层面同时出现主动脉弓、升主动脉及三大分支起始部，说明处于过渡层面，解剖学上主动脉弓与升主动脉的界限在此处可能存在标签重叠，描述未对此特殊现象进行解释。",
+      "右头臂静脉与上腔静脉在同一层面出现，说明正处于汇合处，描述为'位于上腔静脉外侧'略显生硬，若能强调其向下汇入上腔静脉的连续关系会更准确。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2296,
+      "completion_tokens": 264,
+      "total_tokens": 6954
+     },
+     "timestamp": "2026-10-02T15:30:53+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "主动脉（aorta）的空间方位描述存在错误与自相矛盾：文本称其“位于气管右前方（图像上x更大、y更小）”。根据同层其他结构（如左肺y值较小、食管y值较小且被正确描述为左后方）的坐标逻辑，y更小代表解剖上的左侧。因此主动脉应位于气管的“左前方”，这也符合主动脉弓位于左侧的解剖常识。",
+      "右肺上叶（lung_upper_lobe_right）与上腔静脉的空间关系描述有误：文本称“上腔静脉位于该叶轮廓内的中央偏右（图像右侧）位置”。实际上腔静脉的y坐标（206）小于右肺上叶（251），在以y轴较小为左/上的图像中，上腔静脉应位于右肺上叶的解剖内侧（图像偏上方或左侧），而非图像右侧（外侧）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 87,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2304,
+      "completion_tokens": 36,
+      "total_tokens": 6535
+     },
+     "timestamp": "2026-10-02T15:31:27+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 63,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2604,
+      "completion_tokens": 145,
+      "total_tokens": 5335
+     },
+     "timestamp": "2026-10-02T15:31:50+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "空间描述中直接使用了“0体素”、“1.4体素”等底层算法指标，暴露了机器计算过程，不符合临床医学图谱的自然语言表达习惯。",
+      "方位描述（如“图像右上部”、“图像左下部”）仅基于偏转后的图像像素坐标，虽然在几何上是准确的，但未将其映射回标准的解剖学方位（如前/后、左/右），对临床医生的直观性较差。"
+     ]
+    }
+   }
+  }
+ ]
+}

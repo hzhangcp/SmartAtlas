@@ -1,0 +1,160 @@
+{
+  "experiment": "A patient-cluster bootstrap using numeric CT-RATE patient folders",
+  "date": "2026-11-18",
+  "no_api_calls": true,
+  "patient_rule": "valid_<patient>_<volume>_1 and directory valid_<patient>/valid_<patient><volume>/",
+  "arms20": {
+    "2d": {
+      "volume": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.5937,
+        "patient_cluster_ci95": [
+          0.5446,
+          0.6356
+        ]
+      },
+      "video": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.5618,
+        "patient_cluster_ci95": [
+          0.5321,
+          0.5921
+        ]
+      },
+      "e5": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.2667,
+        "patient_cluster_ci95": [
+          0.2229,
+          0.316
+        ]
+      },
+      "e6": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.1986,
+        "patient_cluster_ci95": [
+          0.1173,
+          0.3095
+        ]
+      }
+    },
+    "3d": {
+      "volume": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.9079,
+        "patient_cluster_ci95": [
+          0.8761,
+          0.9326
+        ]
+      },
+      "video": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.8933,
+        "patient_cluster_ci95": [
+          0.8617,
+          0.9213
+        ]
+      },
+      "e5": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.6657,
+        "patient_cluster_ci95": [
+          0.6237,
+          0.7058
+        ]
+      },
+      "e6": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "micro_precision": 0.722,
+        "patient_cluster_ci95": [
+          0.6834,
+          0.7679
+        ]
+      }
+    }
+  },
+  "paired20": {
+    "2d": {
+      "volume_minus_e5": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "paired_diff_a_minus_b_pp": 32.7,
+        "diff_ci95_pp": [
+          27.75,
+          36.93
+        ]
+      },
+      "volume_minus_e6": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "paired_diff_a_minus_b_pp": 39.51,
+        "diff_ci95_pp": [
+          26.96,
+          49.14
+        ]
+      }
+    },
+    "3d": {
+      "volume_minus_e5": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "paired_diff_a_minus_b_pp": 24.22,
+        "diff_ci95_pp": [
+          18.99,
+          29.45
+        ]
+      },
+      "volume_minus_e6": {
+        "n_volumes": 20,
+        "n_patients": 17,
+        "paired_diff_a_minus_b_pp": 18.59,
+        "diff_ci95_pp": [
+          12.01,
+          23.71
+        ]
+      }
+    }
+  },
+  "secondary50_3d": {
+    "volume": {
+      "n_volumes": 50,
+      "n_patients": 36,
+      "micro_precision": 0.9023,
+      "patient_cluster_ci95": [
+        0.8838,
+        0.9191
+      ]
+    },
+    "e5": {
+      "n_volumes": 50,
+      "n_patients": 36,
+      "micro_precision": 0.6081,
+      "patient_cluster_ci95": [
+        0.5709,
+        0.6526
+      ]
+    },
+    "volume_minus_e5": {
+      "n_volumes": 50,
+      "n_patients": 36,
+      "paired_diff_a_minus_b_pp": 29.42,
+      "diff_ci95_pp": [
+        24.94,
+        33.02
+      ]
+    }
+  },
+  "bootstrap": {
+    "unit": "patient",
+    "n_boot": 10000,
+    "seed": 42
+  }
+}

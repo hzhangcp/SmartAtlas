@@ -1,0 +1,135 @@
+{
+ "case": "valid_1023_a_1",
+ "slices": [
+  {
+   "slice": 100,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1844,
+      "completion_tokens": 181,
+      "total_tokens": 3639
+     },
+     "timestamp": "2026-10-02T16:07:45+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "严重的左右解剖常识错误：左颈总动脉应毗邻甲状腺左叶，右颈总动脉应毗邻甲状腺右叶，输出中将其完全颠倒（如称左颈总动脉与甲状腺右叶接触）。",
+      "气管与食管的相对位置描述错误：正常解剖中气管应位于食管前方，输出中描述气管“紧邻食管左侧”，不符合解剖常识。",
+      "椎体位置描述不准确：椎体正常应位于中线后部，输出中描述为“位于图像左侧中后部”，方位存在偏差。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 95,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2575,
+      "completion_tokens": 383,
+      "total_tokens": 5396
+     },
+     "timestamp": "2026-10-02T16:08:12+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖与空间逻辑错误：描述胸骨“与椎体后缘相距约2体素”，违背基本解剖常识（两者相隔整个胸腔与纵隔），且与自身提供的坐标（胸骨x≈210，椎体x≈127）计算出的实际距离严重矛盾。",
+      "解剖常识错误：描述右颈总动脉与右锁骨下动脉“并行下行”，实际上这两条动脉是向头颈和上肢供血，走行方向应为上行。",
+      "层面定位与结构矛盾：摘要定位为“主动脉弓水平”，但结构中却出现了右颈总动脉和右锁骨下动脉。通常在主动脉弓水平右侧为头臂干（无名动脉），分叉出右颈总动脉和右锁骨下动脉的层面应在主动脉弓上方（弓上三大分支层面）。",
+      "影像学密度描述混乱且不准确：将主动脉弓描述为“高密度影”，却将上腔静脉描述为“低密度影”，在常规CT（无论是平扫还是增强）中均不合理；食管壁在非充盈状态下应为等密度软组织影，而非“低密度”。",
+      "对异常几何事实缺乏判别力：系统给定的几何事实中包含 `[sternum, vertebrae]` 毗邻对，这在正常解剖中是不可能的，模型未能结合解剖常识进行合理规避，反而生硬地编造了“相距2体素”的错误描述。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 83,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2373,
+      "completion_tokens": 325,
+      "total_tokens": 4517
+     },
+     "timestamp": "2026-10-02T16:08:34+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 1,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "左右及前后方位严重混乱：左上肺叶被描述为位于‘图像左上象限’（即患者右前），右上肺叶被描述为‘图像右下象限’（即患者左后），完全违背了CT图像的常规方位。",
+      "食管与降主动脉毗邻关系错误：描述食管‘右侧为降主动脉’，实际上降主动脉位于食管的左后方，食管右侧通常为奇静脉或右胸膜腔。",
+      "大血管毗邻关系描述错误：描述上腔静脉‘左侧紧贴右头臂静脉’，实际上右头臂静脉应在其右上方；描述主动脉‘右侧紧贴左头臂静脉’，实际上左头臂静脉应在主动脉弓分支的前方横跨。",
+      "层面解剖常识错误：在主动脉弓层面描述升主动脉‘左侧为肺动脉主干’，实际上肺动脉主干位于更下方的层面（主肺动脉窗及以下），主动脉弓层面通常无法看到肺动脉主干。",
+      "气管与食管毗邻描述不准确：描述气管‘左侧邻食管’，实际上食管主要位于气管的正后方或轻度偏左后方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 71,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2451,
+      "completion_tokens": 250,
+      "total_tokens": 6612
+     },
+     "timestamp": "2026-10-02T16:09:09+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "严重的解剖学常识错误：Slice summary及多处Teaching note中声称该层面位于“主动脉弓水平”，但同时又描述了心脏（右心室流出道、右心耳）和肺动脉干。主动脉弓与心脏在正常解剖中不可能出现在同一轴位层面上。",
+      "方位描述错误：在`aorta`的spatial_note中，称“左侧紧邻上腔静脉”，但根据坐标（Aorta x=165.1, SVC x=195.4，x值越大越靠右）及解剖常识，上腔静脉应位于主动脉的右侧。",
+      "方位描述错误：在`ascending_aorta`的spatial_note中，称“右侧紧邻主动脉弓”，但根据坐标（Ascending Aorta x=176.9, Aorta x=165.1），主动脉应位于其左侧。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 50,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2846,
+      "completion_tokens": 297,
+      "total_tokens": 5522
+     },
+     "timestamp": "2026-10-02T16:09:33+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "主动脉（aorta）的教学笔记存在严重的解剖学常识错误：在四腔心及下腔静脉汇入右心房的层面，显示的主动脉应为降主动脉（位于脊柱左前方），而笔记将其错误描述为'升主动脉'；此外，'位于肺动脉干左后方'的方位描述也是错误的（升主动脉应位于肺动脉干右后方，且该层面通常不显示肺动脉干）。",
+      "椎体（vertebrae）的教学笔记描述'胸椎体在CT上呈H形骨性结构'不准确，胸椎体横断面通常呈心形或类圆形，'H'形通常用于描述脊髓灰质的形态。",
+      "脊髓（spinal_cord）的教学笔记将其描述为'低密度影'不够准确，在CT上脊髓相对于周围的脑脊液应呈稍高密度（软组织密度）。",
+      "食管（esophagus）的空间描述'位于脊柱左前方'不够准确，在下胸段，降主动脉位于脊柱左前方，而食管通常位于脊柱正前方或偏右前方。"
+     ]
+    }
+   }
+  }
+ ]
+}

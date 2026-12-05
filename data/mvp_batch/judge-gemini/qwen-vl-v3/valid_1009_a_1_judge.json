@@ -1,0 +1,137 @@
+{
+ "case": "valid_1009_a_1",
+ "slices": [
+  {
+   "slice": 103,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1727,
+      "completion_tokens": 209,
+      "total_tokens": 3275
+     },
+     "timestamp": "2026-10-02T15:56:16+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "气管的spatial_note中称'紧邻右侧食管'，而食管的spatial_note中称'位于气管左后方'，两者方位描述自相矛盾，且食管正常解剖位置应在气管后方偏左。",
+      "右颈总动脉的teaching_note中称'路径较左侧长且位置偏低'为严重解剖学常识错误。左颈总动脉直接起自主动脉弓，其路径比右颈总动脉长，且起点更低。",
+      "食管的teaching_note中提到'易与左主支气管混淆'，但在颈根部/上纵隔入口水平距离气管分叉较远，此提示不符合该层面的实际情况。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 91,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2498,
+      "completion_tokens": 260,
+      "total_tokens": 4849
+     },
+     "timestamp": "2026-10-02T15:56:36+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "总体概述中将“左右头臂静脉”描述为“奇静脉属支”存在严重的解剖学常识错误，左右头臂静脉应汇合成上腔静脉。",
+      "`ascending_aorta` 的空间描述中称其“位于上腔静脉左后方”，与 `superior_vena_cava` 描述中的“位于升主动脉右后方”自相矛盾。实际上，升主动脉通常位于上腔静脉的左前方。",
+      "`vertebrae` 的教学提示中称“椎体在CT上呈环形高密度结构”表述不准确，呈环形的是由椎体后缘和椎弓共同围成的椎管/椎孔，椎体本身为实体块状结构。",
+      "`spinal_cord` 的教学提示称“脊髓在CT上为低密度结构”不够严谨。在常规软组织窗下，脊髓为软组织密度，其周围环绕的脑脊液才是低密度。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2132,
+      "completion_tokens": 270,
+      "total_tokens": 4191
+     },
+     "timestamp": "2026-10-02T15:56:52+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "右下叶（lung_lower_lobe_right）空间描述中称‘外侧贴近膈肌’，主动脉弓层面距离膈肌尚远，属于解剖常识错误。",
+      "食管（esophagus）空间描述称‘右侧为主动脉弓，左侧为左肺上叶’，实际上主动脉弓通常位于食管左侧，方位描述错误。",
+      "椎骨（vertebrae）教学提示称‘胸椎椎体在此层面呈H形骨性结构’，解剖常识错误，呈H形的是脊髓灰质，椎体横断面多呈椭圆形（连带后方附件）。",
+      "主动脉（aorta）空间描述称‘前方为气管’，实际上气管位于主动脉弓的右后方或内侧，不可能在主动脉前方。",
+      "气管（trachea）空间描述称‘位于中线偏左’，实际上气管在主动脉弓层面通常居中或受主动脉弓推挤而偏右。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 78,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2769,
+      "completion_tokens": 338,
+      "total_tokens": 5704
+     },
+     "timestamp": "2026-10-02T15:57:20+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "严重解剖常识错误：单一CT横断面不可能同时显示主动脉弓、升主动脉、肺动脉干和心脏。Slice summary及各结构描述将不同层面的结构混在一个横断面中，违背基本影像解剖常识。",
+      "严重解剖常识错误：右上叶位于右侧，肺动脉干位于纵隔偏左，两者在解剖上不可能相邻。描述中称右上叶“内侧紧贴气管右壁及肺动脉干”、“‘三明治’样夹于气管与肺动脉之间”极其荒谬。",
+      "空间方位描述混乱：描述心脏“右侧紧邻升主动脉与主动脉弓”、主动脉弓“位于心影右后方”，实际上主动脉弓位于心脏上方，不可能在同一横断面上呈现左右或前后的毗邻关系。",
+      "横断面表现描述不当：在单一横断面上无法直接观察到“升主动脉起自左心室，向上延续为主动脉弓”的完整连续过程。",
+      "教学要点严重误导：例如称“左下叶在主动脉弓层面通常较小且被心影遮挡部分”（主动脉弓层面无心影）、“右上叶包裹气管右侧及肺动脉干是鉴别右肺门病变的重要解剖窗”，这些均会严重误导住院医师。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 59,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3326,
+      "completion_tokens": 338,
+      "total_tokens": 6650
+     },
+     "timestamp": "2026-10-02T15:57:48+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "解剖常识错误：`lung_middle_lobe_right`教学节点称“右中叶是唯一无独立肺段支气管的肺叶”，实际上右中叶具有独立的内侧段和外侧段支气管（B4、B5）。",
+      "影像常识错误：`spinal_cord`空间描述称CT上可见“灰质为中心‘H’形”，常规CT无法分辨脊髓的灰白质结构，这是MRI的影像特征。",
+      "影像常识错误：`pulmonary_vein`教学节点称“CT上通常密度低于肺动脉（因含氧血）”，CT血管密度取决于造影剂的注射与扫描时相，与血液含氧量毫无关系。",
+      "空间定位矛盾：摘要中明确该层面为“左心房水平、心脏四腔”，但`aorta`的描述却称“升主动脉在此层面已过渡为主动脉弓起始部”，主动脉弓层面远高于四腔心层面，前后严重矛盾。",
+      "解剖关系错误：`pulmonary_artery`描述为“分叉前主干紧贴左、右下肺叶”，解剖上肺动脉主干位于前上方，不可能与后下方的双侧下肺叶紧贴，几何事实中的毗邻关系应指下叶肺动脉分支而非主干。"
+     ]
+    }
+   }
+  }
+ ]
+}

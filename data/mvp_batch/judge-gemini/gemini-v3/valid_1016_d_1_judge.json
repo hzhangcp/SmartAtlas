@@ -1,0 +1,123 @@
+{
+ "case": "valid_1016_d_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 39,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2306,
+      "completion_tokens": 36,
+      "total_tokens": 4276
+     },
+     "timestamp": "2026-09-21T23:33:18+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 61,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1927,
+      "completion_tokens": 205,
+      "total_tokens": 4033
+     },
+     "timestamp": "2026-09-21T23:32:46+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "slice_summary 中出现“该图像为逆时针旋转90度的胸部横断面CT（左侧为背侧，右侧为腹侧，上方为左侧，下方为右侧）”的严重幻觉。标准医学影像不应有此种违背放射学惯例的旋转，且该描述与各结构正常的解剖方位描述（如“左肺上叶位于左侧胸腔前部”）相矛盾。",
+      "“主动脉”与“升主动脉”作为并列结构出现时命名略显含糊。在标准解剖中，升主动脉是主动脉的一部分；若此处的“主动脉”特指主动脉弓或降主动脉，应在命名或描述中予以明确区分。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 68,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1299,
+      "completion_tokens": 190,
+      "total_tokens": 3238
+     },
+     "timestamp": "2026-09-21T23:32:26+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 4,
+     "teaching_quality": 5,
+     "issues": [
+      "气管与食管在真实解剖中紧密相邻，受限于几何事实输入描述为“未与其他结构直接接触”，略显机械，但在教学说明中进行了有效弥补。",
+      "在主动脉弓层面，通常右肺下叶（背段）也已出现，但输出中仅提及左肺下叶，可能存在右肺下叶的结构遗漏。",
+      "aorta与ascending_aorta同时出现且相邻，提示层面处于主动脉弓与升主动脉的移行区，虽然教学说明中较好地解释了这一关系，但在实际阅片中通常将此层面统称为主动脉弓层面或主肺动脉窗上缘。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 75,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2235,
+      "completion_tokens": 120,
+      "total_tokens": 4819
+     },
+     "timestamp": "2026-09-21T23:32:04+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "总结部分提到“该层面为主动脉弓上层面”，但由于层面中同时出现了升主动脉（ascending_aorta）和主动脉（aorta，此处指代弓部或降部），严格来说这属于主动脉弓层面（三大分支起始部），表述为“主动脉弓上层面”略有瑕疵，但不影响整体理解。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 91,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1417,
+      "completion_tokens": 168,
+      "total_tokens": 3008
+     },
+     "timestamp": "2026-09-21T23:31:42+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "slice_summary中臆造了'图像显示方向与标准横断面不同（相当于逆时针旋转了90度）'的描述，严重违背放射学常规，属于严重的幻觉。该描述将横断面与矢状面的方位特征混淆，会严重误导住院医师。",
+      "解剖常识表述不妥：描述气管与食管、甲状腺与气管'无直接接触'，虽然可能是基于体素距离的严格计算，但在真实解剖中气管膜部与食管前壁、甲状腺与气管通常紧密贴合，此表述与临床解剖常识相悖。"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "case": "valid_1010_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 53,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2588,
+      "completion_tokens": 144,
+      "total_tokens": 5560
+     },
+     "timestamp": "2026-09-21T23:31:03+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "主动脉(aorta)的图像方位描述存在轻微逻辑矛盾：根据总结中设定的非标准体位（图像左侧为背侧，右侧为腹侧，上方为左侧），脊柱位于背侧（图像左侧），主动脉位于脊柱的左前方（即偏腹侧、偏左侧），因此在图像上应对应脊柱的‘右上方’，而非描述中的‘左上方’（左上方意味着偏背侧）。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 81,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2243,
+      "completion_tokens": 274,
+      "total_tokens": 5173
+     },
+     "timestamp": "2026-09-21T23:30:37+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "严重影像学常识错误：slice_summary 中描述“图像显示背侧朝上，腹侧朝下”完全违背了标准CT轴位图像的显示惯例。标准医学影像中，轴位图像应为腹侧（前）朝上，背侧（后）朝下。",
+      "解剖概念与描述不一致：“主动脉”(aorta) 的毗邻事实中包含了前方的“升主动脉”、“上腔静脉”以及后方的“食管”、“左肺下叶”，这说明该标签可能涵盖了主动脉弓及降主动脉。但在 teaching_note 中仅将其局限性地称为“降主动脉”，而降主动脉在解剖上并不与升主动脉和上腔静脉紧邻，容易引起误解。",
+      "遗漏重要毗邻关系描述：几何事实中明确指出了“左肺上叶”与“右肺上叶”相邻（即形成前接合线），但在“左肺上叶”的 spatial_note 中遗漏了对这一重要空间关系的文字描述。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 88,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1579,
+      "completion_tokens": 113,
+      "total_tokens": 3274
+     },
+     "timestamp": "2026-09-21T23:30:09+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "关于主动脉与升主动脉的关系，描述中称主动脉'内部包含升主动脉'略显生硬。这可能是由于分割标签的层级关系（整体与部分）所致。在主动脉弓层面，宜直接描述为主动脉弓，或说明升主动脉向后移行形成主动脉弓的过程。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 96,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2633,
+      "completion_tokens": 134,
+      "total_tokens": 4735
+     },
+     "timestamp": "2026-09-21T23:29:52+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "在`ascending_aorta`的spatial_note中表述“升主动脉……并发出头臂干”存在解剖学常识错误。头臂干发自主动脉弓而非升主动脉，即使在影像分割标签上头臂干与升主动脉存在接触（距离0体素），文字描述也应遵循标准解剖学规范，可改为“与头臂干起始部紧密相邻”。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 113,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 186,
+      "total_tokens": 2889
+     },
+     "timestamp": "2026-09-21T23:29:32+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 4,
+     "teaching_quality": 5,
+     "issues": [
+      "层面总结中提到“图像呈逆时针旋转90度显示”，这不符合临床标准CT轴位阅片习惯（通常上方为腹侧/前，下方为背侧/后），虽然可能是特定数据的显示状态，但作为图谱容易对住院医师造成空间定位的困扰。",
+      "该颈胸交界区层面遗漏了颈内静脉（Internal Jugular Vein）这一非常重要的血管结构。",
+      "右侧仅描述了右颈总动脉，未提及右锁骨下动脉、右头臂静脉或头臂干等结构（取决于具体层面高度），两侧大血管的描述略显不对称。"
+     ]
+    }
+   }
+  }
+ ]
+}

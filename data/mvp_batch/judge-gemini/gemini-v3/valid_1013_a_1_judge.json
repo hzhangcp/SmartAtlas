@@ -1,0 +1,131 @@
+{
+ "case": "valid_1013_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 50,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2195,
+      "completion_tokens": 230,
+      "total_tokens": 4426
+     },
+     "timestamp": "2026-09-21T23:31:26+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "层面总结中出现了“图像呈现为旋转90度的特殊视角”的严重幻觉，完全违背了标准CT阅片常识，会严重误导初学者。",
+      "解剖方位错误：右肺中叶位于右肺的前下部，若与上叶在同一层面显示，中叶应在前方，而输出中描述“右肺上叶位于右肺中叶的前方”与解剖常识相悖。",
+      "空间描述中多次出现“距离约X个体素”（如主动脉、食管、脊髓、椎骨等），这种基于体素的表述在临床影像教学中毫无意义，属于生硬的机器幻觉。",
+      "几何事实中并未提供食管、脊髓、椎骨的毗邻关系，模型强行编造了具体的体素距离进行描述，属于过度推断。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 73,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2365,
+      "completion_tokens": 36,
+      "total_tokens": 4741
+     },
+     "timestamp": "2026-09-21T23:31:06+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 75,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2384,
+      "completion_tokens": 271,
+      "total_tokens": 4581
+     },
+     "timestamp": "2026-09-21T23:30:44+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 3,
+     "issues": [
+      "层面总结与包含结构严重矛盾：总结称该层为'轴位CT...上纵隔及肺尖部'，但结构列表中却同时出现了左头臂静脉（上纵隔）与心脏、肺动脉（中下纵隔）。在单一轴位CT层面中不可能同时出现这些上下跨度极大的结构。",
+      "aorta 的毗邻关系在单一轴位层面上存在解剖学矛盾：其被描述为同时毗邻左头臂静脉（主动脉弓上层面）以及升主动脉、肺动脉（主动脉弓下/心底层面）。",
+      "列表中 aorta 和 ascending_aorta 同时存在，且 aorta 毗邻左肺下叶，此处的 aorta 实际应指代降主动脉（descending aorta）或主动脉弓，统称为 aorta 不够精确。",
+      "肺动脉（pulmonary_artery）的空间描述'位于主动脉前方'不够准确，肺动脉干通常位于升主动脉的左侧或左后方，右室流出道才位于最前方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 77,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2186,
+      "completion_tokens": 330,
+      "total_tokens": 5562
+     },
+     "timestamp": "2026-09-21T23:30:22+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "解剖常识错误：`pulmonary_artery`（肺动脉）主干应位于升主动脉的左前方，而非描述中的“左后方”。",
+      "解剖常识错误：`heart`（心脏）整体并非位于肺动脉和升主动脉的后方，实际上右心室位于大血管根部的最前方。",
+      "结构混淆与矛盾：`aorta`的描述将主动脉弓（前方毗邻左头臂静脉）与降主动脉（外侧毗邻左肺下叶）的解剖特征混淆，两者通常不会在同一薄层横断面上同时呈现此种毗邻。",
+      "严重的方位幻觉：`slice_summary`中称“图像左侧为背侧，右侧为腹侧，上方为左侧，下方为右侧”，这完全违背了标准轴位CT的显示习惯（标准为上方腹侧、下方背侧、左侧为右、右侧为左），极易误导初学者。",
+      "描述不准确：上腔静脉（`superior_vena_cava`）与右头臂静脉（`brachiocephalic_vein_right`）主要是上下汇合的延续关系，强行描述为“前后方”关系不符合常规影像解剖认知。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 94,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1496,
+      "completion_tokens": 193,
+      "total_tokens": 3026
+     },
+     "timestamp": "2026-09-21T23:29:50+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 3,
+     "issues": [
+      "严重的解剖常识错误：在胸廓入口（颈胸交界区）层面正常不存在升主动脉。升主动脉位于中纵隔，此处与甲状腺毗邻的血管极可能是头臂干或主动脉弓分支的分割错误。图谱未提示异常反而强行解释，会严重误导初学者。",
+      "空间方位描述错误：右肺上叶应位于右锁骨下动脉的右后方（外后方），而非“左后方”。",
+      "气管与食管的方位描述略欠准确：气管主要位于食管的正前方，虽然解剖上可能微偏右，但描述为“右前方”不够典型。"
+     ]
+    }
+   }
+  }
+ ]
+}

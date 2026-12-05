@@ -1,0 +1,137 @@
+{
+ "case": "valid_1030_a_1",
+ "slices": [
+  {
+   "slice": 53,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1647,
+      "completion_tokens": 248,
+      "total_tokens": 4329
+     },
+     "timestamp": "2026-10-02T16:13:06+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "严重的解剖学常识错误：正常情况下升主动脉位于中纵隔，甲状腺位于颈部，两者不可能直接接触。即使几何事实给出了两者的毗邻（可能为胸骨后甲状腺肿或血管变异/识别错误），教学笔记也不应将其描述为“识别甲状腺解剖关系的核心参照点”，这会严重误导住院医师。",
+      "层面定位与结构冲突：摘要指出该层面位于“胸廓入口水平”，但正常情况下该水平不应出现升主动脉（应为主动脉弓或其分支），图谱未对这一异常现象进行解释或提示。",
+      "方位描述错误：右颈总动脉通常位于气管的右侧或右前方，而非描述中的“右后方”。",
+      "毗邻描述不准确：食管通常位于气管的正后方或稍偏左后方，描述气管“左侧邻食管”不够准确。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 44,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2960,
+      "completion_tokens": 289,
+      "total_tokens": 5726
+     },
+     "timestamp": "2026-10-02T16:13:28+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "右上肺叶（lung_upper_lobe_right）空间描述中“外侧邻头臂静脉右支”错误，头臂静脉应位于肺的内侧（纵隔内）。",
+      "食管（esophagus）空间描述中“右侧为降主动脉”错误，降主动脉应位于食管的左侧或左后方。",
+      "头臂干（brachiocephalic_trunk）空间描述中“上方分出左颈总与左锁骨下动脉”为严重的解剖学常识错误，头臂干正常分支为右颈总动脉和右锁骨下动脉。",
+      "左颈总动脉（common_carotid_left）教学提示中“尚未完全分离头臂干”同样违背基本解剖常识（除非特指主动脉弓变异，但此处作为常规教学提示极具误导性）。",
+      "气管（trachea）定位描述存在矛盾，既称“位于中线偏左”又称“紧邻食管右侧”，实际上气管通常居中或偏右，食管位于其左后方。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 40,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2308,
+      "completion_tokens": 236,
+      "total_tokens": 4142
+     },
+     "timestamp": "2026-10-02T16:13:45+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "左右方位描述严重混乱：左肺上叶被描述为位于‘主动脉右侧’，实际上左肺应位于主动脉左侧；主动脉被描述为‘右前方邻左肺上下叶交界处’，方位完全颠倒。",
+      "食管与主动脉的毗邻关系错误：食管正常位于降主动脉的右侧或右前方，但多处被错误描述为位于‘主动脉左侧’。",
+      "升主动脉毗邻描述违背解剖常识：升主动脉位于纵隔前部，食管位于后纵隔，两者不相邻，但文中描述升主动脉‘左侧邻食管’（实际上升主动脉左侧应为肺动脉干）。",
+      "气管与食管位置关系描述不准确：食管主要位于气管正后方，而非气管的‘右侧’。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 36,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3194,
+      "completion_tokens": 297,
+      "total_tokens": 5742
+     },
+     "timestamp": "2026-10-02T16:14:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "aorta被描述为'降主动脉起始段'，却又在空间描述中'紧邻升主动脉、上腔静脉'，这在解剖学上是矛盾的（降主动脉不与上腔静脉紧邻，能同时紧邻两者的应为主动脉弓）。",
+      "pulmonary_artery（肺动脉）被错误描述为位于心影'右前方'，实际上肺动脉干位于升主动脉的左侧或左前方。",
+      "esophagus（食管）被错误描述为位于主动脉'左侧'，实际上在纵隔内食管通常位于降主动脉的右侧或右前方。",
+      "pulmonary_vein（肺静脉）被描述为'未与任何结构直接接触'，不符合解剖常识（体内血管不可能悬空存在，必然与周围软组织或肺实质相连）。",
+      "heart（心脏）的方位描述混乱，称其被肺动脉和升主动脉在'右前'包绕，实际上肺动脉在左前，且心脏作为大血管的根部，不应被描述为被这些血管'包绕'。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 21,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3331,
+      "completion_tokens": 258,
+      "total_tokens": 6296
+     },
+     "timestamp": "2026-10-02T16:14:30+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "右心室（ventricle_right）方位描述存在严重解剖学常识错误：右心室是心脏最靠前方的腔室（紧贴胸骨后方），而非“位于心脏右后部”。",
+      "食管（esophagus）的毗邻方位描述有误：食管通常位于降主动脉的右前方，而非“主动脉右后方”。",
+      "脊髓（spinal_cord）的描述中使用了MRI专属术语“高信号”来形容脑脊液，在CT解剖图谱中属于明显的术语使用错误。",
+      "血管密度描述不准确：将肺静脉（pulmonary_vein）和下腔静脉（inferior_vena_cava）描述为“低密度管腔影”。在CT上，血管通常表现为软组织密度（平扫）或高密度（增强），“低密度”一般用于描述含气（如支气管）或脂肪结构，容易引起误导。"
+     ]
+    }
+   }
+  }
+ ]
+}

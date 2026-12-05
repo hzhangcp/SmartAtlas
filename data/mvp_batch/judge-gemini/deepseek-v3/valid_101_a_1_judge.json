@@ -1,0 +1,125 @@
+{
+ "case": "valid_101_a_1",
+ "slices": [
+  {
+   "slice": 97,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1581,
+      "completion_tokens": 129,
+      "total_tokens": 3412
+     },
+     "timestamp": "2026-10-02T15:37:39+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "左颈总动脉的 spatial_note 中方位推断有误：图像坐标系中 +y 为患者右侧，中线 y 约在 181 左右。左颈总动脉 y=162，甲状腺中心 y=180，y 较小意味着更靠左，对于左侧结构而言应为偏外侧，而非描述中的‘内侧’。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 81,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2907,
+      "completion_tokens": 209,
+      "total_tokens": 6762
+     },
+     "timestamp": "2026-10-02T15:38:11+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "气管的教学提示中提到“后方以气管食管沟与食管相邻”，解剖上气管后壁（膜部）直接与食管前壁相邻，气管食管沟位于两者交界的侧方（喉返神经走行处），表述略欠准确。",
+      "头臂干的空间描述中提到“起自升主动脉/主动脉弓”，标准解剖学中头臂干明确起自主动脉弓，不应包含升主动脉。",
+      "左头臂静脉的空间描述中提到“汇入右头臂静脉/上腔静脉”，解剖上应为左、右头臂静脉汇合形成上腔静脉，而非左头臂静脉汇入右头臂静脉。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 72,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1622,
+      "completion_tokens": 274,
+      "total_tokens": 3632
+     },
+     "timestamp": "2026-10-02T15:38:28+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "气管与食管的相对方位描述错误：解剖上气管应位于食管前方，而 spatial_note 中描述为'位于图像坐标中食管的右侧/略偏下'，与解剖常识严重矛盾。",
+      "右肺上叶与上腔静脉的相对方位描述错误：解剖上右肺上叶应位于上腔静脉的右侧（外侧），而描述为'左下方'；同理，上腔静脉被错误描述为位于右肺上叶的'右上方'。",
+      "左肺上叶与下叶的相对位置描述错误：解剖上左肺上叶主要位于下叶的前上方，而描述中称其位于下叶的'右侧/外侧'。",
+      "空间方位推断逻辑存在系统性错误：spatial_note 完全依赖于未校准的图像坐标系 (x,y) 数值大小来生硬推断'上下左右'，未结合真实的医学影像解剖方位（前后左右），导致大量方位描述误导读者。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 62,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2155,
+      "completion_tokens": 36,
+      "total_tokens": 3438
+     },
+     "timestamp": "2026-10-02T15:38:39+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 40,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2470,
+      "completion_tokens": 263,
+      "total_tokens": 4559
+     },
+     "timestamp": "2026-10-02T15:38:59+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "坐标轴映射与解剖常识严重矛盾：根据提供的坐标数据，y轴实际代表左右方向（左肺y值约80-100，右肺y值约260-280），x轴代表前后方向（前部的上/中叶x值约190，后部的下叶x值约110-120）。但文本将x解释为向右、y解释为向下，导致方位描述完全混乱。",
+      "解剖方位描述荒谬：受错误坐标系映射影响，同侧肺叶被描述为分布在图像两侧（如左肺上叶在'图像右上方'，左肺下叶在'图像左中上部'），这在解剖学上是不可能的。",
+      "心脏各腔室的方位描述同样受错误坐标系影响，如左心室被描述为'中上偏右'，右心室被描述为'右侧'，未能正确反映四腔心层面的真实解剖排布。"
+     ]
+    }
+   }
+  }
+ ]
+}

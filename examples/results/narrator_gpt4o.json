@@ -1,0 +1,87 @@
+{
+ "n_cases": 50,
+ "n_slices_paired": 249,
+ "subset_rule": "gpt-4o-mini-v3 全部 50 例（排序后 *_B3.json），未超过 50 例上限，无子集裁剪；配对单元=(case, slice)",
+ "judge_model": "gpt-4o-mini",
+ "gpt4o_v3": {
+  "accuracy": {
+   "mean": 4.064,
+   "pct_ge4": 0.7671
+  },
+  "completeness": {
+   "mean": 4.068,
+   "pct_ge4": 0.7711
+  },
+  "teaching_quality": {
+   "mean": 4.301,
+   "pct_ge4": 1.0
+  }
+ },
+ "gpt4omini_v3_same_subset": {
+  "accuracy": {
+   "mean": 3.863,
+   "pct_ge4": 0.7189
+  },
+  "completeness": {
+   "mean": 3.871,
+   "pct_ge4": 0.7269
+  },
+  "teaching_quality": {
+   "mean": 4.193,
+   "pct_ge4": 0.992
+  }
+ },
+ "paired_tests": {
+  "accuracy": {
+   "diff_pct_ge4": 0.0482,
+   "pct_ge4_boot95CI": [
+    0.0,
+    0.0964
+   ],
+   "diff_mean": 0.201,
+   "mean_boot95CI": [
+    0.1285,
+    0.2771
+   ],
+   "mcnemar": {
+    "n_gpt4o_ge4_mini_lt4": 25,
+    "n_gpt4o_lt4_mini_ge4": 13,
+    "p_exact": 0.073
+   }
+  },
+  "completeness": {
+   "diff_pct_ge4": 0.0442,
+   "pct_ge4_boot95CI": [
+    0.0,
+    0.0924
+   ],
+   "diff_mean": 0.197,
+   "mean_boot95CI": [
+    0.1245,
+    0.2691
+   ],
+   "mcnemar": {
+    "n_gpt4o_ge4_mini_lt4": 23,
+    "n_gpt4o_lt4_mini_ge4": 12,
+    "p_exact": 0.0895
+   }
+  },
+  "teaching_quality": {
+   "diff_pct_ge4": 0.008,
+   "pct_ge4_boot95CI": [
+    0.0,
+    0.0201
+   ],
+   "diff_mean": 0.108,
+   "mean_boot95CI": [
+    0.0522,
+    0.1647
+   ],
+   "mcnemar": {
+    "n_gpt4o_ge4_mini_lt4": 2,
+    "n_gpt4o_lt4_mini_ge4": 0,
+    "p_exact": 0.5
+   }
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "case": "valid_1006_c_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 39,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1888,
+      "completion_tokens": 158,
+      "total_tokens": 3650
+     },
+     "timestamp": "2026-09-21T23:29:20+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "食管的空间描述中出现了“距离1.4体素”的表述，属于底层计算数据泄露，不符合临床解剖学图谱的专业表述习惯。",
+      "层面总结及脊髓的空间描述中强调了“图像顺时针旋转90度”、“图像最左侧”等非标准图像坐标系信息。教学图谱应统一使用标准人体解剖方位（前、后、左、右）进行描述，避免因图像预处理带来的非标准体位干扰初学者建立正确的空间认知。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 60,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1879,
+      "completion_tokens": 206,
+      "total_tokens": 4235
+     },
+     "timestamp": "2026-09-21T23:29:04+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "aorta（此处结合上下文应指降主动脉）的空间描述“位于气管和食管左前方”违背解剖学常识，降主动脉应位于气管和食管的左后方。",
+      "esophagus的空间描述“位于主动脉右后方”违背解剖学常识，食管应位于降主动脉的右前方。",
+      "trachea和superior_vena_cava的空间描述中出现了具体的体素距离（如“距离1.0体素”、“距离2.0体素”），但给定的几何事实中并未包含距离信息，属于无中生有的幻觉。",
+      "superior_vena_cava未在给定的几何事实列表中出现，属于模型自行添加的结构。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 65,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1742,
+      "completion_tokens": 284,
+      "total_tokens": 3463
+     },
+     "timestamp": "2026-09-21T23:28:41+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "层面总结中关于图像方位的描述（'图像顺时针旋转90度显示，左侧为后，右侧为前，上方为左侧，下方为右侧'）严重违背标准CT阅片习惯（标准轴位图像应为上方为前，下方为后，左侧为右，右侧为左），属于严重的常识错误，会严重误导初学者。",
+      "在主肺动脉层面，升主动脉与降主动脉（aorta）通常不直接接触。虽然几何事实中给出了两者的毗邻对，但将其生硬解释为'直接接触'不符合真实解剖，这可能是由于分割掩膜在主动脉弓下方的重叠或误分割所致，教学提示中未作合理说明或纠正。",
+      "层面总结定位为'主动脉根部及主肺动脉层面'，但对心脏与肺动脉的毗邻描述（'位于纵隔前中部，与后方的肺动脉直接接触'）过于笼统，未能准确反映该层面右心室流出道与主肺动脉的典型解剖延续关系。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 70,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1971,
+      "completion_tokens": 36,
+      "total_tokens": 3974
+     },
+     "timestamp": "2026-09-21T23:28:19+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 82,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1151,
+      "completion_tokens": 92,
+      "total_tokens": 2076
+     },
+     "timestamp": "2026-09-21T23:28:02+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 3,
+     "teaching_quality": 4,
+     "issues": [
+      "遗漏了右颈总动脉（common_carotid_right），仅描述了左颈总动脉，双侧重要结构不对称。",
+      "遗漏了颈胸交界区重要的静脉系统（如颈内静脉、锁骨下静脉或头臂静脉），这些是该层面不可或缺的解剖标志。"
+     ]
+    }
+   }
+  }
+ ]
+}

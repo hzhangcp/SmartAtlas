@@ -1,0 +1,125 @@
+{
+ "case": "valid_1016_d_1",
+ "slices": [
+  {
+   "slice": 91,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1935,
+      "completion_tokens": 36,
+      "total_tokens": 3612
+     },
+     "timestamp": "2026-10-02T15:31:55+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 5,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": []
+    }
+   }
+  },
+  {
+   "slice": 75,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2720,
+      "completion_tokens": 222,
+      "total_tokens": 6839
+     },
+     "timestamp": "2026-10-02T15:32:29+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "空间方位描述（如“图像右上方”）是基于像素坐标(x,y)数值大小的机械翻译。从胸骨(x=240)和椎骨(x=112)的坐标关系看，本数据的x轴实际对应前后方向（前大后小），y轴对应左右方向。直接使用“图像右上方”等表述与真实的解剖方位（前/后/左/右）脱节，建议结合解剖常识将坐标差转化为真实的解剖方位。",
+      "右肺上叶与右头臂静脉邻近的肺段在这一较高层面（上纵隔/头臂静脉层面）通常为尖段（S1）而非前段（S3），教学提示中提到“前段”略有不准确，但属于 minor 瑕疵。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 68,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1414,
+      "completion_tokens": 241,
+      "total_tokens": 6862
+     },
+     "timestamp": "2026-10-02T15:33:14+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "食管的教学提示中提到“食管位于主动脉前方”，但在当前层面（主动脉弓/升主动脉水平），主动脉结构实际位于食管前方。食管位于降主动脉前方是更低层面的解剖关系，此处表述不够严谨且与当前层面的空间坐标矛盾。",
+      "空间描述中指出升主动脉“位于纵隔前部偏左”，虽然这忠实于给定的坐标数据，但在正常解剖中升主动脉通常位于中线或偏右。底层分割数据可能存在偏差，直接描述为“偏左”可能会对初学者造成轻微误导。",
+      "结构列表中同时出现了“aorta”和“ascending_aorta”，从坐标和毗邻关系推测此处的“aorta”应为主动脉弓，但命名仅为“aorta”略显笼统，教学提示中未明确区分其具体分段。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 61,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2600,
+      "completion_tokens": 97,
+      "total_tokens": 8676
+     },
+     "timestamp": "2026-10-02T15:34:04+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "‘aorta’（主动脉）的描述存在前后矛盾：空间定位（spatial_note）中描述其‘居中偏前’，而教学提示（teaching_note）中又称其‘恒定位于气管左后方’。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 39,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2541,
+      "completion_tokens": 265,
+      "total_tokens": 8574
+     },
+     "timestamp": "2026-10-02T15:34:52+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "脊髓的方位描述错误：spatial_note中称脊髓“位于椎体的左上方”，解剖上脊髓位于椎管内，应在椎体的后方（图像下方）。",
+      "右肺中叶的方位描述错误：spatial_note中称右肺中叶“位于右肺下叶的右下方”，解剖上右肺中叶应位于右肺下叶的前方（图像上方）。",
+      "右心室的方位描述错误：spatial_note中称右心室“位于心脏的右下方”，解剖上右心室位于心脏的最前方，在图像上应为左上方。",
+      "降主动脉的方位描述错误：spatial_note中称降主动脉位于左肺下叶的“下方”，实际上降主动脉位于左肺下叶的内侧。",
+      "空间方位描述整体存在系统性偏差，可能是由于坐标系解析错误（将前后坐标与左右坐标混淆）导致多处结构的相对位置描述与解剖常识严重不符。"
+     ]
+    }
+   }
+  }
+ ]
+}

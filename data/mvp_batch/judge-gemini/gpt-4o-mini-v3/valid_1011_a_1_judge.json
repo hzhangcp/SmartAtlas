@@ -1,0 +1,139 @@
+{
+ "case": "valid_1011_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 33,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2211,
+      "completion_tokens": 336,
+      "total_tokens": 3732
+     },
+     "timestamp": "2026-09-21T23:05:11+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 1,
+     "issues": [
+      "严重解剖常识错误：描述'脊髓位于椎骨的前方'、'椎骨位于脊髓的后方'完全错误。脊髓应位于椎管内，椎体位于脊髓的前方。",
+      "解剖方位描述不准确：右心室通常是心脏最靠前（胸骨后）的结构，描述为'位于心脏的右侧'不准确，右心房才主要构成心脏右缘。",
+      "概念层级混淆：将'心脏'与具体的'心房/心室'并列作为毗邻，且描述'左心房最近邻为心脏'，在解剖逻辑上心房心室本身就是心脏的组成部分，不应作为外部毗邻来描述。",
+      "主动脉与升主动脉的关系描述不妥：描述'主动脉位于升主动脉的下方'，实际上升主动脉是主动脉的一部分。在CT横断面上通常区分升主动脉（靠前）和降主动脉（靠后）。",
+      "教学说明毫无信息量：所有结构的 teaching_note 均为'是...的重要组成部分'、'需注意其影像学表现'、'对诊断至关重要'等模板化废话，完全没有提供影像学上的辨认要点（如形态、密度、关键毗邻标志），对住院医师无实际教学价值。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 44,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1664,
+      "completion_tokens": 280,
+      "total_tokens": 3162
+     },
+     "timestamp": "2026-09-21T23:04:56+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "语言表达生硬，存在大量'位于[结构名]'的语病（如'位于气管'、'位于心脏'）。",
+      "空间描述（如'距离约1个体素'、'稍偏中间偏上方'）过于机械，缺乏解剖学意义，对临床读片无帮助。",
+      "教学提示脱离CT横断面实际，如主动脉和肺动脉的'向上/向肺部延伸的路径'在单层CT上无法直接观察，应描述其横断面形态和毗邻。",
+      "遗漏了部分几何事实中的毗邻关系，如上腔静脉与升主动脉的毗邻，以及升主动脉与主动脉/肺动脉的毗邻在各自的adjacent_to列表中未完整体现。",
+      "解剖常识表述不准确：脊髓位于'椎管'内，而非'椎骨'内。",
+      "结构命名重叠且未加区分：同时出现aorta和ascending_aorta，未明确aorta在此处具体指代（如降主动脉），容易引起混淆。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 46,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1621,
+      "completion_tokens": 216,
+      "total_tokens": 3007
+     },
+     "timestamp": "2026-09-21T23:04:41+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "空间描述中大量使用“距离约X个体素”，不符合临床影像解剖学描述习惯，对医生和学生无实际参考价值。",
+      "教学提示过于笼统（如“心脏是循环系统的核心”、“左上肺叶是肺部解剖的重要组成部分”），缺乏针对CT影像上如何辨认该结构的具体要点（如形态、密度、关键毗邻标志、叶间裂等）。",
+      "结构命名中 `aorta` 和 `ascending_aorta` 同时出现，未明确 `aorta` 在此具体指代主动脉弓还是降主动脉，容易造成概念混淆。",
+      "气管与食管的毗邻关系未在给定的几何事实中提供，虽解剖学上正确，但属于系统自行生成的未验证信息。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 49,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1918,
+      "completion_tokens": 215,
+      "total_tokens": 3425
+     },
+     "timestamp": "2026-09-21T23:04:27+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "脊髓与椎骨的空间关系描述存在严重解剖学常识错误：脊髓位于椎管内，被椎骨包绕，而非'位于椎骨的前方'，椎骨也不仅仅'位于脊髓的后方'。",
+      "解剖学上头臂干和左颈总动脉发自主动脉弓，输出中描述其与'升主动脉'接触，可能存在结构命名或识别的混淆（通常在主动脉弓层面）。",
+      "教学提示过于笼统，缺乏具体的影像学辨认要点，大量使用'XX是重要结构，需注意其关系'等套话，无实际教学价值。",
+      "空间距离使用'体素'作为单位，不符合临床影像学描述习惯，对住院医师缺乏直观参考意义。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 58,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 754,
+      "completion_tokens": 151,
+      "total_tokens": 2095
+     },
+     "timestamp": "2026-09-21T23:04:11+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "同一CT横断面不可能同时包含甲状腺（颈部）和心脏（中下胸部），存在严重的解剖学常识错误。",
+      "右侧颈总动脉的教学提示中要求'注意其脉搏'，在CT影像中无法观察脉搏，属于影像学常识错误。",
+      "脊髓和椎骨的方位描述为'中心偏左'不准确，正常解剖中应位于图像中线偏后方。",
+      "教学提示部分表述过于笼统（如'注意其形态和排列'），缺乏具体的影像学辨认要点（如CT密度、强化特征等）。"
+     ]
+    }
+   }
+  }
+ ]
+}

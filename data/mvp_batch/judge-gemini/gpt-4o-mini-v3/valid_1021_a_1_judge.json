@@ -1,0 +1,137 @@
+{
+ "case": "valid_1021_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 42,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2179,
+      "completion_tokens": 282,
+      "total_tokens": 3735
+     },
+     "timestamp": "2026-09-21T23:10:04+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 3,
+     "teaching_quality": 2,
+     "issues": [
+      "毗邻关系遗漏：食管的 adjacent_to 遗漏了主动脉 (aorta)；右下肺叶和下腔静脉遗漏了相互的毗邻关系；心脏遗漏了与右中肺叶的毗邻。",
+      "方位描述不准确：食管描述为'位于右下肺叶的后方'不符合解剖常识，食管应位于其内侧；主动脉描述为'位于左下肺叶的前方'不准确，降主动脉通常位于左下肺叶的内侧；左心房描述为'位于心脏的左侧'不准确，左心房是心脏最靠后的腔室。",
+      "教学提示过于笼统：所有的 teaching_note 均为'XX是XX的重要组成部分/核心'等废话，缺乏CT影像上辨认该结构的具体形态、密度或解剖标志要点。",
+      "表述生硬：空间描述中直接输出了像素坐标（如'中心坐标为(240.6, 122.0)'），对临床教学和阅片毫无意义。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 69,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1823,
+      "completion_tokens": 261,
+      "total_tokens": 3527
+     },
+     "timestamp": "2026-09-21T23:09:48+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 5,
+     "teaching_quality": 2,
+     "issues": [
+      "空间描述直接暴露了底层算法的体素距离（如“距离约0.0体素”、“距离约2.2体素”），完全不符合解剖学常规描述，属于明显的机器生成痕迹。",
+      "定位描述存在大量无意义的同义反复（如“位于气管”、“位于左侧上肺叶”），且严重缺乏具体的解剖方位词（如前、后、内侧、外侧等）。",
+      "教学要点（teaching_note）高度模板化、表述笼统（如“XX是XX的重要组成部分，临床上常用于评估...”），缺乏针对该层面具体影像学特征和结构辨认要点的指导，对住院医师毫无帮助。",
+      "解剖学术语层级混淆：将“主动脉(aorta)”与“升主动脉(ascending_aorta)”并列且描述为“靠近主动脉”，未明确说明此处的aorta是特指降主动脉还是主动脉弓，容易引起误解。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 80,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1923,
+      "completion_tokens": 406,
+      "total_tokens": 4013
+     },
+     "timestamp": "2026-09-21T23:09:27+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "多个结构的相对方位描述存在严重解剖学错误：例如上腔静脉由左右头臂静脉汇合而成，应位于右头臂静脉的下方而非上方；升主动脉应位于头臂干的下方而非上方；头臂干应位于左颈总动脉的右侧而非上方。",
+      "肺叶与纵隔血管的相对方位描述错误：左锁骨下动脉位于左上肺叶的内侧而非下方；左上肺叶位于左锁骨下动脉的外侧（左侧），描述为‘左侧靠近左锁骨下动脉’易引起误解（实为内侧靠近）；右上肺叶位于上腔静脉等纵隔血管的外侧（右侧），描述为‘右侧靠近上腔静脉’方向反了（应为内侧靠近）。",
+      "脊髓与椎骨的方位描述不准确：脊髓位于椎管内，被椎骨（前方为椎体，后方为椎弓）包绕，简单描述为‘位于椎骨的后方’不准确，应为‘位于椎体的后方’。",
+      "教学提示（teaching_note）内容极度模板化且笼统（如‘XX的识别对于XX至关重要’、‘XX的病变需仔细评估’），缺乏具体的CT影像学辨认要点或解剖标志，对住院医师实际阅片缺乏指导意义。",
+      "图谱中引入了未在几何事实中提供的结构（如气管、食管、胸骨），虽然符合一般解剖常识，但缺乏系统几何事实的支撑，且胸骨与左上肺叶的毗邻描述略显牵强。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 92,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1678,
+      "completion_tokens": 217,
+      "total_tokens": 3383
+     },
+     "timestamp": "2026-09-21T23:09:07+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管的空间描述存在明显的语病与逻辑错误（'位于气管前方'，应为'位于食管前方'）。",
+      "脊椎的空间描述不准确，脊椎（椎体和附件）是包绕脊髓的，而不仅仅是'位于脊髓后方'。",
+      "遗漏了部分系统已确认的几何事实，例如右上肺叶的毗邻结构中未列出右侧头臂静脉，右侧锁骨下动脉的毗邻中未列出上腔静脉。",
+      "教学要点（teaching_note）极其笼统且高度模板化（如反复使用'……的识别对于……至关重要'），缺乏具体的CT影像学特征、密度表现或解剖标志提示，对住院医师实际辨认结构几乎没有帮助。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 98,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1294,
+      "completion_tokens": 198,
+      "total_tokens": 2373
+     },
+     "timestamp": "2026-09-21T23:08:51+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "食管空间位置描述严重错误：解剖常识中食管应位于脊椎（椎体）前方，而非后方。",
+      "气管空间位置描述存在语病：'位于气管前方'表述混乱，应为位于食管前方。",
+      "升主动脉空间位置描述严重错误：正常解剖中升主动脉位于胸腔，不可能在甲状腺上方（即使存在胸骨后甲状腺肿等变异，升主动脉也在其下方）。",
+      "教学提示（teaching_note）过于模板化和笼统，几乎全部重复'通过与某结构的相对位置进行识别'，缺乏如密度、形态、具体方位等实质性的影像学指导信息。"
+     ]
+    }
+   }
+  }
+ ]
+}

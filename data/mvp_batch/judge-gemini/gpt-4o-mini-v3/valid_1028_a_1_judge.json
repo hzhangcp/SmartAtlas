@@ -1,0 +1,137 @@
+{
+ "case": "valid_1028_a_1",
+ "judge_model": "gemini-3.1-pro-preview",
+ "slices": [
+  {
+   "slice": 52,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1831,
+      "completion_tokens": 228,
+      "total_tokens": 3527
+     },
+     "timestamp": "2026-09-21T23:12:16+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "解剖常识错误：描述心脏“位于左右心房之间”，心房和心室是心脏的组成部分，不应作为外部毗邻结构并列描述方位。",
+      "解剖常识错误：描述脊髓“位于脊椎的前方”、脊椎“位于脊髓的后方”。实际上脊髓位于椎管内，椎体位于脊髓前方。",
+      "遗漏给定事实：几何事实中明确了右心房（atrium_right）与右心室（ventricle_right）毗邻，但在右心房的adjacent_to列表中遗漏了右心室。",
+      "表述笼统无信息：所有结构的teaching_note均为空洞的套话（如“是重要组成部分”、“需仔细评估”），缺乏对住院医师辨认结构有实际帮助的影像解剖学要点。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 74,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1559,
+      "completion_tokens": 216,
+      "total_tokens": 3036
+     },
+     "timestamp": "2026-09-21T23:12:01+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "气管的空间描述出现严重逻辑错误（描述为'位于气管上方'）。",
+      "捏造了给定几何事实中未提供的结构（右侧下叶 lung_lower_lobe_right）及其毗邻关系。",
+      "升主动脉（ascending_aorta）的毗邻列表中遗漏了主动脉（aorta），与给定的几何事实矛盾。",
+      "空间描述中直接使用了'0体素距离'、'1体素距离'等算法底层术语，不符合临床影像解剖教学规范。",
+      "教学提示（teaching_note）高度模板化，几乎全部为'XX的识别可通过其与YY的相对位置来确认'，表述笼统，缺乏实际的解剖学特征（如形态、密度、具体方位等）信息。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 82,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1463,
+      "completion_tokens": 173,
+      "total_tokens": 2800
+     },
+     "timestamp": "2026-09-21T23:11:47+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 4,
+     "teaching_quality": 2,
+     "issues": [
+      "脊髓与椎骨的空间关系描述存在严重解剖学错误：脊髓位于椎管内，被椎骨包绕，而非位于椎骨前方。",
+      "椎骨与脊髓的空间关系描述错误：椎体位于脊髓前方，椎弓等附件位于后方和两侧，不能简单描述为位于脊髓后方。",
+      "主动脉与升主动脉的概念和空间关系描述混乱：升主动脉是主动脉的一部分，将两者并列且称升主动脉位于主动脉上方不符合解剖学常识。",
+      "所有结构的教学要点均极其笼统（如是重要组成部分、需注意其病变），缺乏影像学辨认要点，对住院医师无实际指导意义。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 90,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1707,
+      "completion_tokens": 192,
+      "total_tokens": 2978
+     },
+     "timestamp": "2026-09-21T23:11:34+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 1,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "空间描述存在严重的自我引用错误（如'气管位于气管的前方'、'主动脉位于主动脉的上方'），完全违背基本逻辑和解剖常识。",
+      "教学要点（teaching_note）表述极其笼统，通篇使用'对于...至关重要/非常重要'的套话，缺乏任何有助于住院医师在CT上辨认该结构的具体影像学特征或解剖标志。",
+      "输出了大量未在几何事实中提供的结构（如气管、食管、胸骨、右下肺叶），并且捏造了具体的体素距离（如'距离约2.2体素'），存在严重的AI幻觉。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 104,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1104,
+      "completion_tokens": 268,
+      "total_tokens": 3478
+     },
+     "timestamp": "2026-09-21T23:11:21+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 3,
+     "teaching_quality": 1,
+     "issues": [
+      "解剖学常识错误：左锁骨下动脉在胸廓入口处跨过胸膜顶，应位于左上肺叶（肺尖）的上方或内上方，而非“下方”。",
+      "解剖描述不准确：脊髓位于脊椎的椎管内，脊椎（包括椎弓根和椎板）包绕脊髓，不能简单描述为“脊椎位于脊髓前方”（仅椎体在前方）。",
+      "空间描述不当：使用“个体素”（voxels）作为距离单位不符合临床影像解剖学规范，且随图像分辨率变化，无实际参考价值。",
+      "教学要点笼统无信息：所有 teaching_note 均采用“XX的解剖位置对于XX评估非常重要/至关重要”的模板化句式，缺乏具体的影像辨认技巧、密度特征或解剖标志提示，对住院医师毫无帮助。",
+      "右锁骨下动脉的空间描述“距离右侧结构较远”语义模糊，缺乏明确的解剖参照。"
+     ]
+    }
+   }
+  }
+ ]
+}

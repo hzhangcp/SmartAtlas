@@ -1,0 +1,256 @@
+{
+  "experiment": "Reconciled independent-holdout unique-canonical-name sensitivity",
+  "no_api_calls": true,
+  "no_gpu": true,
+  "definition": "Both raw names must resolve to exactly one canonical class. Multi-candidate/coarse names are unresolved and enter the all-claim denominator as failures.",
+  "arms": {
+    "volume": {
+      "micro": {
+        "structure_recall": 0.6800239234449761,
+        "relation_precision": 0.511002444987775,
+        "relation_recall": 0.3480432972522898,
+        "relation_f1": 0.4140663694898465,
+        "target_structures": 3344,
+        "predicted_structures": 2551,
+        "covered_structures": 2274,
+        "target_pairs": 2402,
+        "predicted_pairs": 1636,
+        "true_positive_claims": 836,
+        "covered_target_pairs": 836,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 8,
+        "unmatched_anchor_resolved_claims": 8,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "micro_ci95": {
+        "structure_recall": [
+          0.6669699658091377,
+          0.692401042473874
+        ],
+        "relation_precision": [
+          0.47368342262842733,
+          0.5472520085722805
+        ],
+        "relation_recall": [
+          0.3304490708253684,
+          0.3652077694228083
+        ],
+        "relation_f1": [
+          0.3902556604601154,
+          0.43648867163308197
+        ]
+      },
+      "patient_macro": {
+        "structure_recall": 0.6795405286528948,
+        "relation_precision": 0.5096874934003541,
+        "relation_recall": 0.3439752680806659,
+        "relation_f1": 0.40793541562818414,
+        "relation_f1_patient_quantiles": {
+          "q25": 0.37003105590062113,
+          "median": 0.41763565891472865,
+          "q75": 0.46808510638297873
+        },
+        "zero_division": "0 for patient-level macro metrics"
+      },
+      "all_claim": {
+        "raw_claims": 1644,
+        "resolved_claims_at_reference_anchors": 1636,
+        "unresolved_claims_at_reference_anchors": 0,
+        "undecidable_resolved_claims_at_ts_only_anchors": 8,
+        "unresolved_claims_at_ts_only_anchors": 0,
+        "true_positive_claims": 836,
+        "false_positive_resolved_claims": 800,
+        "reference_target_pairs": 2402,
+        "covered_target_pairs": 836,
+        "all_claim_precision": 0.5085158150851582
+      },
+      "all_claim_ci95": [
+        0.46908350319913933,
+        0.5461123366631282
+      ]
+    },
+    "e5": {
+      "micro": {
+        "structure_recall": 0.3998205741626794,
+        "relation_precision": 0.24678837052062205,
+        "relation_recall": 0.1511240632805995,
+        "relation_f1": 0.18745662691257187,
+        "target_structures": 3344,
+        "predicted_structures": 1453,
+        "covered_structures": 1337,
+        "target_pairs": 2402,
+        "predicted_pairs": 1479,
+        "true_positive_claims": 365,
+        "covered_target_pairs": 363,
+        "unresolved_claims": 652,
+        "unmatched_anchor_raw_claims": 0,
+        "unmatched_anchor_resolved_claims": 0,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "micro_ci95": {
+        "structure_recall": [
+          0.38011338446038906,
+          0.4195875607128029
+        ],
+        "relation_precision": [
+          0.22350355487021067,
+          0.269375121124031
+        ],
+        "relation_recall": [
+          0.13364640620250307,
+          0.16850141729392962
+        ],
+        "relation_f1": [
+          0.1683374160489382,
+          0.20602670756193064
+        ]
+      },
+      "patient_macro": {
+        "structure_recall": 0.40307634220600114,
+        "relation_precision": 0.24126000865237585,
+        "relation_recall": 0.15019327075265346,
+        "relation_f1": 0.1816064753555748,
+        "relation_f1_patient_quantiles": {
+          "q25": 0.1529865506329114,
+          "median": 0.17462910031305295,
+          "q75": 0.2444444444444445
+        },
+        "zero_division": "0 for patient-level macro metrics"
+      },
+      "all_claim": {
+        "raw_claims": 2131,
+        "resolved_claims_at_reference_anchors": 1479,
+        "unresolved_claims_at_reference_anchors": 652,
+        "undecidable_resolved_claims_at_ts_only_anchors": 0,
+        "unresolved_claims_at_ts_only_anchors": 0,
+        "true_positive_claims": 365,
+        "false_positive_resolved_claims": 1114,
+        "reference_target_pairs": 2402,
+        "covered_target_pairs": 363,
+        "all_claim_precision": 0.1712810886907555
+      },
+      "all_claim_ci95": [
+        0.1520994395776097,
+        0.18984474682792524
+      ]
+    },
+    "template": {
+      "micro": {
+        "structure_recall": 0.6800239234449761,
+        "relation_precision": 0.5496872828353023,
+        "relation_recall": 0.3293089092422981,
+        "relation_f1": 0.41187190835719867,
+        "target_structures": 3344,
+        "predicted_structures": 2551,
+        "covered_structures": 2274,
+        "target_pairs": 2402,
+        "predicted_pairs": 1439,
+        "true_positive_claims": 791,
+        "covered_target_pairs": 791,
+        "unresolved_claims": 0,
+        "unmatched_anchor_raw_claims": 7,
+        "unmatched_anchor_resolved_claims": 7,
+        "unmatched_anchor_unresolved_claims": 0
+      },
+      "micro_ci95": {
+        "structure_recall": [
+          0.6669699658091377,
+          0.692401042473874
+        ],
+        "relation_precision": [
+          0.5096487313905465,
+          0.5889527642569822
+        ],
+        "relation_recall": [
+          0.3102848810591175,
+          0.3474089893344467
+        ],
+        "relation_f1": [
+          0.38690468000628986,
+          0.43520180970675176
+        ]
+      },
+      "patient_macro": {
+        "structure_recall": 0.6795405286528948,
+        "relation_precision": 0.5475777363896852,
+        "relation_recall": 0.3235438600297283,
+        "relation_f1": 0.40393619969030914,
+        "relation_f1_patient_quantiles": {
+          "q25": 0.353677447939743,
+          "median": 0.41376003835550756,
+          "q75": 0.4728194103194103
+        },
+        "zero_division": "0 for patient-level macro metrics"
+      },
+      "all_claim": {
+        "raw_claims": 1446,
+        "resolved_claims_at_reference_anchors": 1439,
+        "unresolved_claims_at_reference_anchors": 0,
+        "undecidable_resolved_claims_at_ts_only_anchors": 7,
+        "unresolved_claims_at_ts_only_anchors": 0,
+        "true_positive_claims": 791,
+        "false_positive_resolved_claims": 648,
+        "reference_target_pairs": 2402,
+        "covered_target_pairs": 791,
+        "all_claim_precision": 0.5470262793914247
+      },
+      "all_claim_ci95": [
+        0.5054937051295391,
+        0.5874376289531785
+      ]
+    }
+  },
+  "paired_unique_minus_standard": {
+    "volume": {
+      "relation_precision_diff_pp": 0.0,
+      "relation_recall_diff_pp": 0.0,
+      "relation_f1_diff_pp": 0.0,
+      "relation_precision_diff_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "relation_recall_diff_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "relation_f1_diff_ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "e5": {
+      "relation_precision_diff_pp": -0.5622293120898098,
+      "relation_recall_diff_pp": -3.7468776019983356,
+      "relation_f1_diff_pp": -2.842757086963127,
+      "relation_precision_diff_ci95_pp": [
+        -1.674381881975536,
+        0.5508858537333123
+      ],
+      "relation_recall_diff_ci95_pp": [
+        -4.615449202350966,
+        -2.943586104527127
+      ],
+      "relation_f1_diff_ci95_pp": [
+        -3.7428405021903477,
+        -1.9808411361418108
+      ]
+    },
+    "template": {
+      "relation_precision_diff_pp": 0.0,
+      "relation_recall_diff_pp": 0.0,
+      "relation_f1_diff_pp": 0.0,
+      "relation_precision_diff_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "relation_recall_diff_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "relation_f1_diff_ci95_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

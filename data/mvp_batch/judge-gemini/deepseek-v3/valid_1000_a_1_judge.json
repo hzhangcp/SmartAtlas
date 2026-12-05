@@ -1,0 +1,128 @@
+{
+ "case": "valid_1000_a_1",
+ "slices": [
+  {
+   "slice": 84,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 1799,
+      "completion_tokens": 126,
+      "total_tokens": 5189
+     },
+     "timestamp": "2026-10-02T15:19:50+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "在'spinal_cord'的空间描述中提到'位于椎体中心略偏前处'。解剖学上脊髓位于椎体（vertebral body）的正后方。此处模型将'vertebrae'（整体椎骨）的几何中心误称为'椎体中心'，导致表述与解剖常识相悖，属于术语使用不当的瑕疵。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 79,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2749,
+      "completion_tokens": 173,
+      "total_tokens": 9585
+     },
+     "timestamp": "2026-10-02T15:20:43+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 4,
+     "issues": [
+      "主动脉的教学要点中提到“辨认左/右锁骨下动脉开口可帮助定位主动脉弓层面”，正常解剖中右锁骨下动脉起自头臂干而非主动脉弓，属于解剖常识错误（尽管输入事实中给定了主动脉与右锁骨下动脉相邻，但不应在教学要点中将其推广为普遍的定位标志）。",
+      "左肺上叶的教学要点描述其“呈前纵隔旁含气区”略显片面，实际上肺上叶在轴位上同样包绕中、后纵隔旁。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 67,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 2173,
+      "completion_tokens": 230,
+      "total_tokens": 4742
+     },
+     "timestamp": "2026-10-02T15:21:06+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 3,
+     "completeness": 4,
+     "teaching_quality": 4,
+     "issues": [
+      "胸骨（sternum）与胸椎（vertebrae）在解剖上分居纵隔前后缘，相距甚远。文本中既描述‘二者分居纵隔的前、后缘，中心相距约125像素’，又称‘表面距离约1.4体素’，存在严重的逻辑矛盾与解剖学常识错误（即使底层几何数据存在误判，文本也不应将其合理化为正常毗邻）。",
+      "主动脉（aorta）与升主动脉（ascending_aorta）的区分略显模糊。根据坐标，两者的中心均位于气管前方，文本推测aorta为‘主动脉（弓部）’是合理的，但未提及该层面通常应存在的降主动脉（可能因分割缺失），容易给初学者造成纵隔内主动脉分布的认知遗漏。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 55,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3243,
+      "completion_tokens": 183,
+      "total_tokens": 8498
+     },
+     "timestamp": "2026-10-02T15:21:47+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 4,
+     "completeness": 5,
+     "teaching_quality": 5,
+     "issues": [
+      "slice_summary 中描述的纵隔结构腹背侧顺序（气管 -> 主动脉弓-降主动脉 -> 食管）与实际坐标（主动脉 x=162.9，气管 x=148.0，主动脉应在气管腹侧）相矛盾。",
+      "aorta 的 spatial_note 中称其位于“偏背侧（主动脉弓—降主动脉近段）”，但又指出“其背侧为气管与食管”，存在表述上的逻辑矛盾。根据坐标，该结构中心在气管腹侧，更符合主动脉弓前中段的位置，而非降主动脉。"
+     ]
+    }
+   }
+  },
+  {
+   "slice": 35,
+   "judge": {
+    "meta": {
+     "model": "gemini-3.1-pro-preview",
+     "usage": {
+      "prompt_tokens": 3099,
+      "completion_tokens": 285,
+      "total_tokens": 5929
+     },
+     "timestamp": "2026-10-02T15:22:13+0800",
+     "structured_output_mode": "json_schema"
+    },
+    "result": {
+     "accuracy": 2,
+     "completeness": 5,
+     "teaching_quality": 3,
+     "issues": [
+      "空间方位描述存在系统性的严重错误，未能正确遵循标准放射学惯例（图像上方为前，下方为后，图像左侧为患者右侧，图像右侧为患者左侧）。",
+      "脊髓 (spinal_cord) 和椎体 (vertebrae) 位于后正中，在轴位图像上应为中下部，却被错误描述为“位于图像左侧”。",
+      "右肺中叶 (lung_middle_lobe_right) 位于患者右前，应在图像左侧偏上，却被描述为“位于图像右下”。",
+      "左肺下叶 (lung_lower_lobe_left) 位于患者左后，应在图像右下，却被描述为“中上偏左”。",
+      "右肺下叶 (lung_lower_lobe_right) 位于患者右后，应在图像左下，却被描述为“中下偏左”。",
+      "坐标到文本方位的映射逻辑完全混乱，导致大部分结构的空间定位提示不仅无助于辨认，反而会严重误导初学者。"
+     ]
+    }
+   }
+  }
+ ]
+}
