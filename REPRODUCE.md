@@ -115,6 +115,7 @@ evaluations below.
 | Unique-canonical-name sensitivity | `tools/a_holdout_unique_name_sensitivity.py` | `data/holdout_a/unique_name_sensitivity.json` |
 | Geometry-fact ablation | `tools/a_holdout_geometry_ablation.py --phase evaluate` | `data/holdout_a/geometry_ablation_results.json` |
 | Free-text direction rules | `tools/a_holdout_freetext_direction_audit.py` | `data/holdout_a/freetext_direction_summary.json` and `.jsonl` claims |
+| Post-audit filtered structured outputs | `tools/a_holdout_filtered_output.py` | `data/holdout_a/filtered_output_results.json` and two filtered per-case directories |
 
 The shared-reference and geometry-ablation generation phases require OpenAI API
 access. Their 50-case/244-row outputs are included, so `--phase evaluate` is
@@ -132,4 +133,4 @@ modifier exclusion.
 The row manifest contains 250 patient × proxy positions: 249 shared and one
 TS-only. Per-level target pairs and exact/mismatched-z strata each sum to 2,402.
 Raw-claim totals in the manifest equal the pooled all-claim totals for every
-arm. The release includes 11 core tests and 5 additional grammar/ablation tests.
+arm. The release includes 17 core tests and 5 additional grammar/ablation tests.

@@ -62,6 +62,8 @@ After merged-proxy reconciliation, 249 reference and 250 TS patient × proxy pos
 
 Shared SmartAtlas minus E5 F1 is +24.33 percentage points [22.45, 26.31]. Shared LLM minus matched-template F1 is −0.75 points [−1.48, −0.03]. Full geometric facts minus the ablated arm yield +20.75 F1 points [19.01, 22.46]. Thus the measured gain is explained primarily by segmentation and deterministic geometry, not by an LLM-specific improvement.
 
+Post-audit filtering removes only structured `adjacent_to` entries that fail the displayed-slice 2D check. Original-volume precision/recall/F1 become 55.27%/32.76%/41.14%; shared-reference values become 66.30%/35.55%/46.29%. Paired F1 changes are −0.27 [−0.87, +0.31] and +0.37 [−0.26, +0.98] points, respectively. Narrative fields remain unchanged.
+
 ### Audit findings
 
 - Whole-volume 3D verification passes 153 claims that fail on the actual displayed slice: 9.70% of 3D-passing claims [8.43, 11.09].
@@ -77,6 +79,7 @@ python tools/a_holdout_reference_slice_arm.py --phase evaluate
 python tools/a_holdout_reference_slice_template.py
 python tools/a_holdout_unique_name_sensitivity.py
 python tools/a_holdout_geometry_ablation.py --phase evaluate
+python tools/a_holdout_filtered_output.py
 ```
 
 The merged-anchor reconciliation (`tools/a_holdout_anchor_reconcile.py`) additionally reads public RadGenome masks. Displayed-slice and free-text audits read TS-generated masks, which can be regenerated from the public CT data. No hosted-model regeneration is needed to inspect the included outputs.
@@ -89,7 +92,7 @@ See `REPRODUCE.md` for the figure/table map, historical analyses, and the indepe
 PYTHONPATH=. .venv/bin/python -m pytest tests/ -q
 ```
 
-The free-text grammar tests use the optional parsing environment described in `REPRODUCE.md`. The release was checked with 11 core tests plus 5 additional grammar/ablation tests.
+The free-text grammar tests use the optional parsing environment described in `REPRODUCE.md`. The release was checked with 17 core tests plus 5 additional grammar/ablation tests.
 
 ## API keys
 

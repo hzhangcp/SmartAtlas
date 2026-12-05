@@ -1,0 +1,917 @@
+{
+  "case": "valid_235_a_1",
+  "model": "gpt-4o-mini",
+  "design": "Post-audit displayed-slice 2D filter; only adjacent_to is modified",
+  "post_freeze_sensitivity": true,
+  "slices": [
+    {
+      "slice": 98,
+      "anchor": "thoracic_inlet",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 801,
+            "prompt_tokens": 9735,
+            "total_tokens": 10536,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "slice_summary": "该层面展示了胸部的主要解剖结构，包括气管、食管、脊髓及大血管等，适合用于理解胸部解剖及其临床相关性。",
+          "structures": [
+            {
+              "name": "lung_upper_lobe_right",
+              "adjacent_to": [],
+              "spatial_note": "位于右侧上肺叶，距离右侧锁骨下动脉约2.2体素。",
+              "teaching_note": "右上肺叶的识别对于肺部疾病的诊断至关重要。"
+            },
+            {
+              "name": "trachea",
+              "adjacent_to": [],
+              "spatial_note": "位于气管前方，距离甲状腺约1.4体素。",
+              "teaching_note": "气管的解剖位置对于气道管理和插管技术非常重要。"
+            },
+            {
+              "name": "esophagus",
+              "adjacent_to": [],
+              "spatial_note": "位于气管后方，距离气管约2.0体素。",
+              "teaching_note": "食管的解剖位置对于吞咽障碍的评估至关重要。"
+            },
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [],
+              "spatial_note": "位于脊柱内，距离食管约22.0体素。",
+              "teaching_note": "脊髓的保护对于神经功能的维持至关重要。"
+            },
+            {
+              "name": "sternum",
+              "adjacent_to": [],
+              "spatial_note": "位于胸骨前方，距离甲状腺约23.8体素。",
+              "teaching_note": "胸骨的解剖位置对于心脏手术和胸部外伤评估非常重要。"
+            },
+            {
+              "name": "common_carotid_left",
+              "adjacent_to": [
+                "thyroid"
+              ],
+              "spatial_note": "位于左侧颈部，距离甲状腺约1.0体素。",
+              "teaching_note": "左侧颈总动脉的识别对于颈部外科手术非常重要。"
+            },
+            {
+              "name": "common_carotid_right",
+              "adjacent_to": [
+                "thyroid"
+              ],
+              "spatial_note": "位于右侧颈部，距离甲状腺约1.0体素。",
+              "teaching_note": "右侧颈总动脉的识别对于颈部外科手术非常重要。"
+            },
+            {
+              "name": "subclavian_artery_left",
+              "adjacent_to": [],
+              "spatial_note": "位于左侧锁骨下，距离左侧颈总动脉约13.0体素。",
+              "teaching_note": "左侧锁骨下动脉的解剖位置对于上肢血管手术非常重要。"
+            },
+            {
+              "name": "subclavian_artery_right",
+              "adjacent_to": [],
+              "spatial_note": "位于右侧锁骨下，距离右上肺叶约2.2体素。",
+              "teaching_note": "右侧锁骨下动脉的解剖位置对于上肢血管手术非常重要。"
+            },
+            {
+              "name": "brachiocephalic_vein_right",
+              "adjacent_to": [],
+              "spatial_note": "位于右侧，距离右侧颈总动脉约3.6体素。",
+              "teaching_note": "右侧头臂静脉的解剖位置对于中心静脉插管非常重要。"
+            },
+            {
+              "name": "thyroid",
+              "adjacent_to": [
+                "common_carotid_left",
+                "common_carotid_right"
+              ],
+              "spatial_note": "位于颈部前方，距离左侧和右侧颈总动脉均约1.0体素。",
+              "teaching_note": "甲状腺的解剖位置对于内分泌疾病的评估非常重要。"
+            }
+          ]
+        }
+      },
+      "geometry_touching_pairs": [
+        [
+          "common_carotid_left",
+          "thyroid"
+        ],
+        [
+          "common_carotid_right",
+          "thyroid"
+        ]
+      ],
+      "geometry_nearest": {
+        "lung_upper_lobe_right": {
+          "nearest": "subclavian_artery_right",
+          "distance_voxels": 2.2
+        },
+        "trachea": {
+          "nearest": "thyroid",
+          "distance_voxels": 1.4
+        },
+        "esophagus": {
+          "nearest": "trachea",
+          "distance_voxels": 2.0
+        },
+        "spinal_cord": {
+          "nearest": "esophagus",
+          "distance_voxels": 22.0
+        },
+        "sternum": {
+          "nearest": "thyroid",
+          "distance_voxels": 23.8
+        },
+        "common_carotid_left": {
+          "nearest": "thyroid",
+          "distance_voxels": 1.0
+        },
+        "common_carotid_right": {
+          "nearest": "thyroid",
+          "distance_voxels": 1.0
+        },
+        "subclavian_artery_left": {
+          "nearest": "common_carotid_left",
+          "distance_voxels": 13.0
+        },
+        "subclavian_artery_right": {
+          "nearest": "lung_upper_lobe_right",
+          "distance_voxels": 2.2
+        },
+        "brachiocephalic_vein_right": {
+          "nearest": "common_carotid_right",
+          "distance_voxels": 3.6
+        },
+        "thyroid": {
+          "nearest": "common_carotid_left",
+          "distance_voxels": 1.0
+        }
+      }
+    },
+    {
+      "slice": 87,
+      "anchor": "aortic_arch",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 945,
+            "prompt_tokens": 9843,
+            "total_tokens": 10788,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "slice_summary": "该层面展示了肺上叶、气管、食管及相关血管的解剖结构，适合于呼吸系统及心血管系统的学习与理解。",
+          "structures": [
+            {
+              "name": "lung_upper_lobe_left",
+              "adjacent_to": [
+                "common_carotid_left",
+                "subclavian_artery_left"
+              ],
+              "spatial_note": "位于左侧，靠近左侧颈总动脉，距离约1个体素；左侧锁骨下动脉也在其附近，距离约1个体素。",
+              "teaching_note": "左肺上叶的识别对于评估肺部疾病至关重要，尤其是在影像学检查中。"
+            },
+            {
+              "name": "lung_upper_lobe_right",
+              "adjacent_to": [
+                "esophagus",
+                "brachiocephalic_vein_right"
+              ],
+              "spatial_note": "位于右侧，靠近食管，距离约1个体素；右侧的头臂静脉也在其附近，距离约1个体素。",
+              "teaching_note": "右肺上叶的解剖位置与食管相邻，需注意其在肿瘤或感染时的影响。"
+            },
+            {
+              "name": "trachea",
+              "adjacent_to": [],
+              "spatial_note": "位于气管下方，距离食管约2个体素，气管与食管相邻。",
+              "teaching_note": "气管的解剖位置对于气道管理和插管技术至关重要。"
+            },
+            {
+              "name": "esophagus",
+              "adjacent_to": [
+                "lung_upper_lobe_right"
+              ],
+              "spatial_note": "位于右肺上叶的后方，距离约1个体素。",
+              "teaching_note": "食管的解剖位置与肺部密切相关，需注意其在吞咽障碍中的临床意义。"
+            },
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [],
+              "spatial_note": "位于图像的后方，距离右肺上叶约17.7个体素。",
+              "teaching_note": "脊髓的保护与评估在神经外科和创伤医学中至关重要。"
+            },
+            {
+              "name": "sternum",
+              "adjacent_to": [],
+              "spatial_note": "位于左肺上叶的前方，距离约2个体素。",
+              "teaching_note": "胸骨的解剖位置对于心脏手术和胸部外科操作非常重要。"
+            },
+            {
+              "name": "brachiocephalic_trunk",
+              "adjacent_to": [
+                "brachiocephalic_vein_left"
+              ],
+              "spatial_note": "位于左侧头臂静脉的前方，距离约1个体素。",
+              "teaching_note": "头臂干的解剖位置对于心血管手术和介入治疗至关重要。"
+            },
+            {
+              "name": "common_carotid_left",
+              "adjacent_to": [
+                "lung_upper_lobe_left"
+              ],
+              "spatial_note": "位于左肺上叶的外侧，距离约1个体素。",
+              "teaching_note": "左侧颈总动脉的解剖位置对于颈部手术和血管介入治疗非常重要。"
+            },
+            {
+              "name": "subclavian_artery_left",
+              "adjacent_to": [
+                "lung_upper_lobe_left"
+              ],
+              "spatial_note": "位于左肺上叶的外侧，距离约1个体素。",
+              "teaching_note": "左侧锁骨下动脉的解剖位置在心脏手术和血管介入中具有重要意义。"
+            },
+            {
+              "name": "brachiocephalic_vein_left",
+              "adjacent_to": [
+                "brachiocephalic_trunk",
+                "brachiocephalic_vein_right"
+              ],
+              "spatial_note": "位于左侧头臂干的前方，距离约1个体素；与右侧头臂静脉相邻，距离约1个体素。",
+              "teaching_note": "左侧头臂静脉的解剖位置对于中心静脉置管和血管介入治疗非常重要。"
+            },
+            {
+              "name": "brachiocephalic_vein_right",
+              "adjacent_to": [
+                "lung_upper_lobe_right"
+              ],
+              "spatial_note": "位于右肺上叶的前方，距离约1个体素。",
+              "teaching_note": "右侧头臂静脉的解剖位置在心脏手术和介入治疗中非常重要。"
+            }
+          ]
+        }
+      },
+      "geometry_touching_pairs": [
+        [
+          "lung_upper_lobe_left",
+          "common_carotid_left"
+        ],
+        [
+          "lung_upper_lobe_left",
+          "subclavian_artery_left"
+        ],
+        [
+          "lung_upper_lobe_right",
+          "esophagus"
+        ],
+        [
+          "lung_upper_lobe_right",
+          "brachiocephalic_vein_right"
+        ],
+        [
+          "brachiocephalic_trunk",
+          "brachiocephalic_vein_left"
+        ],
+        [
+          "brachiocephalic_vein_left",
+          "brachiocephalic_vein_right"
+        ]
+      ],
+      "geometry_nearest": {
+        "lung_upper_lobe_left": {
+          "nearest": "common_carotid_left",
+          "distance_voxels": 1.0
+        },
+        "lung_upper_lobe_right": {
+          "nearest": "esophagus",
+          "distance_voxels": 1.0
+        },
+        "trachea": {
+          "nearest": "esophagus",
+          "distance_voxels": 2.0
+        },
+        "esophagus": {
+          "nearest": "lung_upper_lobe_right",
+          "distance_voxels": 1.0
+        },
+        "spinal_cord": {
+          "nearest": "lung_upper_lobe_right",
+          "distance_voxels": 17.7
+        },
+        "sternum": {
+          "nearest": "lung_upper_lobe_left",
+          "distance_voxels": 2.0
+        },
+        "brachiocephalic_trunk": {
+          "nearest": "brachiocephalic_vein_left",
+          "distance_voxels": 1.0
+        },
+        "common_carotid_left": {
+          "nearest": "lung_upper_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "subclavian_artery_left": {
+          "nearest": "lung_upper_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "brachiocephalic_vein_left": {
+          "nearest": "brachiocephalic_trunk",
+          "distance_voxels": 1.0
+        },
+        "brachiocephalic_vein_right": {
+          "nearest": "lung_upper_lobe_right",
+          "distance_voxels": 1.0
+        }
+      }
+    },
+    {
+      "slice": 78,
+      "anchor": "ap_window",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 819,
+            "prompt_tokens": 9638,
+            "total_tokens": 10457,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "slice_summary": "该层面展示了左肺上叶、左肺下叶、右肺上叶、气管、主动脉、上腔静脉、食管、脊髓和胸骨的解剖结构及其相对位置。",
+          "structures": [
+            {
+              "name": "lung_upper_lobe_left",
+              "adjacent_to": [
+                "lung_lower_lobe_left",
+                "aorta"
+              ],
+              "spatial_note": "位于左肺上方，距离左肺下叶约1个体素，距离主动脉约1个体素。",
+              "teaching_note": "左肺上叶的识别要点是其位于左侧胸腔的上部，通常在影像中呈现为较大的三角形区域。"
+            },
+            {
+              "name": "lung_lower_lobe_left",
+              "adjacent_to": [
+                "lung_upper_lobe_left"
+              ],
+              "spatial_note": "位于左肺下方，距离左肺上叶约1个体素。",
+              "teaching_note": "左肺下叶的识别要点是其位于左侧胸腔的下部，通常在影像中呈现为较大的三角形区域。"
+            },
+            {
+              "name": "lung_upper_lobe_right",
+              "adjacent_to": [
+                "superior_vena_cava"
+              ],
+              "spatial_note": "位于右肺上方，距离上腔静脉约1个体素。",
+              "teaching_note": "右肺上叶的识别要点是其位于右侧胸腔的上部，通常在影像中呈现为较大的三角形区域。"
+            },
+            {
+              "name": "trachea",
+              "adjacent_to": [],
+              "spatial_note": "位于气管的下方，距离主动脉约1.4个体素。",
+              "teaching_note": "气管的识别要点是其在影像中呈现为中轴线的管状结构，通常位于气管分叉处。"
+            },
+            {
+              "name": "aorta",
+              "adjacent_to": [
+                "lung_upper_lobe_left",
+                "superior_vena_cava"
+              ],
+              "spatial_note": "位于主动脉的上方，距离左肺上叶约1个体素，距离上腔静脉约1个体素。",
+              "teaching_note": "主动脉的识别要点是其在影像中呈现为较大的管状结构，通常位于心脏的上方。"
+            },
+            {
+              "name": "superior_vena_cava",
+              "adjacent_to": [
+                "lung_upper_lobe_right"
+              ],
+              "spatial_note": "位于上腔静脉的右侧，距离右肺上叶约1个体素。",
+              "teaching_note": "上腔静脉的识别要点是其在影像中呈现为较大的管状结构，通常位于心脏的右侧。"
+            },
+            {
+              "name": "esophagus",
+              "adjacent_to": [],
+              "spatial_note": "位于食管的后方，距离气管约1.4个体素。",
+              "teaching_note": "食管的识别要点是其在影像中呈现为细长的管状结构，通常位于气管的后方。"
+            },
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [],
+              "spatial_note": "位于脊髓的后方，距离右肺上叶约16.1个体素。",
+              "teaching_note": "脊髓的识别要点是其在影像中呈现为细长的管状结构，通常位于脊柱内。"
+            },
+            {
+              "name": "sternum",
+              "adjacent_to": [],
+              "spatial_note": "位于胸骨的前方，距离左肺上叶约3个体素。",
+              "teaching_note": "胸骨的识别要点是其在影像中呈现为扁平的骨性结构，通常位于胸腔的前部。"
+            }
+          ]
+        }
+      },
+      "geometry_touching_pairs": [
+        [
+          "lung_upper_lobe_left",
+          "lung_lower_lobe_left"
+        ],
+        [
+          "lung_upper_lobe_left",
+          "aorta"
+        ],
+        [
+          "lung_upper_lobe_right",
+          "superior_vena_cava"
+        ],
+        [
+          "aorta",
+          "superior_vena_cava"
+        ]
+      ],
+      "geometry_nearest": {
+        "lung_upper_lobe_left": {
+          "nearest": "lung_lower_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "lung_lower_lobe_left": {
+          "nearest": "lung_upper_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "lung_upper_lobe_right": {
+          "nearest": "superior_vena_cava",
+          "distance_voxels": 1.0
+        },
+        "trachea": {
+          "nearest": "aorta",
+          "distance_voxels": 1.4
+        },
+        "aorta": {
+          "nearest": "lung_upper_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "superior_vena_cava": {
+          "nearest": "lung_upper_lobe_right",
+          "distance_voxels": 1.0
+        },
+        "esophagus": {
+          "nearest": "trachea",
+          "distance_voxels": 1.4
+        },
+        "spinal_cord": {
+          "nearest": "lung_upper_lobe_right",
+          "distance_voxels": 16.1
+        },
+        "sternum": {
+          "nearest": "lung_upper_lobe_left",
+          "distance_voxels": 3.0
+        }
+      }
+    },
+    {
+      "slice": 70,
+      "anchor": "carina",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 876,
+            "prompt_tokens": 9806,
+            "total_tokens": 10682,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "slice_summary": "该层面展示了肺部及其周围重要解剖结构，包括气管、心脏和主动脉等。",
+          "structures": [
+            {
+              "name": "lung_upper_lobe_left",
+              "adjacent_to": [
+                "lung_lower_lobe_left"
+              ],
+              "spatial_note": "位于左肺上叶的上方，距离左肺下叶约1个体素。",
+              "teaching_note": "左肺上叶的识别要点是其位于左侧，通常在气管的左侧。"
+            },
+            {
+              "name": "lung_lower_lobe_left",
+              "adjacent_to": [
+                "lung_upper_lobe_left",
+                "aorta"
+              ],
+              "spatial_note": "位于左肺下叶的下方，距离左肺上叶约1个体素，靠近主动脉。",
+              "teaching_note": "左肺下叶的识别要点是其位置在左肺的下部，通常与主动脉相邻。"
+            },
+            {
+              "name": "lung_upper_lobe_right",
+              "adjacent_to": [
+                "lung_lower_lobe_right",
+                "aorta",
+                "superior_vena_cava",
+                "sternum"
+              ],
+              "spatial_note": "位于右肺上叶的上方，距离右肺下叶约1个体素，靠近主动脉和上腔静脉。",
+              "teaching_note": "右肺上叶的识别要点是其位于右侧，通常在气管的右侧。"
+            },
+            {
+              "name": "lung_lower_lobe_right",
+              "adjacent_to": [
+                "lung_upper_lobe_right"
+              ],
+              "spatial_note": "位于右肺下叶的下方，距离右肺上叶约1个体素。",
+              "teaching_note": "右肺下叶的识别要点是其位置在右肺的下部，通常与右肺上叶相邻。"
+            },
+            {
+              "name": "trachea",
+              "adjacent_to": [
+                "esophagus"
+              ],
+              "spatial_note": "位于气管的前方，距离食管约1个体素。",
+              "teaching_note": "气管的识别要点是其管状结构，通常位于颈部的前方。"
+            },
+            {
+              "name": "heart",
+              "adjacent_to": [],
+              "spatial_note": "位于心脏的前方，距离左肺上叶约5.4个体素。",
+              "teaching_note": "心脏的识别要点是其位于胸腔中央，通常在肺的下方。"
+            },
+            {
+              "name": "aorta",
+              "adjacent_to": [
+                "lung_lower_lobe_left",
+                "superior_vena_cava",
+                "esophagus"
+              ],
+              "spatial_note": "位于主动脉的上方，距离左肺下叶约1个体素。",
+              "teaching_note": "主动脉的识别要点是其大血管结构，通常位于心脏的上方。"
+            },
+            {
+              "name": "superior_vena_cava",
+              "adjacent_to": [
+                "lung_upper_lobe_right"
+              ],
+              "spatial_note": "位于上腔静脉的上方，距离右肺上叶约1个体素。",
+              "teaching_note": "上腔静脉的识别要点是其大血管结构，通常位于心脏的右侧。"
+            },
+            {
+              "name": "esophagus",
+              "adjacent_to": [
+                "trachea",
+                "aorta"
+              ],
+              "spatial_note": "位于食管的后方，距离气管约1个体素。",
+              "teaching_note": "食管的识别要点是其管状结构，通常位于气管的后方。"
+            },
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [],
+              "spatial_note": "位于脊髓的后方，距离左肺下叶约17.8个体素。",
+              "teaching_note": "脊髓的识别要点是其位于脊柱内，通常在胸腔的后方。"
+            },
+            {
+              "name": "sternum",
+              "adjacent_to": [
+                "lung_upper_lobe_right"
+              ],
+              "spatial_note": "位于胸骨的前方，距离右肺上叶约1个体素。",
+              "teaching_note": "胸骨的识别要点是其扁平的骨结构，通常位于胸腔的前方。"
+            }
+          ]
+        }
+      },
+      "geometry_touching_pairs": [
+        [
+          "lung_upper_lobe_left",
+          "lung_lower_lobe_left"
+        ],
+        [
+          "lung_lower_lobe_left",
+          "aorta"
+        ],
+        [
+          "lung_upper_lobe_right",
+          "lung_lower_lobe_right"
+        ],
+        [
+          "lung_upper_lobe_right",
+          "aorta"
+        ],
+        [
+          "lung_upper_lobe_right",
+          "superior_vena_cava"
+        ],
+        [
+          "lung_upper_lobe_right",
+          "sternum"
+        ],
+        [
+          "trachea",
+          "esophagus"
+        ],
+        [
+          "aorta",
+          "superior_vena_cava"
+        ],
+        [
+          "aorta",
+          "esophagus"
+        ]
+      ],
+      "geometry_nearest": {
+        "lung_upper_lobe_left": {
+          "nearest": "lung_lower_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "lung_lower_lobe_left": {
+          "nearest": "lung_upper_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "lung_upper_lobe_right": {
+          "nearest": "lung_lower_lobe_right",
+          "distance_voxels": 1.0
+        },
+        "lung_lower_lobe_right": {
+          "nearest": "lung_upper_lobe_right",
+          "distance_voxels": 1.0
+        },
+        "trachea": {
+          "nearest": "esophagus",
+          "distance_voxels": 1.0
+        },
+        "heart": {
+          "nearest": "lung_upper_lobe_left",
+          "distance_voxels": 5.4
+        },
+        "aorta": {
+          "nearest": "lung_lower_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "superior_vena_cava": {
+          "nearest": "lung_upper_lobe_right",
+          "distance_voxels": 1.0
+        },
+        "esophagus": {
+          "nearest": "trachea",
+          "distance_voxels": 1.0
+        },
+        "spinal_cord": {
+          "nearest": "lung_lower_lobe_left",
+          "distance_voxels": 17.8
+        },
+        "sternum": {
+          "nearest": "lung_upper_lobe_right",
+          "distance_voxels": 1.0
+        }
+      }
+    },
+    {
+      "slice": 44,
+      "anchor": "hilum_heart",
+      "llm": {
+        "meta": {
+          "model": "gpt-4o-mini-2024-07-18",
+          "usage": {
+            "completion_tokens": 847,
+            "prompt_tokens": 9696,
+            "total_tokens": 10543,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": null,
+              "cached_tokens": 0,
+              "image_tokens": null,
+              "text_tokens": null
+            }
+          }
+        },
+        "result": {
+          "slice_summary": "该层面展示了肺部及其周围结构的解剖关系，特别是左肺上叶、左肺下叶、右肺中叶和右肺下叶，以及心脏和主动脉的位置。",
+          "structures": [
+            {
+              "name": "lung_upper_lobe_left",
+              "adjacent_to": [
+                "lung_lower_lobe_left",
+                "heart"
+              ],
+              "spatial_note": "位于左肺下叶的上方，距离心脏约1个体素。",
+              "teaching_note": "左肺上叶的识别要点是其位于左侧胸腔的上部，通常在CT图像中呈现为较小的三角形区域。"
+            },
+            {
+              "name": "lung_lower_lobe_left",
+              "adjacent_to": [
+                "lung_upper_lobe_left",
+                "aorta",
+                "pulmonary_vein"
+              ],
+              "spatial_note": "位于左肺上叶的下方，距离主动脉约1个体素。",
+              "teaching_note": "左肺下叶的识别要点是其较大且呈现为三角形的形状，通常在CT图像中位于下方。"
+            },
+            {
+              "name": "lung_middle_lobe_right",
+              "adjacent_to": [
+                "lung_lower_lobe_right",
+                "heart"
+              ],
+              "spatial_note": "位于右肺下叶的上方，距离心脏约1个体素。",
+              "teaching_note": "右肺中叶的识别要点是其位于右侧胸腔的中部，通常在CT图像中呈现为较小的区域。"
+            },
+            {
+              "name": "lung_lower_lobe_right",
+              "adjacent_to": [
+                "lung_middle_lobe_right",
+                "pulmonary_vein",
+                "esophagus"
+              ],
+              "spatial_note": "位于右肺中叶的下方，距离食管约1个体素。",
+              "teaching_note": "右肺下叶的识别要点是其较大且呈现为三角形的形状，通常在CT图像中位于下方。"
+            },
+            {
+              "name": "heart",
+              "adjacent_to": [
+                "lung_upper_lobe_left",
+                "lung_middle_lobe_right"
+              ],
+              "spatial_note": "位于左肺上叶和右肺中叶的下方，距离左肺上叶约1个体素。",
+              "teaching_note": "心脏的识别要点是其在胸腔中呈现为中心位置，通常在CT图像中为较大的圆形或椭圆形区域。"
+            },
+            {
+              "name": "aorta",
+              "adjacent_to": [
+                "lung_lower_lobe_left",
+                "esophagus"
+              ],
+              "spatial_note": "位于左肺下叶的前方，距离左肺下叶约1个体素。",
+              "teaching_note": "主动脉的识别要点是其在CT图像中呈现为较大的管状结构，通常位于心脏的上方。"
+            },
+            {
+              "name": "pulmonary_vein",
+              "adjacent_to": [
+                "lung_lower_lobe_left",
+                "lung_lower_lobe_right"
+              ],
+              "spatial_note": "位于左肺下叶的前方，距离左肺下叶约1个体素。",
+              "teaching_note": "肺静脉的识别要点是其在CT图像中呈现为较小的管状结构，通常与肺叶相邻。"
+            },
+            {
+              "name": "esophagus",
+              "adjacent_to": [
+                "lung_lower_lobe_right",
+                "aorta"
+              ],
+              "spatial_note": "位于右肺下叶的后方，距离右肺下叶约1个体素。",
+              "teaching_note": "食管的识别要点是其在CT图像中呈现为细长的管状结构，通常位于气管的后方。"
+            },
+            {
+              "name": "spinal_cord",
+              "adjacent_to": [],
+              "spatial_note": "位于左肺下叶的后方，距离右肺下叶约20个体素。",
+              "teaching_note": "脊髓的识别要点是其在CT图像中呈现为细长的结构，通常位于脊柱内。"
+            }
+          ]
+        }
+      },
+      "geometry_touching_pairs": [
+        [
+          "lung_upper_lobe_left",
+          "lung_lower_lobe_left"
+        ],
+        [
+          "lung_upper_lobe_left",
+          "heart"
+        ],
+        [
+          "lung_lower_lobe_left",
+          "aorta"
+        ],
+        [
+          "lung_lower_lobe_left",
+          "pulmonary_vein"
+        ],
+        [
+          "lung_middle_lobe_right",
+          "lung_lower_lobe_right"
+        ],
+        [
+          "lung_middle_lobe_right",
+          "heart"
+        ],
+        [
+          "lung_lower_lobe_right",
+          "pulmonary_vein"
+        ],
+        [
+          "lung_lower_lobe_right",
+          "esophagus"
+        ],
+        [
+          "aorta",
+          "esophagus"
+        ]
+      ],
+      "geometry_nearest": {
+        "lung_upper_lobe_left": {
+          "nearest": "lung_lower_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "lung_lower_lobe_left": {
+          "nearest": "lung_upper_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "lung_middle_lobe_right": {
+          "nearest": "lung_lower_lobe_right",
+          "distance_voxels": 1.0
+        },
+        "lung_lower_lobe_right": {
+          "nearest": "lung_middle_lobe_right",
+          "distance_voxels": 1.0
+        },
+        "heart": {
+          "nearest": "lung_upper_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "aorta": {
+          "nearest": "lung_lower_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "pulmonary_vein": {
+          "nearest": "lung_lower_lobe_left",
+          "distance_voxels": 1.0
+        },
+        "esophagus": {
+          "nearest": "lung_lower_lobe_right",
+          "distance_voxels": 1.0
+        },
+        "spinal_cord": {
+          "nearest": "lung_lower_lobe_right",
+          "distance_voxels": 20.2
+        }
+      }
+    }
+  ],
+  "source_arm": "volume_reference_slice",
+  "filter": {
+    "rule": "Retain only adjacent_to entries present in the displayed TS-slice 2D facts",
+    "free_text_modified": false
+  }
+}
